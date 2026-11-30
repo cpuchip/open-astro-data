@@ -1,0 +1,967 @@
+{
+ "about": "Astronomy data sources and the terms they come with, as read from each provider's own page. status 'read' means the terms page was opened and read on the date given; 'reported' means a survey reported it and it has not been re-read. commercial: 'yes' (the terms allow it), 'no' (they forbid it or require permission), 'unclear' (no license found, or the terms are silent). This is a reading of public pages, not legal advice; check the provider's page before relying on it.",
+ "sources": [
+  {
+   "id": "neowise",
+   "name": "WISE and NEOWISE single exposures and source tables",
+   "provider": "NASA/IPAC Infrared Science Archive (IRSA)",
+   "kind": [
+    "imaging",
+    "time-domain",
+    "astrometry"
+   ],
+   "url": "https://irsa.ipac.caltech.edu/Missions/wise.html",
+   "license": "CC0 (IRSA: NASA-funded data, usable commercially without permission)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "Acknowledge IRSA and the WISE/NEOWISE missions (irsa.ipac.caltech.edu/ack.html)",
+   "terms_url": "https://irsa.ipac.caltech.edu/data_use_terms.html",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "Whole sky every six months, 2010 and 2013 to 2024. W1 saturates near magnitude 8."
+  },
+  {
+   "id": "ztf",
+   "name": "Zwicky Transient Facility images and catalogs",
+   "provider": "IRSA",
+   "kind": [
+    "imaging",
+    "time-domain",
+    "astrometry"
+   ],
+   "url": "https://irsa.ipac.caltech.edu/Missions/ztf.html",
+   "license": "CC0 by IRSA's statement for NASA-funded data; ZTF is not wholly NASA-funded",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite ZTF's papers and acknowledge IRSA",
+   "terms_url": "https://irsa.ipac.caltech.edu/data_use_terms.html",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "Northern sky every three nights, 2018 to 2025. ZTF is not a NASA mission, so IRSA's CC0 statement may not reach it; confirm with IRSA before commercial use."
+  },
+  {
+   "id": "ptf",
+   "name": "Palomar Transient Factory (PTF, iPTF)",
+   "provider": "IRSA",
+   "kind": [
+    "imaging",
+    "time-domain"
+   ],
+   "url": "https://irsa.ipac.caltech.edu/Missions/ptf.html",
+   "license": "CC0 by IRSA's statement for NASA-funded data; PTF is not a NASA mission",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Acknowledge IRSA and PTF",
+   "terms_url": "https://irsa.ipac.caltech.edu/data_use_terms.html",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "2009 to 2017, the telescope ZTF later used. Not a NASA mission; confirm before commercial use."
+  },
+  {
+   "id": "spitzer",
+   "name": "Spitzer Space Telescope (IRAC, MIPS, IRS)",
+   "provider": "IRSA, Spitzer Heritage Archive",
+   "kind": [
+    "imaging",
+    "infrared",
+    "astrometry"
+   ],
+   "url": "https://irsa.ipac.caltech.edu/applications/Spitzer/SHA/",
+   "license": "Public domain after each observation's proprietary period (the Spitzer handbook); CC0 by IRSA's statement",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "Acknowledge IRSA and the Spitzer mission",
+   "terms_url": "https://irsa.ipac.caltech.edu/data/SPITZER/docs/files/spitzer/cp11.pdf",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "2003 to 2020. Late in the mission it was 1.6 to 1.8 AU from Earth; it measured parallaxes of hundreds of brown dwarfs."
+  },
+  {
+   "id": "iras",
+   "name": "IRAS survey maps (IRIS, ISSA)",
+   "provider": "IRSA",
+   "kind": [
+    "imaging",
+    "infrared"
+   ],
+   "url": "https://irsa.ipac.caltech.edu/Missions/iras.html",
+   "license": "CC0 by IRSA's statement for NASA-funded data",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Acknowledge IRSA",
+   "terms_url": "https://irsa.ipac.caltech.edu/data_use_terms.html",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "1983 survey maps with no per-image dates, so no epochs for parallax."
+  },
+  {
+   "id": "akari",
+   "name": "AKARI far-infrared all-sky maps",
+   "provider": "IRSA (JAXA mission)",
+   "kind": [
+    "imaging",
+    "infrared"
+   ],
+   "url": "https://irsa.ipac.caltech.edu/data/AKARI/overview.html",
+   "license": "Not found",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite doi:10.26131/IRSA653",
+   "terms_url": "https://irsa.ipac.caltech.edu/data/AKARI/overview.html",
+   "status": "reported",
+   "read": null,
+   "notes": "Survey co-adds, 2006 to 2007; no per-image dates."
+  },
+  {
+   "id": "mast-hst",
+   "name": "Hubble Space Telescope",
+   "provider": "MAST (STScI)",
+   "kind": [
+    "imaging",
+    "spectra",
+    "astrometry"
+   ],
+   "url": "https://archive.stsci.edu/missions-and-data/hst",
+   "license": "CC0 (NASA policy, as MAST states it for most of its holdings)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "Acknowledge the mission and STScI as MAST's mission acknowledgements page gives",
+   "terms_url": "https://archive.stsci.edu/publishing/data-use",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "1990 on. Pixels 0.014 to 0.2 arcsec by instrument. Many observations of nearby stars over 30 years."
+  },
+  {
+   "id": "mast-jwst",
+   "name": "James Webb Space Telescope",
+   "provider": "MAST",
+   "kind": [
+    "imaging",
+    "spectra",
+    "infrared"
+   ],
+   "url": "https://archive.stsci.edu/missions-and-data/jwst",
+   "license": "CC0 (MAST's statement)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "As MAST's mission acknowledgements page gives",
+   "terms_url": "https://archive.stsci.edu/publishing/data-use",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "2022 on, after each program's proprietary period."
+  },
+  {
+   "id": "mast-tess",
+   "name": "TESS full-frame images and light curves",
+   "provider": "MAST",
+   "kind": [
+    "imaging",
+    "time-domain",
+    "photometry"
+   ],
+   "url": "https://archive.stsci.edu/missions-and-data/tess",
+   "license": "CC0 (MAST's statement)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "As MAST's mission acknowledgements page gives",
+   "terms_url": "https://archive.stsci.edu/publishing/data-use",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "2018 on; 21 arcsec pixels; weeks of 200 s to 30 min images per sector."
+  },
+  {
+   "id": "mast-kepler",
+   "name": "Kepler and K2",
+   "provider": "MAST",
+   "kind": [
+    "time-domain",
+    "photometry"
+   ],
+   "url": "https://archive.stsci.edu/missions-and-data/k2",
+   "license": "CC0 (MAST's statement)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "This paper includes data collected by the Kepler mission and obtained from the MAST data archive (MAST's acknowledgements page)",
+   "terms_url": "https://archive.stsci.edu/publishing/data-use",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "2009 to 2018; 4 arcsec pixels. K2 looked along the ecliptic, from an Earth-trailing orbit."
+  },
+  {
+   "id": "mast-galex",
+   "name": "GALEX ultraviolet imaging",
+   "provider": "MAST",
+   "kind": [
+    "imaging",
+    "ultraviolet"
+   ],
+   "url": "https://archive.stsci.edu/missions-and-data/galex",
+   "license": "CC0 (MAST's statement)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "As MAST's mission acknowledgements page gives",
+   "terms_url": "https://archive.stsci.edu/publishing/data-use",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "2003 to 2013; 1.5 arcsec pixels."
+  },
+  {
+   "id": "mast-ps1",
+   "name": "Pan-STARRS1 3pi survey",
+   "provider": "MAST",
+   "kind": [
+    "imaging",
+    "catalog",
+    "astrometry"
+   ],
+   "url": "https://archive.stsci.edu/panstarrs/",
+   "license": "CC0, by MAST's general statement",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "As MAST's mission acknowledgements page gives",
+   "terms_url": "https://archive.stsci.edu/publishing/data-use",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "2009 to 2014, about a dozen detections per filter. Not a NASA mission; confirm before commercial use."
+  },
+  {
+   "id": "mast-dss",
+   "name": "Digitized Sky Survey and Guide Star Catalogs 1 and 2",
+   "provider": "MAST",
+   "kind": [
+    "imaging",
+    "catalog"
+   ],
+   "url": "https://archive.stsci.edu/cgi-bin/dss_form",
+   "license": "Not public domain: MAST names them as products of a multi-institution collaboration with their own copyright holders",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "See MAST's data use page",
+   "terms_url": "https://archive.stsci.edu/publishing/data-use",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "Excluded by its terms for reuse beyond research."
+  },
+  {
+   "id": "heasarc-swift",
+   "name": "Swift UVOT and other HEASARC holdings",
+   "provider": "NASA HEASARC",
+   "kind": [
+    "imaging",
+    "ultraviolet",
+    "x-ray",
+    "catalog"
+   ],
+   "url": "https://heasarc.gsfc.nasa.gov/",
+   "license": "HEASARC states its materials are freely available for use; data from other agencies carry their own terms",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "HEASARC's acknowledgement sentence (its data policy page)",
+   "terms_url": "https://heasarc.gsfc.nasa.gov/docs/heasarc/data_policy.html",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "Per table: a catalog HEASARC copied from someone else may keep that maker's terms (the Yale Bright Star Catalogue and Hipparcos do)."
+  },
+  {
+   "id": "xmm",
+   "name": "XMM-Newton (including the Optical Monitor)",
+   "provider": "ESA (also served by HEASARC)",
+   "kind": [
+    "imaging",
+    "x-ray",
+    "ultraviolet"
+   ],
+   "url": "https://www.cosmos.esa.int/web/xmm-newton",
+   "license": "Free for non-commercial purposes with acknowledgment (ESA's wording, as HEASARC's data policy gives it)",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "ESA's XMM-Newton acknowledgment text",
+   "terms_url": "https://heasarc.gsfc.nasa.gov/docs/heasarc/data_policy.html",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": ""
+  },
+  {
+   "id": "esa-gaia",
+   "name": "Gaia (DR3 and earlier)",
+   "provider": "ESA Gaia Archive",
+   "kind": [
+    "catalog",
+    "astrometry",
+    "photometry"
+   ],
+   "url": "https://gea.esac.esa.int/archive/",
+   "license": "CC BY-NC 3.0 IGO",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "Credit: ESA, Gaia DPAC",
+   "terms_url": "https://www.cosmos.esa.int/web/gaia-users/license",
+   "status": "read",
+   "read": "2026-11-03",
+   "notes": "ESA asks that commercial use be requested first (data.licences@esa.int). Its terms reach values derived from it on a strict reading."
+  },
+  {
+   "id": "esa-hipparcos",
+   "name": "Hipparcos and Tycho Catalogues",
+   "provider": "ESA (also served by HEASARC and CDS)",
+   "kind": [
+    "catalog",
+    "astrometry"
+   ],
+   "url": "https://www.cosmos.esa.int/web/hipparcos/catalogues",
+   "license": "CC BY-NC 3.0 IGO",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "Credit: ESA",
+   "terms_url": "https://www.cosmos.esa.int/web/hipparcos/catalogues",
+   "status": "read",
+   "read": "2026-11-04",
+   "notes": "HEASARC's and CDS's copies are treated here as carrying ESA's terms."
+  },
+  {
+   "id": "esa-archives",
+   "name": "ESA Space Science Archives in general (Euclid, Herschel, Rosetta's PSA and others)",
+   "provider": "ESA",
+   "kind": [
+    "imaging",
+    "catalog",
+    "spectra"
+   ],
+   "url": "https://www.cosmos.esa.int/web/esdc",
+   "license": "CC BY-NC 3.0 IGO",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "Per mission",
+   "terms_url": "https://www.cosmos.esa.int/web/esdc/terms-and-conditions",
+   "status": "read",
+   "read": "2026-11-03",
+   "notes": "Read as the general ESA archive terms; individual missions were not re-read."
+  },
+  {
+   "id": "eso-archive",
+   "name": "ESO Science Archive (VLT, VISTA VVV/VVVX and VIRAC2, UVES, ESPRESSO, HARPS)",
+   "provider": "European Southern Observatory",
+   "kind": [
+    "imaging",
+    "spectra",
+    "catalog",
+    "astrometry"
+   ],
+   "url": "https://archive.eso.org/",
+   "license": "CC BY 4.0",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "Credit ESO's provenance with the collection's DOI, keep the file headers (the data access policy)",
+   "terms_url": "https://archive.eso.org/cms/eso-data-access-policy.html",
+   "status": "read",
+   "read": "2026-11-25",
+   "notes": "Some projects ask an extra acknowledgment (the UVES Paranal Observatory Project, for example)."
+  },
+  {
+   "id": "uves-pop",
+   "name": "UVES Paranal Observatory Project's own merged spectra",
+   "provider": "ESO (the project's pages)",
+   "kind": [
+    "spectra"
+   ],
+   "url": "https://www.eso.org/sci/observing/tools/uvespop.html",
+   "license": "Non-commercial and not-for-profit (the project's pages)",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "Bagnulo et al. 2003, The Messenger 114, 10",
+   "terms_url": "https://www.eso.org/sci/observing/tools/uvespop.html",
+   "status": "read",
+   "read": "2026-11-25",
+   "notes": "ESO's own archive reductions of the same observations are under ESO's CC BY 4.0."
+  },
+  {
+   "id": "skymapper",
+   "name": "SkyMapper Southern Survey DR4",
+   "provider": "ANU, through Australia's National Computational Infrastructure",
+   "kind": [
+    "imaging",
+    "catalog"
+   ],
+   "url": "https://skymapper.anu.edu.au/",
+   "license": "CC BY 4.0, by a national data centre record (reported, not re-read); SkyMapper's own site names none",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "SkyMapper's acknowledgment",
+   "terms_url": "https://skymapper.anu.edu.au/",
+   "status": "reported",
+   "read": null,
+   "notes": "Southern sky 2014 to 2021, a median of six good detections per object in g and r. Confirm with SkyMapper before commercial use."
+  },
+  {
+   "id": "sdss",
+   "name": "Sloan Digital Sky Survey public releases (including Stripe 82)",
+   "provider": "SDSS",
+   "kind": [
+    "imaging",
+    "spectra",
+    "catalog"
+   ],
+   "url": "https://www.sdss.org/",
+   "license": "Public domain (SDSS's statement for its public data releases)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "SDSS's acknowledgment",
+   "terms_url": "https://www.sdss.org/collaboration/image-use-policy/",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "Stripe 82: about 300 square degrees scanned about 300 times, 1998 to 2007, nearly all in autumn."
+  },
+  {
+   "id": "catalina",
+   "name": "Catalina Sky Survey images",
+   "provider": "NASA PDS Small Bodies Node, on the AWS Open Data Registry",
+   "kind": [
+    "imaging",
+    "time-domain",
+    "astrometry"
+   ],
+   "url": "https://registry.opendata.aws/sbn-css/",
+   "license": "No restrictions on use (the AWS registry's statement)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "Seaman et al. 2022, doi:10.26033/80fq-dn90",
+   "terms_url": "https://registry.opendata.aws/sbn-css/",
+   "status": "read",
+   "read": "2026-11-26",
+   "notes": "About 3 million images from 2003 on; 1 to 3 arcsec pixels, unfiltered."
+  },
+  {
+   "id": "atlas",
+   "name": "ATLAS survey images",
+   "provider": "NASA PDS Small Bodies Node (and the CATCH cutout service)",
+   "kind": [
+    "imaging",
+    "time-domain",
+    "astrometry"
+   ],
+   "url": "https://catch.astro.umd.edu/",
+   "license": "None stated; NASA-funded and archived at the PDS",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite Tonry et al. 2018, PASP 130, 064505, with ATLAS's acknowledgment (fallingstar-data.com/forcedphot)",
+   "terms_url": "https://fallingstar.com/datause.php",
+   "status": "read",
+   "read": "2026-11-26",
+   "notes": "ATLAS's own page asks co-authorship only for non-public data. Treated by this list's maintainers as US-government-funded public data, with the citation."
+  },
+  {
+   "id": "pds",
+   "name": "NASA Planetary Data System (all nodes)",
+   "provider": "NASA PDS",
+   "kind": [
+    "imaging",
+    "spacecraft"
+   ],
+   "url": "https://pds.nasa.gov/",
+   "license": "None stated on the policy pages",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite the data set (pds.nasa.gov/datastandards/citing)",
+   "terms_url": "https://pds.nasa.gov/policy/",
+   "status": "read",
+   "read": "2026-11-26",
+   "notes": "US-government data; no license line found. The spacecraft entries below are archived here."
+  },
+  {
+   "id": "nh-lorri",
+   "name": "New Horizons LORRI images",
+   "provider": "NASA PDS Small Bodies Node; also PDS Rings OPUS",
+   "kind": [
+    "imaging",
+    "spacecraft",
+    "astrometry"
+   ],
+   "url": "https://opus.pds-rings.seti.org/",
+   "license": "None stated (see pds)",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite the PDS data set",
+   "terms_url": "https://pds.nasa.gov/policy/",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "26 frames of Wolf 359 and the Proxima Centauri field from 47 AU on 2020-04-22 and 23: a stellar parallax baseline no Earth telescope has. 1 arcsec pixels (4 arcsec 4x4 binned)."
+  },
+  {
+   "id": "pds-voyager-cassini",
+   "name": "Voyager, Cassini and Galileo cameras",
+   "provider": "NASA PDS Ring-Moon Systems Node and Imaging Node (OPUS)",
+   "kind": [
+    "imaging",
+    "spacecraft"
+   ],
+   "url": "https://opus.pds-rings.seti.org/",
+   "license": "None stated (see pds)",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite the PDS data set",
+   "terms_url": "https://pds.nasa.gov/policy/",
+   "status": "reported",
+   "read": null,
+   "notes": "Star and sky frames from 5 to 40 AU; which nearby stars they hold is not read."
+  },
+  {
+   "id": "pds-cruise",
+   "name": "Lucy, OSIRIS-REx, Dawn, Juno and Psyche cameras",
+   "provider": "NASA PDS Small Bodies and Imaging Nodes",
+   "kind": [
+    "imaging",
+    "spacecraft"
+   ],
+   "url": "https://pds-smallbodies.astro.umd.edu/",
+   "license": "None stated (see pds)",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite the PDS data set",
+   "terms_url": "https://pds.nasa.gov/policy/",
+   "status": "reported",
+   "read": null,
+   "notes": "Cruise and navigation star fields, 1 to 6 AU from Earth."
+  },
+  {
+   "id": "heliophysics",
+   "name": "STEREO SECCHI, SOHO LASCO and Parker WISPR",
+   "provider": "NASA and partner solar data centers",
+   "kind": [
+    "imaging",
+    "spacecraft"
+   ],
+   "url": "https://stereo-ssc.nascom.nasa.gov/data.shtml",
+   "license": "Not found",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Per mission",
+   "terms_url": "https://stereo-ssc.nascom.nasa.gov/data.shtml",
+   "status": "reported",
+   "read": null,
+   "notes": "Wide star fields with 12 to 240 arcsec pixels, too coarse for a stellar parallax."
+  },
+  {
+   "id": "hayabusa2",
+   "name": "Hayabusa2 ONC and other ISAS mission data",
+   "provider": "JAXA ISAS (DARTS)",
+   "kind": [
+    "imaging",
+    "spacecraft"
+   ],
+   "url": "https://data.darts.isas.jaxa.jp/",
+   "license": "JAXA ISAS open-data rules: free of charge for commercial or non-commercial use, copying and modifying allowed, origin to be given",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "ISAS/JAXA",
+   "terms_url": "https://www.isas.jaxa.jp/en/researchers/data-policy/",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "Third parties involved in a data set may add restrictions, per the same page."
+  },
+  {
+   "id": "naif-horizons",
+   "name": "NAIF SPICE kernels, JPL Horizons and the JPL DE ephemerides",
+   "provider": "NASA JPL",
+   "kind": [
+    "ephemeris",
+    "spacecraft"
+   ],
+   "url": "https://ssd.jpl.nasa.gov/horizons/",
+   "license": "Not recorded",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite JPL Horizons or the DE release",
+   "terms_url": "https://naif.jpl.nasa.gov/naif/",
+   "status": "reported",
+   "read": null,
+   "notes": "Positions of planets and spacecraft at any time; needed for any parallax from a spacecraft."
+  },
+  {
+   "id": "applause",
+   "name": "APPLAUSE photographic plate archive",
+   "provider": "AIP Potsdam and partners (plate-archive.org)",
+   "kind": [
+    "imaging",
+    "historical",
+    "astrometry"
+   ],
+   "url": "https://www.plate-archive.org/",
+   "license": "CC0 (images and data)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "APPLAUSE",
+   "terms_url": "https://www.plate-archive.org/cms/project/disclaimer/",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "Plate scans from the 1890s to the 1990s; 423 plates of 61 Cygni, 1913 to 1964."
+  },
+  {
+   "id": "dasch",
+   "name": "Harvard DASCH plate scans (DR7)",
+   "provider": "Harvard College Observatory",
+   "kind": [
+    "imaging",
+    "historical"
+   ],
+   "url": "https://dasch.cfa.harvard.edu/",
+   "license": "None found; access restrictions lifted, which is access, not a license",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "DASCH's acknowledgment",
+   "terms_url": "https://dasch.cfa.harvard.edu/",
+   "status": "reported",
+   "read": null,
+   "notes": "About 1880 to 1990, 429,274 scans, about 678 TiB."
+  },
+  {
+   "id": "legacy-surveys",
+   "name": "DESI Legacy Imaging Surveys (DECaLS, MzLS+BASS, DECaPS) and unWISE images",
+   "provider": "Legacy Surveys (NOIRLab, LBNL)",
+   "kind": [
+    "imaging",
+    "catalog"
+   ],
+   "url": "https://www.legacysurvey.org/",
+   "license": "CC BY 4.0 for the images",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "The Legacy Surveys acknowledgment (its page)",
+   "terms_url": "https://www.legacysurvey.org/acknowledgment/",
+   "status": "read",
+   "read": "2026-11-30",
+   "notes": "unWISE co-adds WISE and NEOWISE."
+  },
+  {
+   "id": "noirlab",
+   "name": "NOIRLab Astro Data Archive (DECam and others)",
+   "provider": "NSF NOIRLab",
+   "kind": [
+    "imaging"
+   ],
+   "url": "https://astroarchive.noirlab.edu/",
+   "license": "None found",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "NOIRLab's acknowledgment",
+   "terms_url": "https://astroarchive.noirlab.edu/",
+   "status": "reported",
+   "read": null,
+   "notes": ""
+  },
+  {
+   "id": "ukidss",
+   "name": "UKIDSS",
+   "provider": "WFCAM Science Archive",
+   "kind": [
+    "imaging",
+    "infrared",
+    "catalog"
+   ],
+   "url": "http://wsa.roe.ac.uk/",
+   "license": "World-public; no license found",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "UKIDSS's acknowledgment",
+   "terms_url": "http://wsa.roe.ac.uk/",
+   "status": "reported",
+   "read": null,
+   "notes": ""
+  },
+  {
+   "id": "citation-only",
+   "name": "ASAS-SN, AAVSO (including APASS) and SuperWASP",
+   "provider": "the surveys' own sites",
+   "kind": [
+    "photometry",
+    "time-domain"
+   ],
+   "url": "https://www.aavso.org/",
+   "license": "Citation requests only; no license found",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Each survey's citation",
+   "terms_url": "https://www.aavso.org/",
+   "status": "reported",
+   "read": null,
+   "notes": ""
+  },
+  {
+   "id": "lco",
+   "name": "Las Cumbres Observatory archive",
+   "provider": "Las Cumbres Observatory",
+   "kind": [
+    "imaging",
+    "photometry"
+   ],
+   "url": "https://archive.lco.global/",
+   "license": "CC BY-NC 2.0",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "LCO's acknowledgment",
+   "terms_url": "https://archive.lco.global/",
+   "status": "reported",
+   "read": null,
+   "notes": ""
+  },
+  {
+   "id": "microobservatory",
+   "name": "MicroObservatory",
+   "provider": "Harvard-Smithsonian Center for Astrophysics",
+   "kind": [
+    "imaging"
+   ],
+   "url": "https://mo-www.cfa.harvard.edu/MicroObservatory/",
+   "license": "All rights reserved",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "",
+   "terms_url": "https://mo-www.cfa.harvard.edu/MicroObservatory/",
+   "status": "reported",
+   "read": null,
+   "notes": ""
+  },
+  {
+   "id": "simbad",
+   "name": "SIMBAD",
+   "provider": "CDS, Strasbourg",
+   "kind": [
+    "catalog",
+    "bibliography"
+   ],
+   "url": "https://simbad.cds.unistra.fr/simbad/",
+   "license": "ODbL 1.0",
+   "commercial": "yes",
+   "share_alike": true,
+   "credit": "This research has made use of the SIMBAD database, operated at CDS, Strasbourg, France",
+   "terms_url": "https://simbad.cfa.harvard.edu/simbad/",
+   "status": "read",
+   "read": "2026-11-03",
+   "notes": "A database built from SIMBAD must be shared under the ODbL in turn. Read on the CfA mirror; the page did not answer on 2026-11-30."
+  },
+  {
+   "id": "vizier",
+   "name": "VizieR catalogs",
+   "provider": "CDS (and its mirrors)",
+   "kind": [
+    "catalog"
+   ],
+   "url": "https://vizier.cds.unistra.fr/",
+   "license": "Per catalog: some ReadMe files carry a license line, many carry none",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite the catalog and VizieR",
+   "terms_url": "https://vizier.cds.unistra.fr/",
+   "status": "read",
+   "read": "2026-11-04",
+   "notes": "Read the catalog's own ReadMe; a copy of someone else's catalog keeps its maker's terms."
+  },
+  {
+   "id": "arxiv-metadata",
+   "name": "arXiv metadata (titles, authors, abstracts)",
+   "provider": "arXiv",
+   "kind": [
+    "bibliography"
+   ],
+   "url": "https://info.arxiv.org/help/bulk_data.html",
+   "license": "CC0 for the metadata; each paper keeps its own license",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "",
+   "terms_url": "https://info.arxiv.org/help/api/tou.html",
+   "status": "read",
+   "read": "2026-11-03",
+   "notes": ""
+  },
+  {
+   "id": "hyg",
+   "name": "HYG Database v4.4",
+   "provider": "astronexus",
+   "kind": [
+    "catalog"
+   ],
+   "url": "https://codeberg.org/astronexus/hyg",
+   "license": "CC BY-SA 4.0",
+   "commercial": "yes",
+   "share_alike": true,
+   "credit": "HYG Database (astronexus)",
+   "terms_url": "https://codeberg.org/astronexus/hyg",
+   "status": "read",
+   "read": "2026-11-25",
+   "notes": "About 120,000 stars combined from Hipparcos, Yale and Gliese; files built from it are share-alike."
+  },
+  {
+   "id": "yale-bsc",
+   "name": "Yale Bright Star Catalogue (5th edition, preliminary), HEASARC's copy",
+   "provider": "HEASARC (table bsc5p)",
+   "kind": [
+    "catalog"
+   ],
+   "url": "https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html",
+   "license": "HEASARC provides it for scientific research only and does not own its copyright",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "",
+   "terms_url": "https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html",
+   "status": "read",
+   "read": "2026-11-13",
+   "notes": "Terms beyond research use are unknown."
+  },
+  {
+   "id": "ultracoolsheet",
+   "name": "The UltracoolSheet v2.1.0",
+   "provider": "Best, Dupuy, Liu, Sanghi, Siverd and Zhang (Zenodo)",
+   "kind": [
+    "catalog",
+    "astrometry"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.15802304",
+   "license": "CC BY 4.0",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "Cite the Zenodo record and the papers it draws on",
+   "terms_url": "https://doi.org/10.5281/zenodo.15802304",
+   "status": "read",
+   "read": "2026-11-25",
+   "notes": "Parallaxes and photometry of brown dwarfs."
+  },
+  {
+   "id": "nasa-exoplanet-archive",
+   "name": "NASA Exoplanet Archive",
+   "provider": "NASA/IPAC",
+   "kind": [
+    "catalog"
+   ],
+   "url": "https://exoplanetarchive.ipac.caltech.edu/",
+   "license": "Not recorded",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "The archive's acknowledgment",
+   "terms_url": "https://exoplanetarchive.ipac.caltech.edu/",
+   "status": "reported",
+   "read": null,
+   "notes": "TOI and planet tables by TAP."
+  },
+  {
+   "id": "exofop",
+   "name": "ExoFOP-TESS",
+   "provider": "NASA/IPAC",
+   "kind": [
+    "catalog",
+    "follow-up"
+   ],
+   "url": "https://exofop.ipac.caltech.edu/tess/",
+   "license": "Not recorded",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "ExoFOP's acknowledgment",
+   "terms_url": "https://exofop.ipac.caltech.edu/tess/",
+   "status": "reported",
+   "read": null,
+   "notes": "Follow-up observations and notes for TESS candidates; files carry their uploaders' terms."
+  },
+  {
+   "id": "nso-fts",
+   "name": "Kitt Peak FTS solar flux atlas",
+   "provider": "National Solar Observatory",
+   "kind": [
+    "spectra"
+   ],
+   "url": "https://nispdata.nso.edu/ftp/pub/atlas/fluxatl/",
+   "license": "Free to use, with acknowledgment (the folder's README)",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "NSO/Kitt Peak FTS data used here were produced by NSF/NOAO.",
+   "terms_url": "https://nispdata.nso.edu/ftp/pub/atlas/fluxatl/",
+   "status": "read",
+   "read": "2026-10-31",
+   "notes": ""
+  },
+  {
+   "id": "elodie",
+   "name": "ELODIE spectra archive",
+   "provider": "Observatoire de Haute-Provence",
+   "kind": [
+    "spectra"
+   ],
+   "url": "http://atlas.obs-hp.fr/elodie/",
+   "license": "Forbids organized re-distribution",
+   "commercial": "no",
+   "share_alike": false,
+   "credit": "",
+   "terms_url": "http://atlas.obs-hp.fr/elodie/",
+   "status": "read",
+   "read": "2026-10-31",
+   "notes": "The archive refused an automated fetch on 2026-11-30 (403); the reading is from 2026-10-31."
+  },
+  {
+   "id": "nist-asd",
+   "name": "NIST Atomic Spectra Database",
+   "provider": "NIST",
+   "kind": [
+    "laboratory"
+   ],
+   "url": "https://physics.nist.gov/PhysRefData/ASD/lines_form.html",
+   "license": "Not recorded",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite the ASD version",
+   "terms_url": "https://physics.nist.gov/PhysRefData/ASD/lines_form.html",
+   "status": "reported",
+   "read": null,
+   "notes": ""
+  },
+  {
+   "id": "wmap",
+   "name": "WMAP sky maps",
+   "provider": "NASA LAMBDA",
+   "kind": [
+    "imaging",
+    "microwave"
+   ],
+   "url": "https://lambda.gsfc.nasa.gov/product/wmap/",
+   "license": "Not recorded (NASA data)",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "NASA/WMAP Science Team",
+   "terms_url": "https://lambda.gsfc.nasa.gov/product/wmap/",
+   "status": "reported",
+   "read": null,
+   "notes": ""
+  },
+  {
+   "id": "gwosc",
+   "name": "Gravitational-wave open data",
+   "provider": "GWOSC (LIGO, Virgo and KAGRA)",
+   "kind": [
+    "time-domain",
+    "gravitational-waves"
+   ],
+   "url": "https://gwosc.org/",
+   "license": "CC BY 4.0",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "One of GWOSC's open-data references and its acknowledgment paragraph",
+   "terms_url": "https://gwosc.org/acknowledgement/",
+   "status": "read",
+   "read": "2026-10-31",
+   "notes": "Sky maps on dcc.ligo.org state no license of their own."
+  },
+  {
+   "id": "geonames",
+   "name": "GeoNames cities",
+   "provider": "GeoNames",
+   "kind": [
+    "places"
+   ],
+   "url": "https://www.geonames.org/",
+   "license": "CC BY 4.0",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "GeoNames",
+   "terms_url": "https://www.geonames.org/",
+   "status": "read",
+   "read": "2026-10-31",
+   "notes": "For observers' places."
+  }
+ ]
+}
