@@ -1,0 +1,28 @@
+{
+ "set": "arxiv-astro-ph-metadata",
+ "made": "2026-12-02T13:35:02Z",
+ "files": [
+  {
+   "path": "astro-ph.jsonl",
+   "origin": "arXiv OAI-PMH and API, harvested by the mirror's maintainers",
+   "bytes": 205035750,
+   "sha256": "cebbc04a79272a3a704eb7945cd0a66ebbc66bcc8ad7a36fc92a9bfedc444807",
+   "source_hash": null
+  },
+  {
+   "path": "first.json",
+   "origin": "arXiv OAI-PMH and API, harvested by the mirror's maintainers",
+   "bytes": 123872,
+   "sha256": "648ca66b3c2db4684ecf062cc9b42d290cfb3934161d62b501a1097ebe215c15",
+   "source_hash": null
+  }
+ ],
+ "total_bytes": 205159622,
+ "source_hash_checked": 0,
+ "source_hash_failed": 0,
+ "title": "arXiv astro-ph metadata, 2021 on (titles, authors, abstracts, dates)",
+ "license": "\"You are free to use descriptive metadata about arXiv e-prints under the terms of the Creative Commons Universal (CC0 1.0) Public Domain Declaration.\" (arXiv API terms of use). Each paper itself keeps its own license; no papers are in this set.",
+ "license_url": "https://info.arxiv.org/help/api/tou.html",
+ "credit": "arXiv: descriptive metadata of arXiv e-prints, CC0 1.0 (\"title, abstract, authors, identifiers, and classification terms\", arXiv API terms of use)",
+ "notes": "Harvested through arXiv's OAI-PMH interface (astro-ph.jsonl) and first-version dates from arXiv's API (first.json). No source hash exists."
+}

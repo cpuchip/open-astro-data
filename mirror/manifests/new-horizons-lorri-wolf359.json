@@ -1,0 +1,326 @@
+{
+ "set": "new-horizons-lorri-wolf359",
+ "title": "New Horizons LORRI frames of Wolf 359 and Proxima Centauri, 2020-04-22 and 23",
+ "license": "NASA's science data policy: \"data that is provided from a NASA-led mission including observations, engineering, calibration, and auxiliary data are licensed as Creative Commons Zero.\"",
+ "license_url": "https://science.data.nasa.gov/about/license",
+ "credit": "NASA, Johns Hopkins APL, SwRI; NASA Planetary Data System (PDS Ring-Moon Systems Node)",
+ "notes": "Calibrated frames and labels from volume NHKELO_2001, each checked against the PDS Rings Node's MD5 list.",
+ "made": "2026-12-02T13:35:02Z",
+ "files": [
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933793_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933793_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "759a4a27854abc772f0c8fbe43febe6a03d9eefcfce8984301ff5369b8f9ed07",
+   "fetched": "2026-12-02T13:34:53Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "f03d000df1fe2d93f1d0ab96fbe8c519",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933793_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933793_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "450a364698ce1f380be40a9fe0748f3332e7916a79d65e4c828b43e44e0c945f",
+   "fetched": "2026-12-02T13:34:53Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "ab2b1294aeaac0f17905c54d388efbd5",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933794_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933794_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "85d08a5a1942f0c9d07c32e0a28853833f2bd3b9874005f8fcaaa3fe6a23ee14",
+   "fetched": "2026-12-02T13:34:53Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "0711a7ceca7dee0bdcbb761711c4084c",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933794_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933794_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "f039add7f0bf3c4f3fb3d9a3e70c05005dc054a3399a530eea18a6b32342838d",
+   "fetched": "2026-12-02T13:34:54Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "f267c320ce6e00791fc37a3c1a4e9f79",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933827_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933827_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "023c3918e0d39e57411326e963bc8195d36bcfe397ba3296a16144b9628fd086",
+   "fetched": "2026-12-02T13:34:54Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "93a11e3b854ede498e39f0bd5306e64c",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933827_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933827_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "d7f7820afe5a6c5a2b2c7aae07810503cd07cd8596ff675b16047ef7b5b4dc5c",
+   "fetched": "2026-12-02T13:34:54Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "b18fce5a713394d5b51c900ff85d9124",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933832_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933832_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "b42c7ea8814bd9df0a21181df1993e6e2acef013ceb283b70505a6e0b7bcadf9",
+   "fetched": "2026-12-02T13:34:55Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "d8a7993ce26710ab809a09367160c13e",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933832_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933832_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "4e58b48a02c668bc6334bb000bb6510f987d5733636b9ecd1163e73d9ba554f2",
+   "fetched": "2026-12-02T13:34:55Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "ad156829ba5a8bcd957ac40446e2044d",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933837_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933837_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "805c1fb1a149cef8cf52162a4e273d2519eff62b2d09be7788f540dd004ad304",
+   "fetched": "2026-12-02T13:34:56Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "c860ccf4d78a93394efcf2ee1292b52a",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933837_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933837_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "e07c90d82aa3d53fda8af6a060f0c3b27e61012600a248fdf23dc84c072e9d96",
+   "fetched": "2026-12-02T13:34:56Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "f131abc0c05ad6f04c7dc7e222a4ed73",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933932_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933932_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "6cca90a38f1c9099876d4b95146dba477894472ed95a7a6ab1c1cb9fa43d63dd",
+   "fetched": "2026-12-02T13:34:57Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "30fb7e3f3ec15f373fe47a4faf2378d7",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933932_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933932_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "1b0454822520f1fa5249924ff3a54139d1df36126e5dcc6a869cd251bebf53a9",
+   "fetched": "2026-12-02T13:34:57Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "694df480f9edb7a7b8e67c96fec96560",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933982_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933982_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "1e3c3463658ac65c0a8601c4427a7be14f26fca8b3b01905c12661081119fddf",
+   "fetched": "2026-12-02T13:34:57Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "5a654696e0050c6036679b539897c2ba",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449933982_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933982_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "0bf7e3b212a457c796dbc5d31e4b80bbf2ab88d4a49c2cb3f8543d192ab2f78a",
+   "fetched": "2026-12-02T13:34:58Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "606e10e096efc166a582001034d17e91",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449934032_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449934032_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "0c51d69f92086e0f576f67062469f4f1ed553f3b25a2f60bc7e749ead003a329",
+   "fetched": "2026-12-02T13:34:58Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "902b80acbc136bb3c481d3872d6f9ffe",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044993/lor_0449934032_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449934032_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "ee6b0d2c577e93fafe9853cde065d608b5925cf9b0bc96afd0190b761ed63b83",
+   "fetched": "2026-12-02T13:34:58Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "4e742109ffc082218235289dfb75fca2",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955392_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955392_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "95e79535a5eea2ec4871494bd95dcd87a6aaf49849c00c60f11a81441ddd7080",
+   "fetched": "2026-12-02T13:34:59Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "dba57c588960914289217ae5318322d7",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955392_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955392_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "eec4587a5775011f2b386b64cd8a7c90d8a0055cc40a2f93f923f6c995515caf",
+   "fetched": "2026-12-02T13:34:59Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "23a140c6577456f5f1f8ce68d4891269",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955393_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955393_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "d81675445f806afdc0687c3ea0705c570823fc42b974d42969b3904d991f75d1",
+   "fetched": "2026-12-02T13:35:00Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "576ff7298d3f5500225f0efd7529aee5",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955393_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955393_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "3ee852498d331fde372951fe6eb3f04515e07c29bcc5d49ca7d201e6b3f7adc1",
+   "fetched": "2026-12-02T13:35:00Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "4d14c1f748e4a0fd183447e827351de9",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955456_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955456_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "e1465bf5706e58c5d0f9806c92cf633ed91bf91d77031f879896b691c33ce827",
+   "fetched": "2026-12-02T13:35:00Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "741f937e9700f3ed4aec588cba236f23",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955456_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955456_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "4749d380df30fe1df2acf8840caf4994eb8f67bbc965f984a4e494ed2f353925",
+   "fetched": "2026-12-02T13:35:01Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "0ad8cd23a50002734d1ee52fd6305265",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955461_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955461_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "3a838be18432ac3da501adc966f17bd70527e43daee68976e88e0a4d308563ce",
+   "fetched": "2026-12-02T13:35:01Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "df997213d9579fa5856eddc0406a2649",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955461_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955461_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "393870cca9fe85ca7fbab98185955c163384c418f5ea0baea4a6b69415a13e99",
+   "fetched": "2026-12-02T13:35:02Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "25497612f3ce545e3228120e96603341",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955466_0x633_sci.fit",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955466_0x633_sci.fit",
+   "bytes": 702720,
+   "sha256": "669df91f57e5b82815f1ba0f5bbbd4ad1cc90855572e49275dbdfae609443d30",
+   "fetched": "2026-12-02T13:35:02Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "ba22c10d86f9fa84a2bd78541c88d56f",
+    "matches": true
+   }
+  },
+  {
+   "path": "NHKELO_2001/data/20200423_044995/lor_0449955466_0x633_sci.lbl",
+   "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955466_0x633_sci.lbl",
+   "bytes": 42880,
+   "sha256": "a1713d82ee652a7731d289211e55a1318359ef9eb7dcfff4643f1751389388cd",
+   "fetched": "2026-12-02T13:35:02Z",
+   "source_hash": {
+    "kind": "MD5 PDS Rings Node volume checksums",
+    "value": "531e1038dae04dedc836fdd3ee19c5f8",
+    "matches": true
+   }
+  }
+ ],
+ "total_bytes": 9692800,
+ "source_hash_checked": 26,
+ "source_hash_failed": 0
+}

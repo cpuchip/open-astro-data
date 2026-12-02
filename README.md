@@ -97,6 +97,13 @@ levels and its source. Hydrogen-like lines are computed from physics and CODATA 
 R. L. Kurucz's public line lists. They are checked against the Atomic Line List and SDSS. No NIST Standard Reference
 Data is used. See [`lines/README.md`](lines/README.md).
 
+## The mirror
+
+[`mirror/`](mirror/) lists the open data sets mirrored at https://mirror.cpuchip.net, with a manifest for each: every
+file's source, sha256 and license, checked against the provider's own published hash where there is one.
+`tools/mirror.py` fetches any set from its original sources and verifies a copy against its manifest. See
+[`mirror/README.md`](mirror/README.md).
+
 ## Adding or correcting an entry
 
 1. Edit `sources.json`. Every entry has the same fields, in the same order: `id`, `name`, `provider`, `kind` (a list

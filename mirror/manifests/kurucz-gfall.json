@@ -1,0 +1,2198 @@
+{
+ "set": "kurucz-gfall",
+ "title": "R. L. Kurucz atomic line lists (gfall)",
+ "license": "None stated. The site \"provides up-to-date public access to my data and programs\"; the re3data record lists Public Domain.",
+ "license_url": "http://kurucz.harvard.edu/",
+ "credit": "R. L. Kurucz, Harvard-Smithsonian Center for Astrophysics, kurucz.harvard.edu",
+ "notes": "The whole /linelists/gfall/ directory as listed on the fetch date. The source publishes no hashes.",
+ "made": "2026-12-02T13:38:15Z",
+ "files": [
+  {
+   "path": "00gffix.readme",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/00gffix.readme",
+   "bytes": 1860,
+   "sha256": "fb7728d0d16bac3c57daa3e13baf9bdd02cb41473cf390ef1dfa75449a2ae43f",
+   "fetched": "2026-12-02T13:36:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "changesall.tab",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/changesall.tab",
+   "bytes": 534,
+   "sha256": "2291283c003bfa26f3a4ee14acaa678ffaa6dd5d51f1a0cb92fa57c41556ffe2",
+   "fetched": "2026-12-02T13:36:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "creationdates.dat",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/creationdates.dat",
+   "bytes": 21372,
+   "sha256": "725b1c9126996bd9a8dbba4db4b6a7993291ecc59ab08824bf51d67a910655ee",
+   "fetched": "2026-12-02T13:36:27Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0100.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0100.all",
+   "bytes": 186620,
+   "sha256": "a29b79785726f7043fce2693b62ef84f9fc52bc371ea0fb999ca12df56cebe02",
+   "fetched": "2026-12-02T13:36:27Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0200.4026",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0200.4026",
+   "bytes": 924,
+   "sha256": "b957c694e2434acc0bcba695077913ab5825bb2699f7e33ef6fdb179ad900035",
+   "fetched": "2026-12-02T13:36:27Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0200.4471",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0200.4471",
+   "bytes": 924,
+   "sha256": "6dfbdd1039dfeec7291570b3b5257018fe012146a3f25e73f103c0fd9be3ef3b",
+   "fetched": "2026-12-02T13:36:27Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0200.all",
+   "bytes": 252805,
+   "sha256": "9af52913edd850e5ecf7d8f0eb22b757da7b8f484871527ba49aeae1b6fff861",
+   "fetched": "2026-12-02T13:36:27Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0201.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0201.all",
+   "bytes": 72695,
+   "sha256": "8542fa1fc6ef417294cef505cf99352ceb4324b692bc0a4e1d51de7f7ed96536",
+   "fetched": "2026-12-02T13:36:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0300.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0300.all",
+   "bytes": 88040,
+   "sha256": "317eba29b9076e1fbe864422c0880434a849529aa78526168cb4458b3095523a",
+   "fetched": "2026-12-02T13:36:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0301.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0301.all",
+   "bytes": 22010,
+   "sha256": "8d3d7062a3e24bbe4498836628158e45ff5e6d55043289decb4075ff4129800a",
+   "fetched": "2026-12-02T13:36:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0400.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0400.all",
+   "bytes": 8215,
+   "sha256": "ed1609bbd96c653495e1e725a7f5c12e6020f9fbf1a1efe8fa25b5a0b512f79a",
+   "fetched": "2026-12-02T13:36:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0401.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0401.all",
+   "bytes": 36270,
+   "sha256": "bff0b7ce4c0b0c2aa167513c35bcd33bdb4e8df1104013c03dedb1d9c228cef1",
+   "fetched": "2026-12-02T13:36:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0402.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0402.all",
+   "bytes": 4495,
+   "sha256": "5920ab6cb63a54251a780713859d5fea0dbad9e9c624294103978008f63904d7",
+   "fetched": "2026-12-02T13:36:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0500.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0500.all",
+   "bytes": 18290,
+   "sha256": "ccb54d2f601ff14a7ae11c0e35cd2233993dbac62f7caf17e10b22a6e7847d02",
+   "fetched": "2026-12-02T13:36:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0501.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0501.all",
+   "bytes": 6820,
+   "sha256": "d0b55c7daa019071aab43eaf4ec95ee0221cdf1c4212363b5f6847da4f6bc46a",
+   "fetched": "2026-12-02T13:36:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0502.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0502.all",
+   "bytes": 20305,
+   "sha256": "28d4b3570493ad41e8f115eedab2dbe569f78709c13ee4123aaed1a441579537",
+   "fetched": "2026-12-02T13:36:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0503.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0503.all",
+   "bytes": 1240,
+   "sha256": "558498af89a6f0c8efc59a55889744652183d5909cdbe53091d162e531123ed0",
+   "fetched": "2026-12-02T13:36:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0600.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0600.all",
+   "bytes": 1217060,
+   "sha256": "c2421db5906ccaa9359f36396deecaae16a56f33de7a5dcc15825b3f7256f67d",
+   "fetched": "2026-12-02T13:36:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0601.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0601.all",
+   "bytes": 151745,
+   "sha256": "382f3051a00755316f0fe87fbcd12095286a7bd20de682189812b9eeb68561be",
+   "fetched": "2026-12-02T13:36:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0602.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0602.all",
+   "bytes": 76415,
+   "sha256": "1bf809b6d331febac76c7ac675d7031f13953190878e2483621aebe86a398a45",
+   "fetched": "2026-12-02T13:36:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0603.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0603.all",
+   "bytes": 31155,
+   "sha256": "d275bfe0df95e370f7ee1a93de36d0d43608c120693a08ea2522a94309d0ba47",
+   "fetched": "2026-12-02T13:36:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0700.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0700.all",
+   "bytes": 1039740,
+   "sha256": "9240d225c1da9c4ada61bf8c1d3e3ee60d728606850fb21cc66eaf2fc2e51a96",
+   "fetched": "2026-12-02T13:36:31Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0701.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0701.all",
+   "bytes": 237615,
+   "sha256": "fe7380af62183c0937134b448888ae2f320d19c19290b53575f8687a0aa4e43c",
+   "fetched": "2026-12-02T13:36:31Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0702.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0702.all",
+   "bytes": 62310,
+   "sha256": "36896bfcaee51896fa6145c89a82b3b6bfd5f2671adbd69c771bd2ca0afbba1f",
+   "fetched": "2026-12-02T13:36:31Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0703.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0703.all",
+   "bytes": 77345,
+   "sha256": "dbd87b0ebb09e084fd907c3a90ccb693a270e22e557b38a773b08f6fa35cd5cc",
+   "fetched": "2026-12-02T13:36:32Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0704.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0704.all",
+   "bytes": 36115,
+   "sha256": "f1e591a5cb4f3c15cfdbc26ea8d15275a4ffcfc5b633f64dd6b3d571187ed22a",
+   "fetched": "2026-12-02T13:36:32Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0705.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0705.all",
+   "bytes": 3720,
+   "sha256": "48bb293348ed15f2de893bab96337248936efef633d51871aa15faec3969f2a1",
+   "fetched": "2026-12-02T13:36:32Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0800.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0800.all",
+   "bytes": 197625,
+   "sha256": "5f6fce8aa4226b6c827b841d9657ffe07c26c24c7eb49667433ece8461809ba1",
+   "fetched": "2026-12-02T13:36:32Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0801.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0801.all",
+   "bytes": 338210,
+   "sha256": "7d63a037c0407869f36d61c8c440eae9f2edb0a148c52218397ede29b573c228",
+   "fetched": "2026-12-02T13:36:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0802.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0802.all",
+   "bytes": 165695,
+   "sha256": "db04048beb40747877de5667ea5aa7fe250010ed2284f1211a64fde185e274bd",
+   "fetched": "2026-12-02T13:36:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0803.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0803.all",
+   "bytes": 85250,
+   "sha256": "82c086620218a4288389795c0685cc2086a5a3658b6ec2fe556d4a081a8ff634",
+   "fetched": "2026-12-02T13:36:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0804.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0804.all",
+   "bytes": 81995,
+   "sha256": "7306aef3d13c60984edc9f3e451511de343fa030cdc320e92c6d05d49b87bf8b",
+   "fetched": "2026-12-02T13:36:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0805.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0805.all",
+   "bytes": 33790,
+   "sha256": "b13385caef4fdeec27fa7aad85fe9411010ca564846a50f993692cec1a9e1e8c",
+   "fetched": "2026-12-02T13:36:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0900.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0900.all",
+   "bytes": 248310,
+   "sha256": "927724e1394e6c4e030121d5bdec6c2f24e51bd1d8e0cd30687a853bf5096fdb",
+   "fetched": "2026-12-02T13:36:34Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0901.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0901.all",
+   "bytes": 239940,
+   "sha256": "e586221aa605542da11cbba3d7f4508cae7326b183a8a2a168806644740c202d",
+   "fetched": "2026-12-02T13:36:34Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0902.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0902.all",
+   "bytes": 579235,
+   "sha256": "3ee09351f08d3030de0fbc550212e459a8b9b3c837c4de0d96307322d86e5986",
+   "fetched": "2026-12-02T13:36:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0903.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0903.all",
+   "bytes": 125085,
+   "sha256": "9f8f23e53aabe84f750539cb7d3fd05d2ab4638b1ec7d3722f3e69c5f3fae756",
+   "fetched": "2026-12-02T13:36:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0904.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0904.all",
+   "bytes": 42315,
+   "sha256": "26a5251b1c3ba6d2b219f1e0abdd63f918d084c16fe3f280c57ad7b3753125da",
+   "fetched": "2026-12-02T13:36:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf0905.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf0905.all",
+   "bytes": 2015,
+   "sha256": "0182eb669e600f0b111b2ea95e59b813b149a4157060db58d37ce99322d04e2d",
+   "fetched": "2026-12-02T13:36:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1000.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1000.all",
+   "bytes": 613025,
+   "sha256": "cf85a9c11537ff4eb00b5dde8650e2b77fb4d24a73bcf0399036d4866b1a7808",
+   "fetched": "2026-12-02T13:36:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1001.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1001.all",
+   "bytes": 865675,
+   "sha256": "ec8243e0dc2ea045c25904daa7d0ebd0829c6c81df1fd28a32da34eaadd0b805",
+   "fetched": "2026-12-02T13:36:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1002.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1002.all",
+   "bytes": 68045,
+   "sha256": "e3a904af8b199957131e9c49c4e86411811891b3a81db83dc631da118ce017f4",
+   "fetched": "2026-12-02T13:36:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1003.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1003.all",
+   "bytes": 93620,
+   "sha256": "61b89351e7d40ae614299261ec4b55d1dd7f1630db6e601f41dbba5bd2f24419",
+   "fetched": "2026-12-02T13:36:37Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1004.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1004.all",
+   "bytes": 32395,
+   "sha256": "64b764845edf773f6b900e00f0577d43e53d240d813f24d5db31337e52e63d71",
+   "fetched": "2026-12-02T13:36:37Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1005.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1005.all",
+   "bytes": 9145,
+   "sha256": "d08c800952915d07d7d2a5b2ae0ea8b9ef901f1b7acaa43ed137933dd6c0a1ca",
+   "fetched": "2026-12-02T13:36:37Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1100.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1100.all",
+   "bytes": 59675,
+   "sha256": "8216f39c6b3a26655651e00ae2856888d7f5b6287dc5086ab0d43139c13ded9b",
+   "fetched": "2026-12-02T13:36:37Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1101.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1101.all",
+   "bytes": 28055,
+   "sha256": "e95dee2bd77ef96922826918936933722cc195c7ed9629fa7859697055cfd5f4",
+   "fetched": "2026-12-02T13:36:37Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1102.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1102.all",
+   "bytes": 86645,
+   "sha256": "bfeda5d4b900050b079938f14b45247c9218e667c18b7ee13cd19afafa5c273f",
+   "fetched": "2026-12-02T13:36:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1103.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1103.all",
+   "bytes": 21080,
+   "sha256": "f9ea267c8408e890c52c35154975dbf69a54ae69dbcfe3ecb396142763f71da8",
+   "fetched": "2026-12-02T13:36:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1104.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1104.all",
+   "bytes": 39525,
+   "sha256": "e9fe3b0966591d7ba215a83c445ba50b086fb16bf5d9cba60b0c9ab1f97b43bc",
+   "fetched": "2026-12-02T13:36:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1105.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1105.all",
+   "bytes": 69905,
+   "sha256": "fc6389f45c7c2142d5c74313119874c4e33ebb8da94869d605e6df25b18f372f",
+   "fetched": "2026-12-02T13:36:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1200.all",
+   "bytes": 430192,
+   "sha256": "861c0ddd69e32525ca83327d7879a355eedf56872b98657cc00c112c8fb4a650",
+   "fetched": "2026-12-02T13:36:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1201.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1201.all",
+   "bytes": 89900,
+   "sha256": "aec1d84e33d971399d5fd8069720fc1c71e4c03fd1d1839c0224164b6047c9d6",
+   "fetched": "2026-12-02T13:36:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1202.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1202.all",
+   "bytes": 131130,
+   "sha256": "64ed7d647a9b92a27eee4c7942e8248d607dcfefa04e99c1ad707625323dca60",
+   "fetched": "2026-12-02T13:36:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1203.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1203.all",
+   "bytes": 41540,
+   "sha256": "ee561143033fc91ef77d5763c64a419860de18e6f8c492d010333ed4cace656c",
+   "fetched": "2026-12-02T13:36:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1204.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1204.all",
+   "bytes": 24800,
+   "sha256": "523eb07d50c6878af0d48357fc7c0463293db62c8f4058bcaf0733326fd559f7",
+   "fetched": "2026-12-02T13:36:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1205.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1205.all",
+   "bytes": 45260,
+   "sha256": "3593fb7a26434fde8fa0dd4c7a383e3fa274e3190e460ea4ae1d9fea1b5924b0",
+   "fetched": "2026-12-02T13:36:40Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1300.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1300.all",
+   "bytes": 134850,
+   "sha256": "c9d02e6de21ecf52e9ef0ddbaa9ecfb1c06a1ece80828695d67bf78509107086",
+   "fetched": "2026-12-02T13:36:40Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1301.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1301.all",
+   "bytes": 493520,
+   "sha256": "5245199232ad5a159841ca5d5f686d221355455b257e8ad8a1503f5648a7510b",
+   "fetched": "2026-12-02T13:36:40Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1302.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1302.all",
+   "bytes": 57195,
+   "sha256": "184d76b3f20e5a826b2aae1ece99d04a61ecc46112b9eee426762a8bf8341e76",
+   "fetched": "2026-12-02T13:36:41Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1303.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1303.all",
+   "bytes": 22785,
+   "sha256": "97ea01615d8305544f31d2ec8252319421caec9ecd1e6cf5fdcf6c9b69bfce86",
+   "fetched": "2026-12-02T13:36:41Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1304.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1304.all",
+   "bytes": 13950,
+   "sha256": "3f5044dfd0d68c13c1ebb622248a073987c1c2221b4e0dbee8b3c3d3b38a8706",
+   "fetched": "2026-12-02T13:36:41Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1305.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1305.all",
+   "bytes": 17825,
+   "sha256": "37cd9aa38d7403abbd664aa41c2940276d607859f39f7a89c064ada0ff73132d",
+   "fetched": "2026-12-02T13:36:41Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1400.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1400.all",
+   "bytes": 1059425,
+   "sha256": "d371f7b10005245bc22f84407f2b25624c2cd7a50c61243f3ea9ed5a1e9cd2a2",
+   "fetched": "2026-12-02T13:36:42Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1401.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1401.all",
+   "bytes": 142445,
+   "sha256": "f29a6989f3171aa32da8728057288216e7ce5750b2e8a7ce33455a40d72ddd16",
+   "fetched": "2026-12-02T13:36:42Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1402.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1402.all",
+   "bytes": 237925,
+   "sha256": "29b3bd5304e0dbfa0c0a7c4ddc2583457a9e429bd02d5c988c6da09e408e4c2c",
+   "fetched": "2026-12-02T13:36:42Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1403.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1403.all",
+   "bytes": 50530,
+   "sha256": "2f5a8ca31e7f182911cda1c34422b1a50939082cd8f49af28e932d8d17ce1918",
+   "fetched": "2026-12-02T13:36:42Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1404.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1404.all",
+   "bytes": 20305,
+   "sha256": "0ee484cf1c18c60edad6740563a171c3cb885ac1b7e674095119f802c3c6068c",
+   "fetched": "2026-12-02T13:36:43Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1405.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1405.all",
+   "bytes": 8060,
+   "sha256": "1f047343496c9f351fc2db7d19a749cf1963642afd996d1237610265faa239b8",
+   "fetched": "2026-12-02T13:36:43Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1500.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1500.all",
+   "bytes": 188790,
+   "sha256": "54f1b94a75af0323e629d58d27b32f6e7a2e1003fd4ddf6a68734b4176600e68",
+   "fetched": "2026-12-02T13:36:43Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1501.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1501.all",
+   "bytes": 169725,
+   "sha256": "f0b8abd6fa24b7e5abf8cf0b2ff0f88eed364934f34c492a7e0be86d002bb3bf",
+   "fetched": "2026-12-02T13:36:43Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1502.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1502.all",
+   "bytes": 25265,
+   "sha256": "47f19b3a3e3a5fa7f315f12ebc93f4055e235a7239af166040ef38116bd0fa32",
+   "fetched": "2026-12-02T13:36:43Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1503.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1503.all",
+   "bytes": 30690,
+   "sha256": "1fb556962474c85cfcb595d2336adba5ef6a9cc5fdefb50854026eda798aec1d",
+   "fetched": "2026-12-02T13:36:44Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1504.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1504.all",
+   "bytes": 34255,
+   "sha256": "48efc6bf21486bccd99cb94369787fa13b31031a14e1f45508b7fe2982453d99",
+   "fetched": "2026-12-02T13:36:44Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1505.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1505.all",
+   "bytes": 1395,
+   "sha256": "2174a4824f6729b08cdc2cd77ffa7cedcb34c2e9635694e8108f75a0294f4f0e",
+   "fetched": "2026-12-02T13:36:44Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1600.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1600.all",
+   "bytes": 129270,
+   "sha256": "e19402fec8075a1dec0cc3e9ff30435e2849d278bc33436a40cbc50dc09ce659",
+   "fetched": "2026-12-02T13:36:44Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1601.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1601.all",
+   "bytes": 115010,
+   "sha256": "b520e8d32b5128b4779fd5333edb3d07d52a08f1a161645a66dcdfc420a8490f",
+   "fetched": "2026-12-02T13:36:44Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1602.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1602.all",
+   "bytes": 29605,
+   "sha256": "a71d3fb8d4054b9ac1ee516a0f4bef2fa03ace4d5d8d57f28869abf8de0bb7d1",
+   "fetched": "2026-12-02T13:36:45Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1603.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1603.all",
+   "bytes": 11315,
+   "sha256": "547802fd171911a505840a0095659ea8755ff032c5d5a2dfbc3f7d424a1bacce",
+   "fetched": "2026-12-02T13:36:45Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1604.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1604.all",
+   "bytes": 6355,
+   "sha256": "f3fe138b2ee039d2594f21c49c2c6f29d18f18c83678dea0ee739c64235f940e",
+   "fetched": "2026-12-02T13:36:45Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1605.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1605.all",
+   "bytes": 23560,
+   "sha256": "fbb70bcfebdcaecdb6742389b537cd24c34cca26c6558abbade7be4491913d1a",
+   "fetched": "2026-12-02T13:36:45Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1700.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1700.all",
+   "bytes": 541105,
+   "sha256": "ca692c15c2ede85bd3e0ab35aae81bf276a1fba95f6f7b54ab7048a3726bf0bc",
+   "fetched": "2026-12-02T13:36:45Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1701.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1701.all",
+   "bytes": 224750,
+   "sha256": "e35264334fca35d58235c327cb423dedc5eeaf9b0e1f3c03c005cfdbf00a1a9e",
+   "fetched": "2026-12-02T13:36:46Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1702.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1702.all",
+   "bytes": 111445,
+   "sha256": "cb1ebbb3230d0558468932c0b419dde496f07f330cea38ae5eb73b8475e9a561",
+   "fetched": "2026-12-02T13:36:46Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1703.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1703.all",
+   "bytes": 20770,
+   "sha256": "196cb1eb00297bd44e08288df9c77e0ac40d26f69863fde4ee7c4dd92483464b",
+   "fetched": "2026-12-02T13:36:46Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1704.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1704.all",
+   "bytes": 11005,
+   "sha256": "122707816faee34c40bb84778ea12f7706aacec502d51c2ce6ecae4a1d5b07f3",
+   "fetched": "2026-12-02T13:36:46Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1800.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1800.all",
+   "bytes": 550715,
+   "sha256": "95df292dc9e66800880b3e075a33f9e9a56e3494a149cac98fd1f5dd32da14f5",
+   "fetched": "2026-12-02T13:36:47Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1801.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1801.all",
+   "bytes": 1082210,
+   "sha256": "ac8e18c5a95cf5497f7b8df9943939ba044a382b0ef3863c8dc80accf428ea1c",
+   "fetched": "2026-12-02T13:36:47Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1802.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1802.all",
+   "bytes": 156240,
+   "sha256": "25df3f72f4e2b7359fd119e91a2f78aa52dd64c72d2f2e67002dbdc310fca3c2",
+   "fetched": "2026-12-02T13:36:48Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1803.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1803.all",
+   "bytes": 23095,
+   "sha256": "9555c87ad42a73391ed72d0463ed3491cf2c62032199fc714f8f5e2eaa7096bf",
+   "fetched": "2026-12-02T13:36:48Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1804.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1804.all",
+   "bytes": 8680,
+   "sha256": "2d7260f9e668c76b3fc241ee8ddda6e95379bcf77773b21e74cc3656f4210310",
+   "fetched": "2026-12-02T13:36:48Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1900.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1900.all",
+   "bytes": 108810,
+   "sha256": "329f431f447ec70e75127e43361acb0f827cf918448faf50f33604945a60f674",
+   "fetched": "2026-12-02T13:36:48Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1901.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1901.all",
+   "bytes": 10385,
+   "sha256": "ce3a13690a68e117c125480f2bcebf2430b6db22fd469c0688c60af53e9aebe8",
+   "fetched": "2026-12-02T13:36:48Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1902.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1902.all",
+   "bytes": 35960,
+   "sha256": "91b3946d12a35481671bcb26b13de5db6549b4f904ad79be6b899d99b0441bb1",
+   "fetched": "2026-12-02T13:36:48Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1903.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1903.all",
+   "bytes": 10075,
+   "sha256": "618176242ed6a8523ac2ca01bbbd3548965ff812ae6f1e42cb28ec9d569f95c1",
+   "fetched": "2026-12-02T13:36:48Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf1904.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf1904.all",
+   "bytes": 19220,
+   "sha256": "599f1bcd68b25bd88132074de4e26a6609b89ad22e73c3efbc39a95a3e02b066",
+   "fetched": "2026-12-02T13:36:49Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2000.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2000.all",
+   "bytes": 1992990,
+   "sha256": "85410bce338bba778f63c046c2adaa89f709e95be0fc435d5038c454b53dd3c2",
+   "fetched": "2026-12-02T13:36:49Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2001.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2001.all",
+   "bytes": 146630,
+   "sha256": "336bbb97776496c08fbecb97985ec3c251f94d944df42c4bbaf45e1c87438a0d",
+   "fetched": "2026-12-02T13:36:50Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2002.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2002.all",
+   "bytes": 353400,
+   "sha256": "cbd963e61b620ceec2688c96622b34ab83a69089d29305a1a388b962bcf502a8",
+   "fetched": "2026-12-02T13:36:50Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2003.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2003.all",
+   "bytes": 63550,
+   "sha256": "f78a0dc3f10578d167ad46e3fa72084f43ac71c782533339902bcc1d23e99ac9",
+   "fetched": "2026-12-02T13:36:50Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2004.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2004.all",
+   "bytes": 18755,
+   "sha256": "de5a1bd14749ed2c3fd1d9471ce1b88b37d350cb36ff29e95b0f2bf36b2ad103",
+   "fetched": "2026-12-02T13:36:50Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2005.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2005.all",
+   "bytes": 17205,
+   "sha256": "e462000a5380cf232681093007265f0f7ac519000bd42ce5dade753baea2db59",
+   "fetched": "2026-12-02T13:36:51Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2006.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2006.all",
+   "bytes": 11160,
+   "sha256": "99e5e329a2b95bba96f677eea5b1233beded41b2ffe827437350875227d6d6d6",
+   "fetched": "2026-12-02T13:36:51Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2007.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2007.all",
+   "bytes": 28985,
+   "sha256": "2e1e3ae79346b3d21959995c61ccbc7fe8cf0fb6a3ceca34c41e464fae053f6b",
+   "fetched": "2026-12-02T13:36:51Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2008.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2008.all",
+   "bytes": 99355,
+   "sha256": "4923578feddd8833938da9f3219b52790a0f5ff03dcb446d35decaffcc1059d9",
+   "fetched": "2026-12-02T13:36:51Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2100.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2100.all",
+   "bytes": 1130105,
+   "sha256": "99b85f501d0cb5a0817e3bd668bd2f528af99285b18e02f32d1f43cbc57f4a6c",
+   "fetched": "2026-12-02T13:36:52Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2101.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2101.all",
+   "bytes": 524985,
+   "sha256": "b5e84d0785a5dcffc47084d59d3c5f405cfdfa1b4a3b3f1223cac83d3ca458ad",
+   "fetched": "2026-12-02T13:36:52Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2102.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2102.all",
+   "bytes": 35030,
+   "sha256": "a891626babe152576aa3ad41502cc202a652fb36e42924cd66f9e4bd00798c34",
+   "fetched": "2026-12-02T13:36:52Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2103.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2103.all",
+   "bytes": 186620,
+   "sha256": "30731cf43948ee574b181f22e2c0e110e941bdfddb4abfd1f06419946172e097",
+   "fetched": "2026-12-02T13:36:53Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2104.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2104.all",
+   "bytes": 5580,
+   "sha256": "ef0fe82d01b5e0d3042fdd481b1587b593c6873e5c31597ea999ce6d9814f68c",
+   "fetched": "2026-12-02T13:36:53Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2105.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2105.all",
+   "bytes": 18445,
+   "sha256": "898db82f1a1abdbbfb5453c600413141f1eef7ff448ff28dfacd1d0fffc5e524",
+   "fetched": "2026-12-02T13:36:53Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2106.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2106.all",
+   "bytes": 19220,
+   "sha256": "4d1d847d0f2e5ce19b06c41be8b049b648298d02872e638e0afa5855f230df86",
+   "fetched": "2026-12-02T13:36:53Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2107.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2107.all",
+   "bytes": 11160,
+   "sha256": "5ed535120fa40357ceea57d07a3a85c97674862d345996b8ef7ae11bf8bd7dda",
+   "fetched": "2026-12-02T13:36:53Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2108.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2108.all",
+   "bytes": 14725,
+   "sha256": "9eb5dd638e3f3b18bbf52598b3271018315aacc0cbb5ef41554ea3016d2a5e2f",
+   "fetched": "2026-12-02T13:36:53Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2200.all",
+   "bytes": 2450085,
+   "sha256": "6e0794987a826a9949ed933a89ae1ddebc3e4ffe167c49d25939a311c8c7b2ef",
+   "fetched": "2026-12-02T13:36:54Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2201.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2201.all",
+   "bytes": 706335,
+   "sha256": "ce91d4c5423b019a94ef215bcf91a51307f4a0ea0d6696153c9b4e627ab1fa42",
+   "fetched": "2026-12-02T13:36:55Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2202.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2202.all",
+   "bytes": 476005,
+   "sha256": "9452f06edbd226b178079311c81073c2529868b467dfd8da6200de751526a111",
+   "fetched": "2026-12-02T13:36:55Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2203.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2203.all",
+   "bytes": 23715,
+   "sha256": "f2043bbe47dc4642057affab343793106b900ee8a22bfa272c98c7c72df9fb4d",
+   "fetched": "2026-12-02T13:36:55Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2204.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2204.all",
+   "bytes": 68975,
+   "sha256": "74ce0e86f07753b3cca01ff2a68131517df6f23713451c7ae40d19077fcd00b5",
+   "fetched": "2026-12-02T13:36:56Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2205.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2205.all",
+   "bytes": 11935,
+   "sha256": "f7b511b7829fa73d04a7ddbdbfb5bd6ca0b16e784003ea2c2cfcfb52d271e369",
+   "fetched": "2026-12-02T13:36:56Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2206.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2206.all",
+   "bytes": 22165,
+   "sha256": "704fc53c91a9992a99eb29e0b323f85622f96e0bd65677e862393006fb5a1271",
+   "fetched": "2026-12-02T13:36:56Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2207.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2207.all",
+   "bytes": 19840,
+   "sha256": "9aae953c3015c84f816b9e89177c563409cf9df68f1734b682e7c828afc833ab",
+   "fetched": "2026-12-02T13:36:56Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2208.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2208.all",
+   "bytes": 11780,
+   "sha256": "f57c93adfa771ce5e03eed6ecf4d4657f261c7ddf8f4ff9dd0e6b6e5153da82f",
+   "fetched": "2026-12-02T13:36:56Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2300.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2300.all",
+   "bytes": 2581060,
+   "sha256": "300da04a03b4bca4800252e83590aba67447b2164bec48c17db17d0a27f593c8",
+   "fetched": "2026-12-02T13:36:57Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2301.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2301.all",
+   "bytes": 1465525,
+   "sha256": "e722d0b468e3c30db66d98321d5af534a7782b2a0faf2e75eed608f160802175",
+   "fetched": "2026-12-02T13:36:58Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2302.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2302.all",
+   "bytes": 1308045,
+   "sha256": "c1de355817280a9d831960e1b40152faab7e5a164178154fcdf955d8ba5d6dcb",
+   "fetched": "2026-12-02T13:36:58Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2303.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2303.all",
+   "bytes": 192975,
+   "sha256": "77fef432a7281fbc92b3dbc0c18731540fc4981cb7890e1328c7b6c18dfaa562",
+   "fetched": "2026-12-02T13:36:59Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2304.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2304.all",
+   "bytes": 62310,
+   "sha256": "bc8138aedca78c6bce936cc5eaa776d737da5aabdc645ad784e40a169bdc8345",
+   "fetched": "2026-12-02T13:36:59Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2305.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2305.all",
+   "bytes": 66650,
+   "sha256": "de3e1b3fca6acb302d1d5baf40cb0f69498bd664ea0483de648d0d4b17bb55fa",
+   "fetched": "2026-12-02T13:36:59Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2306.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2306.all",
+   "bytes": 5580,
+   "sha256": "5cb25a6667d1fb438c0366e1d1fa2c9ac1e44cea3a3a8a7add55603df3af7bd4",
+   "fetched": "2026-12-02T13:36:59Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2307.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2307.all",
+   "bytes": 14260,
+   "sha256": "95e7e74c9db7e82ad2b4c1018ba9c117f37f2380293ebd2815bce0a4d42eb941",
+   "fetched": "2026-12-02T13:36:59Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2308.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2308.all",
+   "bytes": 17205,
+   "sha256": "f374c41c7e6291f93eaab41f5d143bbbf35e20f4ad9b8e567b4a709b1aa0a560",
+   "fetched": "2026-12-02T13:36:59Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2400.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2400.all",
+   "bytes": 2572535,
+   "sha256": "b471d0629a336b24e1eeb5460f46f919f0e9408c5c01518f8c0839eda7cc2784",
+   "fetched": "2026-12-02T13:37:00Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2401.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2401.all",
+   "bytes": 5633475,
+   "sha256": "166b4839fac2a14b6485d16a969aaee2a839027a74a7ce8a6ba77bb089ab31b3",
+   "fetched": "2026-12-02T13:37:02Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2402.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2402.all",
+   "bytes": 738885,
+   "sha256": "7d3032f3cbcf1e42160e07cce4a60e060459ff4c22b1dc4abf38b0a223ea6ee5",
+   "fetched": "2026-12-02T13:37:02Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2403.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2403.all",
+   "bytes": 378665,
+   "sha256": "bba43e2c08bc2c7331007a65d3664598d023aa6859881d536afbab2214193f79",
+   "fetched": "2026-12-02T13:37:02Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2404.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2404.all",
+   "bytes": 38595,
+   "sha256": "7f037417cee400eb6f6f81ce7515e6a9ad311943b8d5b54b560a82ec2375a0c4",
+   "fetched": "2026-12-02T13:37:03Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2405.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2405.all",
+   "bytes": 49290,
+   "sha256": "5dc33e9210e432cf4e9953e374ba4298b4e62733f59b2a5939fc9b244a9ba0a6",
+   "fetched": "2026-12-02T13:37:03Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2406.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2406.all",
+   "bytes": 83390,
+   "sha256": "4aa117a90198a5eb1a47d669d12ba2fd28a2c6f2482bc37398c2904f30e85741",
+   "fetched": "2026-12-02T13:37:03Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2407.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2407.all",
+   "bytes": 5425,
+   "sha256": "2c6b3ef8ea6f25de8765c889f65ce786a046cf91833ccb1fcf9ca30e460cd24e",
+   "fetched": "2026-12-02T13:37:03Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2408.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2408.all",
+   "bytes": 12400,
+   "sha256": "e4455190657b5df668c34ee73c1effd81c314f4c60acd4ec64cc7a5eeeb23529",
+   "fetched": "2026-12-02T13:37:03Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2500.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2500.all",
+   "bytes": 1532175,
+   "sha256": "850c89ac85f4491074ee0b86f0d6227f7e3275b82c195b80d5991425fcfa1bf0",
+   "fetched": "2026-12-02T13:37:04Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2501.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2501.all",
+   "bytes": 3075200,
+   "sha256": "04a5e5b0b3d96b62c2b1a65b3309a8892d87a67e08e7031529d9dd9ac933928f",
+   "fetched": "2026-12-02T13:37:05Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2502.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2502.all",
+   "bytes": 1985860,
+   "sha256": "79b832eb43deb21fa41ab22fc53ca6b4894dbfff628bc2b4b742844ce9b0593f",
+   "fetched": "2026-12-02T13:37:06Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2503.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2503.all",
+   "bytes": 192665,
+   "sha256": "4bd65cb39d18fd27346468f06c0ea7063b2cfe357c71bdcb625c91ab5061fd81",
+   "fetched": "2026-12-02T13:37:06Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2504.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2504.all",
+   "bytes": 140740,
+   "sha256": "7c9c2cca271e566d5e3e67ec8819ae3eff091e2d6a47763cfba490a87471d9f2",
+   "fetched": "2026-12-02T13:37:06Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2505.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2505.all",
+   "bytes": 209405,
+   "sha256": "8bbe67f5b8171c93cf737e1111e8a595693f205c33c9c0d4d03d6a155b8e7f83",
+   "fetched": "2026-12-02T13:37:07Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2506.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2506.all",
+   "bytes": 10075,
+   "sha256": "1d9eab0576df71828e849ea6db6f1d29d7b390ad54234b690362721c08774084",
+   "fetched": "2026-12-02T13:37:07Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2507.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2507.all",
+   "bytes": 18910,
+   "sha256": "16f9aadcc73b6dfbd08f55d8fa99a71c51e8d6e07394b8bc52705e2cf5347ee2",
+   "fetched": "2026-12-02T13:37:07Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2508.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2508.all",
+   "bytes": 6045,
+   "sha256": "7a75e389b160b3fe91060ab507f968f4c836c7e7aacc3b682a4069cd8d6908e5",
+   "fetched": "2026-12-02T13:37:07Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2600.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2600.all",
+   "bytes": 6993290,
+   "sha256": "eba61c86de416a9622b697ad6fc2b418178dd387fa3e6711656e2d4c57f7ae76",
+   "fetched": "2026-12-02T13:37:09Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2601.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2601.all",
+   "bytes": 7101325,
+   "sha256": "2f1a8b1f27692a13e487a089084160c2ee99d5d44adb4686adbe33b418795ac4",
+   "fetched": "2026-12-02T13:37:10Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2602.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2602.all",
+   "bytes": 3574145,
+   "sha256": "5110e4efcd8031f88d0a6db27f3530a28046916c61954b2eeea5e438bbde3b5d",
+   "fetched": "2026-12-02T13:37:11Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2603.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2603.all",
+   "bytes": 1224035,
+   "sha256": "611e848af74c25fbe9d6ad7741e2865a289de661ab01bb55400326610944a4d5",
+   "fetched": "2026-12-02T13:37:12Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2604.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2604.all",
+   "bytes": 568850,
+   "sha256": "39e1d98bad0df224cb28636ebf187f2acc4c544f83dd632f6efcae5a2a89f238",
+   "fetched": "2026-12-02T13:37:12Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2605.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2605.all",
+   "bytes": 170500,
+   "sha256": "bcf9889f50b29932e1b34cdaee2449d3f52ea3d0a297359f37344692a5d0bd08",
+   "fetched": "2026-12-02T13:37:13Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2606.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2606.all",
+   "bytes": 146010,
+   "sha256": "705fefbecd7dbd56ee10ba79d64f914a79e610974855500116598f0a31af9d65",
+   "fetched": "2026-12-02T13:37:13Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2607.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2607.all",
+   "bytes": 9610,
+   "sha256": "17d1edbc1e68d3ae823ad14a96467888b4b9e3cd0a70c9466c965be6201027ed",
+   "fetched": "2026-12-02T13:37:13Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2608.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2608.all",
+   "bytes": 21390,
+   "sha256": "ced8066b82c9bf625601dcc7bb423b3b6188e102b59d75d1f48a0e50b3b7cda5",
+   "fetched": "2026-12-02T13:37:13Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2700.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2700.all",
+   "bytes": 1531248,
+   "sha256": "1cb84ddd12af1ac04c980a9da376c422c0ef21ea07366f679ce69a882a8dfc7a",
+   "fetched": "2026-12-02T13:37:14Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2701.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2701.all",
+   "bytes": 950460,
+   "sha256": "90132c8dd9d8f939adf1bdc409317c50ca07f8093ae7934115d293b25d804638",
+   "fetched": "2026-12-02T13:37:15Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2702.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2702.all",
+   "bytes": 632555,
+   "sha256": "9bf234b80236dcb89965a54d7943108309f26fd1015ebbccd5743ddb83db66be",
+   "fetched": "2026-12-02T13:37:16Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2703.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2703.all",
+   "bytes": 1302620,
+   "sha256": "ce7a242cd32ffc4ab42593272cd33b88893f5cb49ca046e1388a0ba315e694c3",
+   "fetched": "2026-12-02T13:37:17Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2704.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2704.all",
+   "bytes": 1201405,
+   "sha256": "5495230f3ed508910f4652f4480cf4f293d027e8326ed8c3841e570cd1915215",
+   "fetched": "2026-12-02T13:37:18Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2705.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2705.all",
+   "bytes": 563425,
+   "sha256": "15b4f777f681e549f9999e1052c32a194ec50ac945ef6579b845994d96118b8e",
+   "fetched": "2026-12-02T13:37:18Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2706.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2706.all",
+   "bytes": 67735,
+   "sha256": "8c290787cb09c8d7efe9c9c720c60e1d3f72fad1394e6059fffa9e0789c2dfc5",
+   "fetched": "2026-12-02T13:37:18Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2707.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2707.all",
+   "bytes": 45570,
+   "sha256": "0742ae4e943f28ef5e240bbc7ebde4afbec4aed458cc7e70acfb11dd20d91393",
+   "fetched": "2026-12-02T13:37:19Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2708.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2708.all",
+   "bytes": 8835,
+   "sha256": "abad0d61fd0ff6ff25dcbd618c554a05317ed31845cc45f0c09d0c46a0a67972",
+   "fetched": "2026-12-02T13:37:19Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2800.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2800.all",
+   "bytes": 612095,
+   "sha256": "52d88aebef5098c599574848a39003a06ee918446825c8d5b658ac3c4e1fbf83",
+   "fetched": "2026-12-02T13:37:19Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2801.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2801.all",
+   "bytes": 4500580,
+   "sha256": "60993b3cad578d31b2f454899675bbcd87ccb7421b6fca8786bb3550a401b963",
+   "fetched": "2026-12-02T13:37:21Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2802.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2802.all",
+   "bytes": 1481180,
+   "sha256": "811710608fe33d7b4f424f6daf9a52b62d07ba2befee27c963fcc16560f6af97",
+   "fetched": "2026-12-02T13:37:22Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2803.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2803.all",
+   "bytes": 848005,
+   "sha256": "6789093fc0b79580d3838a1bd51582c02ecb7c42dd01b6e81081427e0bfff6b3",
+   "fetched": "2026-12-02T13:37:22Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2804.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2804.all",
+   "bytes": 1527835,
+   "sha256": "7b2440eb4f325e50236cc512115c44ec499a4ec3ec237b1864a6544c5de8347e",
+   "fetched": "2026-12-02T13:37:23Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2805.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2805.all",
+   "bytes": 1116310,
+   "sha256": "d4a2438303270a77a8c23b815629ef7880c734d776684575ec9630573f91860f",
+   "fetched": "2026-12-02T13:37:24Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2806.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2806.all",
+   "bytes": 35650,
+   "sha256": "2860ef51ba2d5719e63c30a83f8c54dc11b7b8f66034798ff9db19f7b830fbda",
+   "fetched": "2026-12-02T13:37:24Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2807.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2807.all",
+   "bytes": 31620,
+   "sha256": "8c55ab4e6ff76f37800e2ab5e33fa315697c040fb1107ab1ddf2b29e0ebb79e0",
+   "fetched": "2026-12-02T13:37:24Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2808.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2808.all",
+   "bytes": 12710,
+   "sha256": "5101cec30d1672d15b22e543b841397248a62290428a0ca434d93a653888f7b3",
+   "fetched": "2026-12-02T13:37:24Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2900.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2900.all",
+   "bytes": 76880,
+   "sha256": "21a1743831825591d0ccf2a0c6b5c859ab53d515608ab64cb5d8d4e0a137dd8e",
+   "fetched": "2026-12-02T13:37:24Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf2901.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf2901.all",
+   "bytes": 712845,
+   "sha256": "d608c7f56ea9b5979971fc5a3e0b6f7e633812309fe359ddbec6928d9b8cfbd9",
+   "fetched": "2026-12-02T13:37:25Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3000.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3000.all",
+   "bytes": 20925,
+   "sha256": "6fbf50f9bae5ef291e1243ed2c5aa06cbc7576430fec987e8a61ca5b190cfedd",
+   "fetched": "2026-12-02T13:37:25Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3001.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3001.all",
+   "bytes": 930,
+   "sha256": "d220385ed0218c15f1e3d0206edc90ca050381acfa6419f3f73def52d6334c6c",
+   "fetched": "2026-12-02T13:37:25Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3002.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3002.all",
+   "bytes": 473215,
+   "sha256": "79096bd949dbdcb8f82f098c1d5e6bb5f8895dc8053b4a308f65b5e36f8b74cb",
+   "fetched": "2026-12-02T13:37:25Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3100.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3100.all",
+   "bytes": 4805,
+   "sha256": "f15388cd1161f70988a992a16a3f91bd23fb98069981e272b5e893bf1f0edea3",
+   "fetched": "2026-12-02T13:37:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3101.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3101.all",
+   "bytes": 465,
+   "sha256": "2c8cb6a6177c07add319785938220c1bccedea766f337bb88db8bce0a0dfd2e9",
+   "fetched": "2026-12-02T13:37:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3200.all",
+   "bytes": 9920,
+   "sha256": "4c838a690f918f2195bfe61b0c0117502b6add94556d988e7da56d3dfc1734bf",
+   "fetched": "2026-12-02T13:37:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3201.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3201.all",
+   "bytes": 3410,
+   "sha256": "7db48cbf4100c68732b024512ee51fe02d13118dff6561fc1671540aa61455b3",
+   "fetched": "2026-12-02T13:37:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3300.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3300.all",
+   "bytes": 17050,
+   "sha256": "e52b8f0d84905b9f43bb29117a9983b2aeacd1350acfba986e5a267ca0c63332",
+   "fetched": "2026-12-02T13:37:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3400.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3400.all",
+   "bytes": 1240,
+   "sha256": "b676f01b3d701718ea53d2b90281ece84e8c20275f5424d34c632549bcdcc7d8",
+   "fetched": "2026-12-02T13:37:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3700.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3700.all",
+   "bytes": 22010,
+   "sha256": "09a4dd9b000abe8dfb40844648b0183f8b37d18a1504b131f29ef97dde609d0b",
+   "fetched": "2026-12-02T13:37:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3800.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3800.all",
+   "bytes": 11470,
+   "sha256": "f2690974fd6a4b366e28fbf344e110b08fb79b3c16444b47ac23d3a650cc9f23",
+   "fetched": "2026-12-02T13:37:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3801.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3801.all",
+   "bytes": 20460,
+   "sha256": "97dce1ebe0834517abfa0919f20920c4bc9f8d31b0c75a5caf34bac695b30cea",
+   "fetched": "2026-12-02T13:37:26Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3900.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3900.all",
+   "bytes": 51150,
+   "sha256": "1c6dd8d926136b214aec0b703ec4165470f53d8af8bd96c3e9799fd4ea80f065",
+   "fetched": "2026-12-02T13:37:27Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf3901.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf3901.all",
+   "bytes": 28830,
+   "sha256": "23c34804d02b9b2b281e92895e2c2de33d0ee337c067129cddcf75cf1eecb3c9",
+   "fetched": "2026-12-02T13:37:27Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4000.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4000.all",
+   "bytes": 108345,
+   "sha256": "16b3d4f41b50d1331fa66850ed04fead104b8173bd198bf3007f278ed107225a",
+   "fetched": "2026-12-02T13:37:27Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4001.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4001.all",
+   "bytes": 77500,
+   "sha256": "ccbf3c5012b2f6d4a3f2980c18710147db42f7019a6aac46b96fa04698639155",
+   "fetched": "2026-12-02T13:37:27Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4100.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4100.all",
+   "bytes": 161975,
+   "sha256": "92bae29f1733de2fe74e1641f6d0d0c1629733f389a0596283aaa26d43dc9e7a",
+   "fetched": "2026-12-02T13:37:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4101.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4101.all",
+   "bytes": 47430,
+   "sha256": "0b93430bd5f297ad04ebcabb2f3ac37b01073ac6a832f7cc1e358992e00f2ba9",
+   "fetched": "2026-12-02T13:37:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4200.all",
+   "bytes": 448260,
+   "sha256": "912dd29dcc202c6dfdd2a2cb13756a2a9e49c0d5bf4ba5dbb2e50dac2bf06e5a",
+   "fetched": "2026-12-02T13:37:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4201.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4201.all",
+   "bytes": 48050,
+   "sha256": "6841de1a807fa289f66052e9f9515bcd611a6a45d336d9de1c704beaf354ec59",
+   "fetched": "2026-12-02T13:37:28Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4400.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4400.all",
+   "bytes": 143995,
+   "sha256": "b468e3e2e95f1ac88fe6ad83e4e64a5aaf5a068ed09096d72a193dcabcdb10df",
+   "fetched": "2026-12-02T13:37:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4401.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4401.all",
+   "bytes": 18135,
+   "sha256": "49ec17d4e77cea65c414c8ec5dbd39e497abcf82e1182f098f453ec3423113d0",
+   "fetched": "2026-12-02T13:37:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4500.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4500.all",
+   "bytes": 68510,
+   "sha256": "daba92cbb49de1a1f349f9c990350b91bad88a42bec164d0a6ecd2aed07f2b18",
+   "fetched": "2026-12-02T13:37:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4501.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4501.all",
+   "bytes": 14570,
+   "sha256": "66a39825509f31b2aa159003c6c75de7d008badb387803dc45937c909bbe932f",
+   "fetched": "2026-12-02T13:37:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4600.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4600.all",
+   "bytes": 11780,
+   "sha256": "4c632e68acc07265257273c5973de66b1b25cf362cf4dcae9d15d2b1096a3386",
+   "fetched": "2026-12-02T13:37:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4601.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4601.all",
+   "bytes": 2015,
+   "sha256": "b379b1ff18fb827fa16915e54954226c8f708db36c196d360807977bb9a48f7f",
+   "fetched": "2026-12-02T13:37:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4700.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4700.all",
+   "bytes": 2325,
+   "sha256": "c91d8dd709104a58caa724974cce5998085d741c4ca7d0f7260df2682627317b",
+   "fetched": "2026-12-02T13:37:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4701.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4701.all",
+   "bytes": 1550,
+   "sha256": "6f332663704cff4125fcb331807d88badf1c80f422f1a4431d4eb1db410d42f3",
+   "fetched": "2026-12-02T13:37:29Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4800.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4800.all",
+   "bytes": 3100,
+   "sha256": "d47c6941bed09cc622346a304525985a989da07a4b8900448da0e28dda02a056",
+   "fetched": "2026-12-02T13:37:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4801.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4801.all",
+   "bytes": 620,
+   "sha256": "68473dd169de40ac9ec260c50a1df7bad93b291bc5702d3aaa5d556ef11e8a74",
+   "fetched": "2026-12-02T13:37:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4900.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4900.all",
+   "bytes": 3720,
+   "sha256": "1b3a28ed6b99933f9a35e8927e66abc957152e751f97a48a66eb61979faba732",
+   "fetched": "2026-12-02T13:37:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf4901.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf4901.all",
+   "bytes": 2480,
+   "sha256": "a5f01b39d510e20b7b54cb891e69f8357e186b1e096d42867413302a6ae4251e",
+   "fetched": "2026-12-02T13:37:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5000.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5000.all",
+   "bytes": 9145,
+   "sha256": "72b51ca9fc6d64e668b8a8a91a03b93f474994674fff49ea3e272e97f109440d",
+   "fetched": "2026-12-02T13:37:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5001.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5001.all",
+   "bytes": 3410,
+   "sha256": "1cb85b866dfb91cc0bcc5c3baee9f72fcc38c425ffa92d88b4cd0b6d538df248",
+   "fetched": "2026-12-02T13:37:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5100.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5100.all",
+   "bytes": 7905,
+   "sha256": "9ca0ceefe7569334a5d05403271fdebaba879206b2d8a165bb6738680d7634c4",
+   "fetched": "2026-12-02T13:37:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5200.all",
+   "bytes": 2790,
+   "sha256": "d8862dae5ff134f25622c50e69dd7b10af719f9c7de8d56a1d1871514e21d4a7",
+   "fetched": "2026-12-02T13:37:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5500.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5500.all",
+   "bytes": 24490,
+   "sha256": "391dfb8d7ac072756f256944c94089534dc45b7c978c7d35e55f591ca4fc47e7",
+   "fetched": "2026-12-02T13:37:30Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5600.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5600.all",
+   "bytes": 19375,
+   "sha256": "40a5c7ee7f33a9e211d96a791bb72ddc16b2bc3c854cf71c9f87579d5a342439",
+   "fetched": "2026-12-02T13:37:31Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5601.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5601.all",
+   "bytes": 25110,
+   "sha256": "28dd3000806e83a029bb0d553ec55a2072a4ec1e18f664ab500685217eebc273",
+   "fetched": "2026-12-02T13:37:31Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5700.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5700.all",
+   "bytes": 41695,
+   "sha256": "fdca76fa1d9db621116b8f2edb40eb64c5be24b64f8b6a9aba0426bb341d3e4b",
+   "fetched": "2026-12-02T13:37:31Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5701.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5701.all",
+   "bytes": 42315,
+   "sha256": "7caa752c0179c503c29448e5a0c5df0a7757bd532239ebddbf033104a1a284ad",
+   "fetched": "2026-12-02T13:37:31Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5800.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5800.all",
+   "bytes": 141050,
+   "sha256": "fe232a52a75bf66193b12fe776c4dc5e9a1d01cffa48b0f33c6b10cc1375a8c4",
+   "fetched": "2026-12-02T13:37:31Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5801.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5801.all",
+   "bytes": 256680,
+   "sha256": "b95a33e90b0e14b38e15abadea3d9182d208b8e491670ce81fd65bdf8c15fee2",
+   "fetched": "2026-12-02T13:37:32Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5900.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5900.all",
+   "bytes": 19685,
+   "sha256": "66235f8790dabc4ca570069a8d01c7417ea67e01b281187b55292afd02013dab",
+   "fetched": "2026-12-02T13:37:32Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf5901.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf5901.all",
+   "bytes": 69750,
+   "sha256": "a909440fee5aebf7aad9c8dc86d439aa871bf3d011a0c67f301b888c3d3f8f48",
+   "fetched": "2026-12-02T13:37:32Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6000.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6000.all",
+   "bytes": 43710,
+   "sha256": "a02a25f17c8e3281d7ac7a9e595d2253c555f8dc32cee1365beb3f288f97e1fc",
+   "fetched": "2026-12-02T13:37:32Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6001.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6001.all",
+   "bytes": 155310,
+   "sha256": "d5e679560de120b051c0c726a2258dd9d1bc941a3e428627b4d074ab9fa43f8c",
+   "fetched": "2026-12-02T13:37:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6200.all",
+   "bytes": 80755,
+   "sha256": "329af3a474c0fa9b737e4c7ab9305be2d877d98c34df0e92583a4e62370af488",
+   "fetched": "2026-12-02T13:37:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6201.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6201.all",
+   "bytes": 164300,
+   "sha256": "0baa29ed31d741d2cb46b325ce32b84385de70c347ed81b6c8425fa49366aba2",
+   "fetched": "2026-12-02T13:37:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6300.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6300.all",
+   "bytes": 51150,
+   "sha256": "fddf254e54ad98817df286fe3fdde6ab6908f6c088a871dc04accf51e856e6c4",
+   "fetched": "2026-12-02T13:37:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6301.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6301.all",
+   "bytes": 24800,
+   "sha256": "3bc8320895fb34724cfb7ce937203d6a62fefb4eb38a7a642e63735431f937eb",
+   "fetched": "2026-12-02T13:37:33Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6400.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6400.all",
+   "bytes": 96255,
+   "sha256": "86f53333827c1ef72ba4db3344edf64909fb7937d7c8176b49b0d3cc1036282d",
+   "fetched": "2026-12-02T13:37:34Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6401.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6401.all",
+   "bytes": 120745,
+   "sha256": "3ac8d655f18bdb7bb98f42f5daa460326e728b76643a950626d2382e19909d8d",
+   "fetched": "2026-12-02T13:37:34Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6500.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6500.all",
+   "bytes": 465,
+   "sha256": "a108a9eb7758b3595864738cfe9743198aeccf1f654ff269df5cd7d4985922a3",
+   "fetched": "2026-12-02T13:37:34Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6501.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6501.all",
+   "bytes": 16120,
+   "sha256": "2bc9c12f31dbe357908cbc9c3de503046669fa18749da58a343eaaba4665112e",
+   "fetched": "2026-12-02T13:37:34Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6600.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6600.all",
+   "bytes": 60450,
+   "sha256": "f9c7943d56a8a2939e12d8dc3101ccc168214e295440bee2287d6e4577b7651c",
+   "fetched": "2026-12-02T13:37:34Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6601.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6601.all",
+   "bytes": 122915,
+   "sha256": "8405a249989ee59b9b38ea323c7002cda71dde39c0119f45ee9dfeb8f29dfffc",
+   "fetched": "2026-12-02T13:37:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6700.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6700.all",
+   "bytes": 12090,
+   "sha256": "c31100baae3f5554bc864750b82692324cc4dcc15dc8aec5403135d4bfffe76b",
+   "fetched": "2026-12-02T13:37:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6701.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6701.all",
+   "bytes": 1860,
+   "sha256": "6fbd8f1edf9422a4fc036921cc21290500de68520b607409e0306818b054fee8",
+   "fetched": "2026-12-02T13:37:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6800.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6800.all",
+   "bytes": 57350,
+   "sha256": "2a5e33846021d5f9e1218a55b28a162489693f53d04d63317bbe435098e957a7",
+   "fetched": "2026-12-02T13:37:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6801.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6801.all",
+   "bytes": 83080,
+   "sha256": "891edc90b30d2850c038a593299adce4fc133fc9a789c1a06500dcbc14efe362",
+   "fetched": "2026-12-02T13:37:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6900.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6900.all",
+   "bytes": 43865,
+   "sha256": "8a241d7dd332d93c253f94712aa0de651a844594a8fa7d7c50242c986109319a",
+   "fetched": "2026-12-02T13:37:35Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf6901.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf6901.all",
+   "bytes": 73005,
+   "sha256": "c6a4f0c086159e5ec95fee0aa4f4ecee2dda632443ccba075c96462e79e48c87",
+   "fetched": "2026-12-02T13:37:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7000.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7000.all",
+   "bytes": 13020,
+   "sha256": "a1bcc194e55012ae1ca3f3e42e6a60a4cfbf42bab0388a999bb3263be63789d9",
+   "fetched": "2026-12-02T13:37:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7001.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7001.all",
+   "bytes": 47740,
+   "sha256": "e44a2f33d4d66f6523597d60739f6327d538ac9a66c94d5271aebecf33eb3e80",
+   "fetched": "2026-12-02T13:37:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7100.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7100.all",
+   "bytes": 12865,
+   "sha256": "4e1d4609e17e6f6fe45942f14b49d9f2b39f7896138af5d681b51d4c46eeb68c",
+   "fetched": "2026-12-02T13:37:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7101.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7101.all",
+   "bytes": 11160,
+   "sha256": "e2e9d02409423145bf8bfc53478df7e0b17b9cd502eafdf037239817071d53f3",
+   "fetched": "2026-12-02T13:37:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7200.all",
+   "bytes": 66650,
+   "sha256": "f7bbdfb884ec18de84ded311eaa0e455d09e1ac6f20c177bce8334c17c3a613c",
+   "fetched": "2026-12-02T13:37:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7201.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7201.all",
+   "bytes": 47585,
+   "sha256": "80a3de402f522abf1e85427cdc50e1a482103f20ec8f616999dfe27d87fbfc6b",
+   "fetched": "2026-12-02T13:37:36Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7300.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7300.all",
+   "bytes": 118730,
+   "sha256": "06839162a52b1dacf5cf522980c8624d0ba1608a696d6b8bb003f9d78b18d0ee",
+   "fetched": "2026-12-02T13:37:37Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7301.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7301.all",
+   "bytes": 41850,
+   "sha256": "e29c8d4cc7502fa81591522f8362eba88e115813d8fde68ae5991485183b5b13",
+   "fetched": "2026-12-02T13:37:37Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7400.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7400.all",
+   "bytes": 164610,
+   "sha256": "49dbcf833f64667a37b8eef300288f09e25389ec42792348ef2dcf116f3f85c8",
+   "fetched": "2026-12-02T13:37:37Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7401.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7401.all",
+   "bytes": 34255,
+   "sha256": "fa655ac1e9163a45d40fc9393ae1c8e8e6ceab98ff3619223750ad9b4dd9eb30",
+   "fetched": "2026-12-02T13:37:37Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7500.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7500.all",
+   "bytes": 119660,
+   "sha256": "4541e0aaf7f0f123a7d1f7bd22a8f09ce81fe58ae5661657a95e3bcdf02eb068",
+   "fetched": "2026-12-02T13:37:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7501.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7501.all",
+   "bytes": 7285,
+   "sha256": "52d09ee10f4c89550cac9944e1b89c65e1c4dc66eb009c6e0eaabe78f59ed5a7",
+   "fetched": "2026-12-02T13:37:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7600.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7600.all",
+   "bytes": 137795,
+   "sha256": "585d6f1198315dd3e515c05dbadf0f1ea2774ae3f80f02b786e3f20bdf4df41f",
+   "fetched": "2026-12-02T13:37:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7601.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7601.all",
+   "bytes": 5425,
+   "sha256": "16fbae5cf6e5037fdd8cd2a77968a59ad3c8a5ca0ceba69c0f1845b7aad19415",
+   "fetched": "2026-12-02T13:37:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7700.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7700.all",
+   "bytes": 77655,
+   "sha256": "235be4c8b209eee461895eb3236412ac40e0133afb0f5524fac983594b36b9f4",
+   "fetched": "2026-12-02T13:37:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7701.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7701.all",
+   "bytes": 1550,
+   "sha256": "1902382d982f707c3a9163df1cbf61c36dd3f6fd673a7ffee2441beb9452968e",
+   "fetched": "2026-12-02T13:37:38Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7800.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7800.all",
+   "bytes": 24335,
+   "sha256": "3c44b928a1340bc0412e8fbf7d6c36973e30f97599ece3c94661406c4ecbe060",
+   "fetched": "2026-12-02T13:37:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf7900.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf7900.all",
+   "bytes": 9455,
+   "sha256": "9f3941920f02afe19cb544f430ae8eab6cb41fae50cec0bbb54030befbf8d9a2",
+   "fetched": "2026-12-02T13:37:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf8000.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf8000.all",
+   "bytes": 4185,
+   "sha256": "0defad77b5520c6e8bf5f4af3d44e6eaeed06229ef574a0267bf9e1dcc729665",
+   "fetched": "2026-12-02T13:37:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf8001.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf8001.all",
+   "bytes": 4805,
+   "sha256": "986e63d1e62db08a8685c45357777fc94c585e5e34f50e5fc1e8fd7cb3c8b5ea",
+   "fetched": "2026-12-02T13:37:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf8100.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf8100.all",
+   "bytes": 2790,
+   "sha256": "bdc9affd354c14113ab267d0af6e82ef498c3dee7aed146dae86e4217dd958b9",
+   "fetched": "2026-12-02T13:37:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf8200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf8200.all",
+   "bytes": 5890,
+   "sha256": "fe63404fdaf127bc48be858c32222af4db7ec360a217803a76a03059c5600b60",
+   "fetched": "2026-12-02T13:37:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf8201.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf8201.all",
+   "bytes": 4340,
+   "sha256": "a3a2b513373001fe0e435b696422889052373c47d8dab250d0d8915e502d6bb6",
+   "fetched": "2026-12-02T13:37:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf8300.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf8300.all",
+   "bytes": 4495,
+   "sha256": "45a3c65ad7e69460d2a3860e97324530cb8846efbcacc82b72dbadf1fc0a6ecd",
+   "fetched": "2026-12-02T13:37:39Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf9000.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf9000.all",
+   "bytes": 108500,
+   "sha256": "ee7a52d5ffacfff999fa209e65995b4cb508c70bf03bb80ac6ee71276cf6e045",
+   "fetched": "2026-12-02T13:37:40Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf9001.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf9001.all",
+   "bytes": 212195,
+   "sha256": "a3a1caa9757ecb317185d9977b919e3ca5225972b4968e13b63922f7232974fa",
+   "fetched": "2026-12-02T13:37:40Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf9200.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf9200.all",
+   "bytes": 86955,
+   "sha256": "ad0fbe0706bc958f715b17d98bbb43bc2b07a725a92f14ca5e029e2749144a8b",
+   "fetched": "2026-12-02T13:37:40Z",
+   "source_hash": null
+  },
+  {
+   "path": "gf9201.all",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gf9201.all",
+   "bytes": 92225,
+   "sha256": "fb6c71f56270f4ad60b70dbbe4e1e7496dfc8c322a1d6c410fbfc3bbcfb293be",
+   "fetched": "2026-12-02T13:37:40Z",
+   "source_hash": null
+  },
+  {
+   "path": "gfall.dat",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gfall.dat",
+   "bytes": 87573074,
+   "sha256": "bdd2f1c9844dc3eb90df50ea80e98fae6e6195fdda800b4d4bdd3c98e545e4c7",
+   "fetched": "2026-12-02T13:37:58Z",
+   "source_hash": null
+  },
+  {
+   "path": "gfall.ref",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/gfall.ref",
+   "bytes": 59026,
+   "sha256": "f31ad4c51e34428f07dea552dec9f92429f7ad9b2e45308a7f18b6de994a2646",
+   "fetched": "2026-12-02T13:37:58Z",
+   "source_hash": null
+  },
+  {
+   "path": "zztar",
+   "url": "http://kurucz.harvard.edu/linelists/gfall/zztar",
+   "bytes": 87787520,
+   "sha256": "6fba3c9943cc0202aad8973626a2de3d0648d4fe995196ffff8891d460365f52",
+   "fetched": "2026-12-02T13:38:15Z",
+   "source_hash": null
+  }
+ ],
+ "total_bytes": 263028519,
+ "source_hash_checked": 0,
+ "source_hash_failed": 0
+}

@@ -1,0 +1,1467 @@
+{
+ "kurucz-gfall": {
+  "title": "R. L. Kurucz atomic line lists (gfall)",
+  "license": "None stated. The site \"provides up-to-date public access to my data and programs\"; the re3data record lists Public Domain.",
+  "license_url": "http://kurucz.harvard.edu/",
+  "credit": "R. L. Kurucz, Harvard-Smithsonian Center for Astrophysics, kurucz.harvard.edu",
+  "notes": "The whole /linelists/gfall/ directory as listed on the fetch date. The source publishes no hashes.",
+  "files": [
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/00gffix.readme",
+    "path": "00gffix.readme"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/changesall.tab",
+    "path": "changesall.tab"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/creationdates.dat",
+    "path": "creationdates.dat"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0100.all",
+    "path": "gf0100.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0200.4026",
+    "path": "gf0200.4026"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0200.4471",
+    "path": "gf0200.4471"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0200.all",
+    "path": "gf0200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0201.all",
+    "path": "gf0201.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0300.all",
+    "path": "gf0300.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0301.all",
+    "path": "gf0301.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0400.all",
+    "path": "gf0400.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0401.all",
+    "path": "gf0401.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0402.all",
+    "path": "gf0402.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0500.all",
+    "path": "gf0500.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0501.all",
+    "path": "gf0501.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0502.all",
+    "path": "gf0502.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0503.all",
+    "path": "gf0503.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0600.all",
+    "path": "gf0600.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0601.all",
+    "path": "gf0601.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0602.all",
+    "path": "gf0602.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0603.all",
+    "path": "gf0603.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0700.all",
+    "path": "gf0700.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0701.all",
+    "path": "gf0701.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0702.all",
+    "path": "gf0702.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0703.all",
+    "path": "gf0703.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0704.all",
+    "path": "gf0704.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0705.all",
+    "path": "gf0705.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0800.all",
+    "path": "gf0800.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0801.all",
+    "path": "gf0801.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0802.all",
+    "path": "gf0802.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0803.all",
+    "path": "gf0803.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0804.all",
+    "path": "gf0804.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0805.all",
+    "path": "gf0805.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0900.all",
+    "path": "gf0900.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0901.all",
+    "path": "gf0901.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0902.all",
+    "path": "gf0902.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0903.all",
+    "path": "gf0903.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0904.all",
+    "path": "gf0904.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf0905.all",
+    "path": "gf0905.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1000.all",
+    "path": "gf1000.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1001.all",
+    "path": "gf1001.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1002.all",
+    "path": "gf1002.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1003.all",
+    "path": "gf1003.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1004.all",
+    "path": "gf1004.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1005.all",
+    "path": "gf1005.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1100.all",
+    "path": "gf1100.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1101.all",
+    "path": "gf1101.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1102.all",
+    "path": "gf1102.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1103.all",
+    "path": "gf1103.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1104.all",
+    "path": "gf1104.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1105.all",
+    "path": "gf1105.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1200.all",
+    "path": "gf1200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1201.all",
+    "path": "gf1201.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1202.all",
+    "path": "gf1202.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1203.all",
+    "path": "gf1203.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1204.all",
+    "path": "gf1204.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1205.all",
+    "path": "gf1205.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1300.all",
+    "path": "gf1300.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1301.all",
+    "path": "gf1301.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1302.all",
+    "path": "gf1302.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1303.all",
+    "path": "gf1303.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1304.all",
+    "path": "gf1304.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1305.all",
+    "path": "gf1305.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1400.all",
+    "path": "gf1400.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1401.all",
+    "path": "gf1401.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1402.all",
+    "path": "gf1402.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1403.all",
+    "path": "gf1403.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1404.all",
+    "path": "gf1404.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1405.all",
+    "path": "gf1405.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1500.all",
+    "path": "gf1500.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1501.all",
+    "path": "gf1501.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1502.all",
+    "path": "gf1502.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1503.all",
+    "path": "gf1503.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1504.all",
+    "path": "gf1504.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1505.all",
+    "path": "gf1505.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1600.all",
+    "path": "gf1600.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1601.all",
+    "path": "gf1601.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1602.all",
+    "path": "gf1602.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1603.all",
+    "path": "gf1603.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1604.all",
+    "path": "gf1604.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1605.all",
+    "path": "gf1605.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1700.all",
+    "path": "gf1700.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1701.all",
+    "path": "gf1701.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1702.all",
+    "path": "gf1702.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1703.all",
+    "path": "gf1703.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1704.all",
+    "path": "gf1704.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1800.all",
+    "path": "gf1800.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1801.all",
+    "path": "gf1801.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1802.all",
+    "path": "gf1802.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1803.all",
+    "path": "gf1803.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1804.all",
+    "path": "gf1804.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1900.all",
+    "path": "gf1900.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1901.all",
+    "path": "gf1901.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1902.all",
+    "path": "gf1902.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1903.all",
+    "path": "gf1903.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf1904.all",
+    "path": "gf1904.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2000.all",
+    "path": "gf2000.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2001.all",
+    "path": "gf2001.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2002.all",
+    "path": "gf2002.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2003.all",
+    "path": "gf2003.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2004.all",
+    "path": "gf2004.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2005.all",
+    "path": "gf2005.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2006.all",
+    "path": "gf2006.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2007.all",
+    "path": "gf2007.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2008.all",
+    "path": "gf2008.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2100.all",
+    "path": "gf2100.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2101.all",
+    "path": "gf2101.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2102.all",
+    "path": "gf2102.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2103.all",
+    "path": "gf2103.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2104.all",
+    "path": "gf2104.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2105.all",
+    "path": "gf2105.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2106.all",
+    "path": "gf2106.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2107.all",
+    "path": "gf2107.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2108.all",
+    "path": "gf2108.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2200.all",
+    "path": "gf2200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2201.all",
+    "path": "gf2201.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2202.all",
+    "path": "gf2202.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2203.all",
+    "path": "gf2203.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2204.all",
+    "path": "gf2204.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2205.all",
+    "path": "gf2205.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2206.all",
+    "path": "gf2206.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2207.all",
+    "path": "gf2207.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2208.all",
+    "path": "gf2208.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2300.all",
+    "path": "gf2300.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2301.all",
+    "path": "gf2301.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2302.all",
+    "path": "gf2302.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2303.all",
+    "path": "gf2303.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2304.all",
+    "path": "gf2304.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2305.all",
+    "path": "gf2305.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2306.all",
+    "path": "gf2306.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2307.all",
+    "path": "gf2307.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2308.all",
+    "path": "gf2308.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2400.all",
+    "path": "gf2400.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2401.all",
+    "path": "gf2401.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2402.all",
+    "path": "gf2402.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2403.all",
+    "path": "gf2403.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2404.all",
+    "path": "gf2404.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2405.all",
+    "path": "gf2405.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2406.all",
+    "path": "gf2406.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2407.all",
+    "path": "gf2407.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2408.all",
+    "path": "gf2408.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2500.all",
+    "path": "gf2500.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2501.all",
+    "path": "gf2501.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2502.all",
+    "path": "gf2502.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2503.all",
+    "path": "gf2503.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2504.all",
+    "path": "gf2504.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2505.all",
+    "path": "gf2505.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2506.all",
+    "path": "gf2506.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2507.all",
+    "path": "gf2507.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2508.all",
+    "path": "gf2508.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2600.all",
+    "path": "gf2600.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2601.all",
+    "path": "gf2601.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2602.all",
+    "path": "gf2602.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2603.all",
+    "path": "gf2603.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2604.all",
+    "path": "gf2604.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2605.all",
+    "path": "gf2605.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2606.all",
+    "path": "gf2606.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2607.all",
+    "path": "gf2607.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2608.all",
+    "path": "gf2608.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2700.all",
+    "path": "gf2700.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2701.all",
+    "path": "gf2701.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2702.all",
+    "path": "gf2702.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2703.all",
+    "path": "gf2703.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2704.all",
+    "path": "gf2704.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2705.all",
+    "path": "gf2705.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2706.all",
+    "path": "gf2706.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2707.all",
+    "path": "gf2707.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2708.all",
+    "path": "gf2708.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2800.all",
+    "path": "gf2800.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2801.all",
+    "path": "gf2801.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2802.all",
+    "path": "gf2802.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2803.all",
+    "path": "gf2803.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2804.all",
+    "path": "gf2804.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2805.all",
+    "path": "gf2805.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2806.all",
+    "path": "gf2806.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2807.all",
+    "path": "gf2807.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2808.all",
+    "path": "gf2808.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2900.all",
+    "path": "gf2900.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf2901.all",
+    "path": "gf2901.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3000.all",
+    "path": "gf3000.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3001.all",
+    "path": "gf3001.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3002.all",
+    "path": "gf3002.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3100.all",
+    "path": "gf3100.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3101.all",
+    "path": "gf3101.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3200.all",
+    "path": "gf3200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3201.all",
+    "path": "gf3201.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3300.all",
+    "path": "gf3300.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3400.all",
+    "path": "gf3400.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3700.all",
+    "path": "gf3700.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3800.all",
+    "path": "gf3800.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3801.all",
+    "path": "gf3801.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3900.all",
+    "path": "gf3900.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf3901.all",
+    "path": "gf3901.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4000.all",
+    "path": "gf4000.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4001.all",
+    "path": "gf4001.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4100.all",
+    "path": "gf4100.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4101.all",
+    "path": "gf4101.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4200.all",
+    "path": "gf4200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4201.all",
+    "path": "gf4201.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4400.all",
+    "path": "gf4400.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4401.all",
+    "path": "gf4401.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4500.all",
+    "path": "gf4500.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4501.all",
+    "path": "gf4501.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4600.all",
+    "path": "gf4600.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4601.all",
+    "path": "gf4601.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4700.all",
+    "path": "gf4700.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4701.all",
+    "path": "gf4701.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4800.all",
+    "path": "gf4800.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4801.all",
+    "path": "gf4801.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4900.all",
+    "path": "gf4900.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf4901.all",
+    "path": "gf4901.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5000.all",
+    "path": "gf5000.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5001.all",
+    "path": "gf5001.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5100.all",
+    "path": "gf5100.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5200.all",
+    "path": "gf5200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5500.all",
+    "path": "gf5500.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5600.all",
+    "path": "gf5600.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5601.all",
+    "path": "gf5601.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5700.all",
+    "path": "gf5700.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5701.all",
+    "path": "gf5701.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5800.all",
+    "path": "gf5800.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5801.all",
+    "path": "gf5801.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5900.all",
+    "path": "gf5900.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf5901.all",
+    "path": "gf5901.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6000.all",
+    "path": "gf6000.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6001.all",
+    "path": "gf6001.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6200.all",
+    "path": "gf6200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6201.all",
+    "path": "gf6201.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6300.all",
+    "path": "gf6300.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6301.all",
+    "path": "gf6301.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6400.all",
+    "path": "gf6400.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6401.all",
+    "path": "gf6401.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6500.all",
+    "path": "gf6500.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6501.all",
+    "path": "gf6501.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6600.all",
+    "path": "gf6600.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6601.all",
+    "path": "gf6601.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6700.all",
+    "path": "gf6700.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6701.all",
+    "path": "gf6701.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6800.all",
+    "path": "gf6800.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6801.all",
+    "path": "gf6801.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6900.all",
+    "path": "gf6900.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf6901.all",
+    "path": "gf6901.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7000.all",
+    "path": "gf7000.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7001.all",
+    "path": "gf7001.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7100.all",
+    "path": "gf7100.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7101.all",
+    "path": "gf7101.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7200.all",
+    "path": "gf7200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7201.all",
+    "path": "gf7201.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7300.all",
+    "path": "gf7300.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7301.all",
+    "path": "gf7301.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7400.all",
+    "path": "gf7400.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7401.all",
+    "path": "gf7401.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7500.all",
+    "path": "gf7500.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7501.all",
+    "path": "gf7501.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7600.all",
+    "path": "gf7600.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7601.all",
+    "path": "gf7601.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7700.all",
+    "path": "gf7700.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7701.all",
+    "path": "gf7701.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7800.all",
+    "path": "gf7800.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf7900.all",
+    "path": "gf7900.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf8000.all",
+    "path": "gf8000.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf8001.all",
+    "path": "gf8001.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf8100.all",
+    "path": "gf8100.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf8200.all",
+    "path": "gf8200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf8201.all",
+    "path": "gf8201.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf8300.all",
+    "path": "gf8300.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf9000.all",
+    "path": "gf9000.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf9001.all",
+    "path": "gf9001.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf9200.all",
+    "path": "gf9200.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gf9201.all",
+    "path": "gf9201.all"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gfall.dat",
+    "path": "gfall.dat"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/gfall.ref",
+    "path": "gfall.ref"
+   },
+   {
+    "url": "http://kurucz.harvard.edu/linelists/gfall/zztar",
+    "path": "zztar"
+   }
+  ]
+ },
+ "atomic-line-list-v3": {
+  "title": "Atomic Line List v3 (P. A. M. van Hoof)",
+  "license": "CC BY 4.0: \"all data that are distributed through these webpages ... are licensed under the: Creative Commons Attribution 4.0 International License\" (copyright page).",
+  "license_url": "https://linelist.pa.uky.edu/newpage/copyright.html",
+  "credit": "van Hoof, P.A.M., 2018, Galaxies, 6, 63",
+  "notes": "The two complete downloads offered on the downloads page (AtLL format and Stout format). The source publishes no hashes.",
+  "files": [
+   {
+    "url": "https://linelist.pa.uky.edu/newpage/downloads/atll.tar.gz",
+    "path": "atll.tar.gz"
+   },
+   {
+    "url": "https://linelist.pa.uky.edu/newpage/downloads/stout.tar.gz",
+    "path": "stout.tar.gz"
+   }
+  ]
+ },
+ "hyg-v4.4": {
+  "title": "HYG star database v4.4 (astronexus)",
+  "license": "CC BY-SA 4.0 (the LICENSE file in this set, from the repository)",
+  "license_url": "https://codeberg.org/astronexus/hyg",
+  "credit": "The HYG database, astronexus",
+  "notes": "data/hyg/CURRENT from codeberg.org/astronexus/hyg. Share-alike: mirrored unchanged under the same license.",
+  "files": [
+   {
+    "url": "https://codeberg.org/astronexus/hyg/raw/branch/main/data/hyg/CURRENT/LICENSE",
+    "path": "LICENSE",
+    "check": {
+     "git_blob_sha1": "29773af75cb093d92b115bf22b6da18409c4cb62"
+    }
+   },
+   {
+    "url": "https://codeberg.org/astronexus/hyg/media/branch/main/data/hyg/CURRENT/hyg_v44.csv.gz",
+    "path": "hyg_v44.csv.gz",
+    "check": {
+     "sha256": "00b349893b9a53106dd488d8371e8d2fa586043e500bb3cdb8bff3931682197d",
+     "from": "Git LFS pointer"
+    }
+   }
+  ]
+ },
+ "catalina-blink-plates": {
+  "title": "Catalina Sky Survey frames of Starhold's blink plates (Apophis, Didymos, Phaethon)",
+  "license": "\"There are no restrictions on the use of this data.\" (Registry of Open Data on AWS, Catalina Sky Survey (CSS) subset data on AWS)",
+  "license_url": "https://registry.opendata.aws/sbn-css/",
+  "credit": "Catalina Sky Survey (CSS) subset data on AWS was accessed on 2026-12-02 from https://registry.opendata.aws/sbn-css.",
+  "notes": "The 16 full calibrated frames the four blink sets are cut from. Each checked against its S3 ETag (the MD5 of a single-part object).",
+  "files": [
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0001.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0001.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0002.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0002.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0003.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0003.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0004.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0004.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0001.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0001.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0002.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0002.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0003.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0003.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0004.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0004.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0001.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0001.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0002.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0002.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0003.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0003.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0004.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0004.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0001.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0001.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0002.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0002.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0003.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0003.arch.fz",
+    "check": "etag-md5"
+   },
+   {
+    "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0004.arch.fz",
+    "path": "gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0004.arch.fz",
+    "check": "etag-md5"
+   }
+  ]
+ },
+ "new-horizons-lorri-wolf359": {
+  "title": "New Horizons LORRI frames of Wolf 359 and Proxima Centauri, 2020-04-22 and 23",
+  "license": "NASA's science data policy: \"data that is provided from a NASA-led mission including observations, engineering, calibration, and auxiliary data are licensed as Creative Commons Zero.\"",
+  "license_url": "https://science.data.nasa.gov/about/license",
+  "credit": "NASA, Johns Hopkins APL, SwRI; NASA Planetary Data System (PDS Ring-Moon Systems Node)",
+  "notes": "Calibrated frames and labels from volume NHKELO_2001, each checked against the PDS Rings Node's MD5 list.",
+  "files": [
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933793_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933793_0x633_sci.fit",
+    "check": {
+     "md5": "f03d000df1fe2d93f1d0ab96fbe8c519",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933793_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933793_0x633_sci.lbl",
+    "check": {
+     "md5": "ab2b1294aeaac0f17905c54d388efbd5",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933794_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933794_0x633_sci.fit",
+    "check": {
+     "md5": "0711a7ceca7dee0bdcbb761711c4084c",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933794_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933794_0x633_sci.lbl",
+    "check": {
+     "md5": "f267c320ce6e00791fc37a3c1a4e9f79",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933827_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933827_0x633_sci.fit",
+    "check": {
+     "md5": "93a11e3b854ede498e39f0bd5306e64c",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933827_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933827_0x633_sci.lbl",
+    "check": {
+     "md5": "b18fce5a713394d5b51c900ff85d9124",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933832_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933832_0x633_sci.fit",
+    "check": {
+     "md5": "d8a7993ce26710ab809a09367160c13e",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933832_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933832_0x633_sci.lbl",
+    "check": {
+     "md5": "ad156829ba5a8bcd957ac40446e2044d",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933837_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933837_0x633_sci.fit",
+    "check": {
+     "md5": "c860ccf4d78a93394efcf2ee1292b52a",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933837_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933837_0x633_sci.lbl",
+    "check": {
+     "md5": "f131abc0c05ad6f04c7dc7e222a4ed73",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933932_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933932_0x633_sci.fit",
+    "check": {
+     "md5": "30fb7e3f3ec15f373fe47a4faf2378d7",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933932_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933932_0x633_sci.lbl",
+    "check": {
+     "md5": "694df480f9edb7a7b8e67c96fec96560",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933982_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933982_0x633_sci.fit",
+    "check": {
+     "md5": "5a654696e0050c6036679b539897c2ba",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449933982_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449933982_0x633_sci.lbl",
+    "check": {
+     "md5": "606e10e096efc166a582001034d17e91",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449934032_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449934032_0x633_sci.fit",
+    "check": {
+     "md5": "902b80acbc136bb3c481d3872d6f9ffe",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044993/lor_0449934032_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044993/lor_0449934032_0x633_sci.lbl",
+    "check": {
+     "md5": "4e742109ffc082218235289dfb75fca2",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955392_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955392_0x633_sci.fit",
+    "check": {
+     "md5": "dba57c588960914289217ae5318322d7",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955392_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955392_0x633_sci.lbl",
+    "check": {
+     "md5": "23a140c6577456f5f1f8ce68d4891269",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955393_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955393_0x633_sci.fit",
+    "check": {
+     "md5": "576ff7298d3f5500225f0efd7529aee5",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955393_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955393_0x633_sci.lbl",
+    "check": {
+     "md5": "4d14c1f748e4a0fd183447e827351de9",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955456_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955456_0x633_sci.fit",
+    "check": {
+     "md5": "741f937e9700f3ed4aec588cba236f23",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955456_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955456_0x633_sci.lbl",
+    "check": {
+     "md5": "0ad8cd23a50002734d1ee52fd6305265",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955461_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955461_0x633_sci.fit",
+    "check": {
+     "md5": "df997213d9579fa5856eddc0406a2649",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955461_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955461_0x633_sci.lbl",
+    "check": {
+     "md5": "25497612f3ce545e3228120e96603341",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955466_0x633_sci.fit",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955466_0x633_sci.fit",
+    "check": {
+     "md5": "ba22c10d86f9fa84a2bd78541c88d56f",
+     "from": "PDS Rings Node volume checksums"
+    }
+   },
+   {
+    "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20200423_044995/lor_0449955466_0x633_sci.lbl",
+    "path": "NHKELO_2001/data/20200423_044995/lor_0449955466_0x633_sci.lbl",
+    "check": {
+     "md5": "531e1038dae04dedc836fdd3ee19c5f8",
+     "from": "PDS Rings Node volume checksums"
+    }
+   }
+  ]
+ },
+ "jpl-de440": {
+  "title": "JPL planetary ephemeris DE440 (SPK kernel)",
+  "license": "NASA's science data policy: \"data that is provided from a NASA-led mission including observations, engineering, calibration, and auxiliary data are licensed as Creative Commons Zero.\" (JPL, NASA)",
+  "license_url": "https://science.data.nasa.gov/about/license",
+  "credit": "NASA JPL; distributed by NAIF (naif.jpl.nasa.gov)",
+  "notes": "Checked against NAIF's aa_checksums.txt.",
+  "files": [
+   {
+    "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440.bsp",
+    "path": "de440.bsp",
+    "check": {
+     "md5": "c9d581bfd84209dbeee8b1583939b148",
+     "from": "NAIF aa_checksums.txt"
+    }
+   }
+  ]
+ }
+}

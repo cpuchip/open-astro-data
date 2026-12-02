@@ -1,0 +1,206 @@
+{
+ "set": "catalina-blink-plates",
+ "title": "Catalina Sky Survey frames of Starhold's blink plates (Apophis, Didymos, Phaethon)",
+ "license": "\"There are no restrictions on the use of this data.\" (Registry of Open Data on AWS, Catalina Sky Survey (CSS) subset data on AWS)",
+ "license_url": "https://registry.opendata.aws/sbn-css/",
+ "credit": "Catalina Sky Survey (CSS) subset data on AWS was accessed on 2026-12-02 from https://registry.opendata.aws/sbn-css.",
+ "notes": "The 16 full calibrated frames the four blink sets are cut from. Each checked against its S3 ETag (the MD5 of a single-part object).",
+ "made": "2026-12-02T13:36:26Z",
+ "files": [
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0001.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0001.arch.fz",
+   "bytes": 2874240,
+   "sha256": "e92cdbffe16e153c49ab767f9feef1bb3ec6fb8c70837d49332a6d87a6b8b670",
+   "fetched": "2026-12-02T13:35:03Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "9541954a8cb334c6b32df16cf3ccac5c",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0002.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0002.arch.fz",
+   "bytes": 2856960,
+   "sha256": "9522ed4af9a1819d425e7299962937aaff775cf837c9be597ae01641047f0051",
+   "fetched": "2026-12-02T13:35:04Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "d53078c0b97596c7074fafd10441d845",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0003.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0003.arch.fz",
+   "bytes": 2854080,
+   "sha256": "007fc591e2aaae585a1650254453efe9c89f32b495d9952e8a27111dc3b1d79d",
+   "fetched": "2026-12-02T13:35:05Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "66128306e07093fe5dff776007a2b136",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0004.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/I52/2021/21Mar06/I52_20210306_1A_U99942_01_0004.arch.fz",
+   "bytes": 2856960,
+   "sha256": "c3ec38206d19abbf616774c43508f30447178cdfa71ac2fe3d098abaafc7453c",
+   "fetched": "2026-12-02T13:35:06Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "841375b7ab55d560880afb023f7acbf7",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0001.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0001.arch.fz",
+   "bytes": 31697280,
+   "sha256": "eff9b876bbfbcf6ee7be098ab860a382a301c1983f23e118f1fb674d1fe86aa8",
+   "fetched": "2026-12-02T13:35:13Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "e1d25cc9ee71ac19142eb048b8a02201",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0002.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0002.arch.fz",
+   "bytes": 31717440,
+   "sha256": "e15745ada89c6c51943fce69a53b191151912f930d687538d29d0fc2ad158523",
+   "fetched": "2026-12-02T13:35:20Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "00a9707eea95e91e2a59bf67364c460e",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0003.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0003.arch.fz",
+   "bytes": 31783680,
+   "sha256": "fe7d88fb022be5d3680d78858d92c58ba28853c660bc0512217675b86f0387b2",
+   "fetched": "2026-12-02T13:35:26Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "d7000310246260b416f2b8dc5be93305",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0004.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2021/21Feb22/703_20210222_2B_S15035_01_0004.arch.fz",
+   "bytes": 31533120,
+   "sha256": "b2c8d75a7e1333d336b09c043724018bff39511f941f61205baebcc4bd63ce35",
+   "fetched": "2026-12-02T13:35:33Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "ee6f5157339ac3a535a0769474ab7d37",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0001.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0001.arch.fz",
+   "bytes": 32526720,
+   "sha256": "0fd8cef9c2663f643938f230bd045b9cb742eba21e26c673688620b7eccba36f",
+   "fetched": "2026-12-02T13:35:39Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "2ab682eaa08aabb8e5cf5afbe5481ddf",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0002.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0002.arch.fz",
+   "bytes": 32302080,
+   "sha256": "5180b980d874a980ca6e3103771f5ccd26b5237cb9d49159f25731cddb69c8cf",
+   "fetched": "2026-12-02T13:35:46Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "09b8f9e7ea2f6be60f83eb0176d82cc2",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0003.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0003.arch.fz",
+   "bytes": 32328000,
+   "sha256": "dfc6155746078d204a02082d64389a7e80568686cf2b85c2d90de7d9e0af53c0",
+   "fetched": "2026-12-02T13:35:53Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "bbae993f62cc8fbd7d444e645bdee855",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0004.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/703/2022/22Oct30/703_20221030_2B_N06027_01_0004.arch.fz",
+   "bytes": 32443200,
+   "sha256": "ec090fda50edd006d4544b4dc81ea195155fcebeadd4000ff23dbbd5f140a19f",
+   "fetched": "2026-12-02T13:35:59Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "7a6fce843c573f141e32c813010e5f28",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0001.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0001.arch.fz",
+   "bytes": 33151680,
+   "sha256": "cee6e13d08f03efcdb82cb3b5a1fd6e6789576fd3b88fc3e98c2077e29d744bb",
+   "fetched": "2026-12-02T13:36:06Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "0da5462b6d20f5c196203afbe3d6d6f9",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0002.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0002.arch.fz",
+   "bytes": 31648320,
+   "sha256": "2075471e4e2419fa90677140a738c5dfb6c342148283c3faf085735e46217f79",
+   "fetched": "2026-12-02T13:36:13Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "882ef44ad63a7997eff49d8dc42f49ad",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0003.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0003.arch.fz",
+   "bytes": 32198400,
+   "sha256": "6a5f722afad47357e91abcc51d9bf2c6e616e57e4d042cd75be39c554257e2c2",
+   "fetched": "2026-12-02T13:36:19Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "0b8bb67c391972ef789afaba97a1dc3d",
+    "matches": true
+   }
+  },
+  {
+   "path": "gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0004.arch.fz",
+   "url": "https://pds-css-archive.s3.us-west-2.amazonaws.com/sbn/gbo.ast.catalina.survey/data_calibrated/G96/2020/20Nov04/G96_20201104_2B_N07073_01_0004.arch.fz",
+   "bytes": 31947840,
+   "sha256": "21d0e80b2fd11be013a83675e0a6deac464e68a1a052c0c003fa54613e04ac31",
+   "fetched": "2026-12-02T13:36:26Z",
+   "source_hash": {
+    "kind": "ETag (MD5)",
+    "value": "6462e221de6a17dadf6c3bd176413cfa",
+    "matches": true
+   }
+  }
+ ],
+ "total_bytes": 396720000,
+ "source_hash_checked": 16,
+ "source_hash_failed": 0
+}

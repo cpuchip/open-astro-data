@@ -1,0 +1,38 @@
+{
+ "set": "hyg-v4.4",
+ "title": "HYG star database v4.4 (astronexus)",
+ "license": "CC BY-SA 4.0 (the LICENSE file in this set, from the repository)",
+ "license_url": "https://codeberg.org/astronexus/hyg",
+ "credit": "The HYG database, astronexus",
+ "notes": "data/hyg/CURRENT from codeberg.org/astronexus/hyg. Share-alike: mirrored unchanged under the same license.",
+ "made": "2026-12-02T13:34:22Z",
+ "files": [
+  {
+   "path": "LICENSE",
+   "url": "https://codeberg.org/astronexus/hyg/raw/branch/main/data/hyg/CURRENT/LICENSE",
+   "bytes": 422,
+   "sha256": "f404190403d31e0ce7223f4cb7af954485ad88077358330754dc5c892a856627",
+   "fetched": "2026-12-02T13:34:19Z",
+   "source_hash": {
+    "kind": "git blob sha1",
+    "value": "29773af75cb093d92b115bf22b6da18409c4cb62",
+    "matches": true
+   }
+  },
+  {
+   "path": "hyg_v44.csv.gz",
+   "url": "https://codeberg.org/astronexus/hyg/media/branch/main/data/hyg/CURRENT/hyg_v44.csv.gz",
+   "bytes": 13636362,
+   "sha256": "00b349893b9a53106dd488d8371e8d2fa586043e500bb3cdb8bff3931682197d",
+   "fetched": "2026-12-02T13:34:22Z",
+   "source_hash": {
+    "kind": "sha256 Git LFS pointer",
+    "value": "00b349893b9a53106dd488d8371e8d2fa586043e500bb3cdb8bff3931682197d",
+    "matches": true
+   }
+  }
+ ],
+ "total_bytes": 13636784,
+ "source_hash_checked": 2,
+ "source_hash_failed": 0
+}
