@@ -89,6 +89,14 @@ entry, and if it has changed, please open an issue or a pull request.
 | [Yale Bright Star Catalogue (5th edition, preliminary), HEASARC's copy](https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html) | HEASARC (table bsc5p) | [HEASARC provides it for scientific research only and does not own its copyright](https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html) | **no** |  | 2026-11-13 | Terms beyond research use are unknown. |
 <!-- end of table -->
 
+## Curated spectral lines
+
+[`lines/`](lines/) holds a CC0 table of 67 spectral lines astronomy uses most: hydrogen's series, ionized helium,
+the strong lines of stars, and the forbidden lines of nebulae and the aurora. Each has vacuum and air wavelengths, its
+levels and its source. Hydrogen-like lines are computed from physics and CODATA constants; the rest come from
+R. L. Kurucz's public line lists. They are checked against the Atomic Line List and SDSS. No NIST Standard Reference
+Data is used. See [`lines/README.md`](lines/README.md).
+
 ## Adding or correcting an entry
 
 1. Edit `sources.json`. Every entry has the same fields, in the same order: `id`, `name`, `provider`, `kind` (a list
@@ -101,6 +109,8 @@ entry, and if it has changed, please open an issue or a pull request.
 
 ## License
 
-The list (`sources.json` and the table) is dedicated to the public domain under
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); `tools/build.py` is under the MIT License (`LICENSE`).
-The data sets listed keep their providers' terms.
+The list (`sources.json` and the table) and the curated spectral lines (`lines/lines.json`, `lines/lines.csv`,
+`lines/spec.json`) are dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The tools (`tools/`) are under the MIT License
+(`LICENSE`). The data sets listed keep their providers' terms, and `lines/kurucz-rows.txt` is R. L. Kurucz's own rows,
+copied as his site gives them (it states no restriction).
