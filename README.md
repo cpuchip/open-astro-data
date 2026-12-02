@@ -95,7 +95,9 @@ entry, and if it has changed, please open an issue or a pull request.
 the strong lines of stars, and the forbidden lines of nebulae and the aurora. Each has vacuum and air wavelengths, its
 levels and its source. Hydrogen-like lines are computed from physics and CODATA constants; the rest come from
 R. L. Kurucz's public line lists. They are checked against the Atomic Line List and SDSS. No NIST Standard Reference
-Data is used. See [`lines/README.md`](lines/README.md).
+Data is used. [`tools/spectra.py`](tools/spectra.py) does the calculations on its own: hydrogen-like lines of any
+series, air and vacuum wavelengths, wavelengths from level energies, Doppler shifts and redshifts. See
+[`lines/README.md`](lines/README.md).
 
 ## The mirror
 

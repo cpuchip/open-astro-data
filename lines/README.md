@@ -61,6 +61,22 @@ Known limits:
 - **Lithium 670.8 is left out for now.** Kurucz splits it into hyperfine and isotope components, and the table
   doesn't combine them yet (spec.json "left_out").
 
+## Calculating your own
+
+[`tools/spectra.py`](../tools/spectra.py) holds the physics the table is built with, as a small library and a
+command, standard library only:
+
+    python3 tools/spectra.py hydrogen 2 3                 # H-alpha: vacuum 656.4607 nm, air 656.2794 nm
+    python3 tools/spectra.py series 2 10                  # the Balmer series and its limit
+    python3 tools/spectra.py hydrogen 3 4 --ion "He II"   # ionized helium's 468.6 nm line
+    python3 tools/spectra.py air 656.4607                 # vacuum to air;  "vacuum" goes the other way
+    python3 tools/spectra.py levels 0 16973.368           # two level energies (cm^-1) to a wavelength
+    python3 tools/spectra.py shift 656.2794 --kms 30      # Doppler shift; --z 3 for a redshift
+    python3 tools/spectra.py --selftest
+
+The self-test checks H-alpha against Kurucz's levels, air and vacuum against SDSS's [O III] values, round trips, and
+the Doppler shift. It was seen to fail with a wrong Rydberg constant, a wrong air formula and a reversed Doppler sign.
+
 ## Rebuilding
 
     python3 tools/lines.py fetch     # download Kurucz's files to .cache/kurucz and write kurucz-rows.txt

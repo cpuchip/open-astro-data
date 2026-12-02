@@ -26,14 +26,15 @@ Morton's formula to 0.00002 nm, and the wavelength from its two level energies m
 0.002 nm; every computed line must agree with the one from Kurucz's averaged level energies to 5 parts per million
 for hydrogen and 15 for ionized helium (the Lamb shift, left out here, is larger there).
 """
-import csv, datetime, hashlib, io, json, math, pathlib, sys, urllib.request
+import csv, datetime, hashlib, io, json, pathlib, sys, urllib.request
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import spectra   # the physics: hydrogen-like levels, air and vacuum (tools/spectra.py)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LINES = ROOT / 'lines'
 KURUCZ = 'http://kurucz.harvard.edu/linelists/gfall/'
-RINF = 10973731.568157e-2       # Rydberg constant, cm^-1 (CODATA 2022)
-ALPHA = 7.2973525643e-3         # fine-structure constant (CODATA 2022)
-NUCLEUS = {'H I': (1, 1836.152673426), 'He II': (2, 7294.29954171)}   # Z, nuclear mass in electron masses (CODATA 2022)
+NUCLEUS = spectra.IONS   # Z, nuclear mass in electron masses (CODATA 2022)
 FILE_OF = {'H I': 'gf0100.all', 'He I': 'gf0200.all', 'He II': 'gf0201.all', 'Li I': 'gf0300.all', 'Na I': 'gf1100.all',
            'Mg I': 'gf1200.all', 'Mg II': 'gf1201.all', 'K I': 'gf1900.all', 'Ca I': 'gf2000.all', 'Ca II': 'gf2001.all',
            'Fe I': 'gf2600.all', 'Sr II': 'gf3801.all', 'Ba II': 'gf5601.all'}
@@ -47,33 +48,17 @@ def parse(row):
                 iso=int(row[106:109] or 0) if row[106:109].strip() else 0)
 
 
-def air(vac_nm):
-    if vac_nm <= 200:
-        return None
-    s2 = (1e4 / (vac_nm * 10)) ** 2
-    return vac_nm / (1 + 8.34254e-5 + 2.406147e-2 / (130 - s2) + 1.5998e-4 / (38.9 - s2))
 
 
-def vacuum(air_nm):
-    if air_nm <= 200:
-        return air_nm
-    s2 = (1e4 / (air_nm * 10)) ** 2
-    return air_nm * (1 + 8.336624212083e-5 + 2.408926869968e-2 / (130.1065924522 - s2) + 1.599740894897e-4 / (38.92568793293 - s2))
 
 
-def level(n, Z, M):
-    """Energy of level n (cm^-1, from the ionization limit, negative): Dirac's energies averaged over the sublevels
-    with weight 2j+1, reduced mass M/(1+M)."""
-    scale = M / (1 + M) * 2 * RINF / ALPHA ** 2
-    tot = w = 0.0
-    for l in range(n):
-        for j in (l - 0.5, l + 0.5):
-            if j < 0:
-                continue
-            k = j + 0.5
-            f = 1 / math.sqrt(1 + (Z * ALPHA / (n - (k - math.sqrt(k * k - (Z * ALPHA) ** 2)))) ** 2) - 1
-            tot += (2 * j + 1) * f * scale; w += 2 * j + 1
-    return tot / w
+
+
+vacuum, level = spectra.air_to_vacuum, spectra.level
+
+
+def air(vac_nm):   # the table has no air wavelength below 200 nm
+    return None if vac_nm <= 200 else spectra.vacuum_to_air(vac_nm)
 
 
 def computed(spec):
