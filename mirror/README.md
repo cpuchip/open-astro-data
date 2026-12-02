@@ -39,10 +39,10 @@ not served, since the pages' own text keeps its authors' rights.
 The mirror serves each set at `https://mirror.cpuchip.net/<set>/<version>/`, beside its MANIFEST.json and SHA256SUMS,
 and re-reads every file in a daily scrub.
 
-- **Served now:** jpl-de440, atomic-line-list-v3, new-horizons-lorri-wolf359, catalina-blink-plates,
-  arxiv-astro-ph-metadata and neowise-p1bs-parallax-fields.
-- **Held, not yet served** (stored, waiting on a license decision): kurucz-gfall and atlas-wolf359, which state no
-  license, and hyg-v4.4, which is share-alike.
+All nine data sets are served: jpl-de440, atomic-line-list-v3, new-horizons-lorri-wolf359, catalina-blink-plates,
+arxiv-astro-ph-metadata, neowise-p1bs-parallax-fields, kurucz-gfall, atlas-wolf359 and hyg-v4.4. Kurucz and ATLAS state
+no license and are served with their credits; HYG is share-alike and is served unchanged under CC BY-SA 4.0 with its
+LICENSE file. Use each set's credit, from its manifest, when you use it.
 
 ## Using it
 
