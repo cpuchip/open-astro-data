@@ -1,5 +1,5 @@
 {
- "about": "Astronomy data sources and the terms they come with, as read from each provider's own page. status 'read' means the terms page was opened and read on the date given; 'reported' means a survey reported it and it has not been re-read. commercial: 'yes' (the terms allow it), 'no' (they forbid it or require permission), 'unclear' (no license found, or the terms are silent). This is a reading of public pages, not legal advice; check the provider's page before relying on it.",
+ "about": "Astronomy data sources and the terms they come with, as read from each provider's own page. status 'read' means the terms page was opened and read on the date given; 'reported' means a survey reported it and it has not been re-read. commercial: 'yes' (the terms allow it, or the data is NASA's or the US government's and no restriction is stated, which this list reads as public domain), 'no' (they forbid it or require permission), 'unclear' (no license found, or the terms are silent). This is a reading of public pages, not legal advice; check the provider's page before relying on it.",
  "sources": [
   {
    "id": "neowise",
@@ -441,13 +441,13 @@
    ],
    "url": "https://catch.astro.umd.edu/",
    "license": "None stated; NASA-funded and archived at the PDS",
-   "commercial": "unclear",
+   "commercial": "yes",
    "share_alike": false,
    "credit": "Cite Tonry et al. 2018, PASP 130, 064505, with ATLAS's acknowledgment (fallingstar-data.com/forcedphot)",
    "terms_url": "https://fallingstar.com/datause.php",
    "status": "read",
    "read": "2026-11-26",
-   "notes": "ATLAS's own page asks co-authorship only for non-public data. Treated by this list's maintainers as US-government-funded public data, with the citation."
+   "notes": "Public domain by this list's reading: NASA and US-government data with no stated restriction (see How to read it). ATLAS's own page asks co-authorship only for non-public data."
   },
   {
    "id": "pds",
@@ -459,13 +459,13 @@
    ],
    "url": "https://pds.nasa.gov/",
    "license": "None stated on the policy pages",
-   "commercial": "unclear",
+   "commercial": "yes",
    "share_alike": false,
    "credit": "Cite the data set (pds.nasa.gov/datastandards/citing)",
    "terms_url": "https://pds.nasa.gov/policy/",
    "status": "read",
    "read": "2026-11-26",
-   "notes": "US-government data; no license line found. The spacecraft entries below are archived here."
+   "notes": "Public domain by this list's reading: NASA and US-government data with no stated restriction (see How to read it). US-government data; no license line found. The spacecraft entries below are archived here."
   },
   {
    "id": "nh-lorri",
@@ -478,13 +478,13 @@
    ],
    "url": "https://opus.pds-rings.seti.org/",
    "license": "None stated (see pds)",
-   "commercial": "unclear",
+   "commercial": "yes",
    "share_alike": false,
    "credit": "Cite the PDS data set",
    "terms_url": "https://pds.nasa.gov/policy/",
    "status": "read",
    "read": "2026-11-30",
-   "notes": "26 frames of Wolf 359 and the Proxima Centauri field from 47 AU on 2020-04-22 and 23: a stellar parallax baseline no Earth telescope has. 1 arcsec pixels (4 arcsec 4x4 binned)."
+   "notes": "Public domain by this list's reading: NASA and US-government data with no stated restriction (see How to read it). 26 frames of Wolf 359 and the Proxima Centauri field from 47 AU on 2020-04-22 and 23: a stellar parallax baseline no Earth telescope has. 1 arcsec pixels (4 arcsec 4x4 binned)."
   },
   {
    "id": "pds-voyager-cassini",
@@ -496,13 +496,13 @@
    ],
    "url": "https://opus.pds-rings.seti.org/",
    "license": "None stated (see pds)",
-   "commercial": "unclear",
+   "commercial": "yes",
    "share_alike": false,
    "credit": "Cite the PDS data set",
    "terms_url": "https://pds.nasa.gov/policy/",
    "status": "reported",
    "read": null,
-   "notes": "Star and sky frames from 5 to 40 AU; which nearby stars they hold is not read."
+   "notes": "Public domain by this list's reading: NASA and US-government data with no stated restriction (see How to read it). Star and sky frames from 5 to 40 AU; which nearby stars they hold is not read."
   },
   {
    "id": "pds-cruise",
@@ -514,13 +514,13 @@
    ],
    "url": "https://pds-smallbodies.astro.umd.edu/",
    "license": "None stated (see pds)",
-   "commercial": "unclear",
+   "commercial": "yes",
    "share_alike": false,
    "credit": "Cite the PDS data set",
    "terms_url": "https://pds.nasa.gov/policy/",
    "status": "reported",
    "read": null,
-   "notes": "Cruise and navigation star fields, 1 to 6 AU from Earth."
+   "notes": "Public domain by this list's reading: NASA and US-government data with no stated restriction (see How to read it). Cruise and navigation star fields, 1 to 6 AU from Earth."
   },
   {
    "id": "heliophysics",
@@ -568,13 +568,13 @@
    ],
    "url": "https://ssd.jpl.nasa.gov/horizons/",
    "license": "Not recorded",
-   "commercial": "unclear",
+   "commercial": "yes",
    "share_alike": false,
    "credit": "Cite JPL Horizons or the DE release",
    "terms_url": "https://naif.jpl.nasa.gov/naif/",
    "status": "reported",
    "read": null,
-   "notes": "Positions of planets and spacecraft at any time; needed for any parallax from a spacecraft."
+   "notes": "Public domain by this list's reading: NASA and US-government data with no stated restriction (see How to read it). Positions of planets and spacecraft at any time; needed for any parallax from a spacecraft."
   },
   {
    "id": "applause",
@@ -920,13 +920,13 @@
    ],
    "url": "https://lambda.gsfc.nasa.gov/product/wmap/",
    "license": "Not recorded (NASA data)",
-   "commercial": "unclear",
+   "commercial": "yes",
    "share_alike": false,
    "credit": "NASA/WMAP Science Team",
    "terms_url": "https://lambda.gsfc.nasa.gov/product/wmap/",
    "status": "reported",
    "read": null,
-   "notes": ""
+   "notes": "Public domain by this list's reading: NASA and US-government data with no stated restriction (see How to read it)."
   },
   {
    "id": "gwosc",
