@@ -1,0 +1,4248 @@
+{
+ "set": "neowise-p1bs-parallax-fields",
+ "version": "2026-11-26",
+ "license": "\"Most of the data hosted by IRSA are from NASA-funded missions or projects and therefore fall under a CC0 license. These data can be used freely, without requesting permission, for either commercial or non-commercial purposes.\" (IRSA data use terms); NEOWISE is a NASA mission.",
+ "license_url": "https://irsa.ipac.caltech.edu/data_use_terms.html",
+ "source_page": "https://irsa.ipac.caltech.edu/Missions/wise.html",
+ "fetched_at": "2026-11-26T01:26:39Z",
+ "title": "WISE, AllWISE and NEOWISE single-exposure source tables around the targets of the parallax measurements on astrometrics.cpuchip.net",
+ "credit": "NASA/IPAC Infrared Science Archive (IRSA); the WISE and NEOWISE missions (NASA, JPL)",
+ "notes": "One folder per target: the results of IRSA TAP queries of the single-exposure source tables (VOTable), with fetch.json recording each query, the search circle and row counts. Query results are made on request, so no source hash exists. File urls are the mirror's; the queries themselves are recorded in each folder's fetch.json.",
+ "files": [
+  {
+   "path": "barnard/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "barnard/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard/allsky_3band_p1bs_psd.vot",
+   "bytes": 21547004,
+   "sha256": "0bfaa9b67f092d72babbf76801363175f045bd17d94f59c5c72631aa5691447b",
+   "source_hash": null
+  },
+  {
+   "path": "barnard/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard/allsky_4band_p1bs_psd.vot",
+   "bytes": 18403891,
+   "sha256": "bf2ad1bc5f73ed2d17679db4e627d7c5cb8343d6da1a8e661f7074f805f06956",
+   "source_hash": null
+  },
+  {
+   "path": "barnard/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard/fetch.json",
+   "bytes": 2285,
+   "sha256": "c0c3c5f345d233a37130dd4c3946d88b53128a62b0007d3bc8776f0d4ebd5355",
+   "source_hash": null
+  },
+  {
+   "path": "barnard/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard/neowiser_p1bs_psd.vot",
+   "bytes": 433115365,
+   "sha256": "3be0456856b80a938030294acd63ce074d9c388e0168aa6a196dad5303c06deb",
+   "source_hash": null
+  },
+  {
+   "path": "barnard-r195/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard-r195/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "barnard-r195/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard-r195/allsky_3band_p1bs_psd.vot",
+   "bytes": 1608514,
+   "sha256": "0ed4ea1747401a0bf8bb52ce4ecdf7dcb6d4a436fbc995a6e8a2d9b57c268212",
+   "source_hash": null
+  },
+  {
+   "path": "barnard-r195/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard-r195/allsky_4band_p1bs_psd.vot",
+   "bytes": 1500392,
+   "sha256": "ff67379ce7c5dd31c7f185d3f013f5be3109053dc9b4fa982516a99fd95b7e64",
+   "source_hash": null
+  },
+  {
+   "path": "barnard-r195/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard-r195/fetch.json",
+   "bytes": 2292,
+   "sha256": "3a845c4b02333c2b45bb973e3a48908825e63c3d9ec8b95969f54585af47d59d",
+   "source_hash": null
+  },
+  {
+   "path": "barnard-r195/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/barnard-r195/neowiser_p1bs_psd.vot",
+   "bytes": 32105904,
+   "sha256": "cde69fd957d892a980ee586bd95c64b7658fa95a0930a253dbf493e97a2e0554",
+   "source_hash": null
+  },
+  {
+   "path": "bd00/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd00/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd00/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd00/allsky_3band_p1bs_psd.vot",
+   "bytes": 7081330,
+   "sha256": "348e34afdbaad080f133dd12632b9e72a3454d296190012e056b4fe44654fda4",
+   "source_hash": null
+  },
+  {
+   "path": "bd00/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd00/allsky_4band_p1bs_psd.vot",
+   "bytes": 4383669,
+   "sha256": "682893dbc584c1e0d9a2766f561646e0a51e1875c24153c32bc6e5c4eeea8669",
+   "source_hash": null
+  },
+  {
+   "path": "bd00/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd00/fetch.json",
+   "bytes": 2298,
+   "sha256": "c2572fa9817c3cada59c722828569cff1af9ebf742f3eb6f19f3504ba8fe7b5b",
+   "source_hash": null
+  },
+  {
+   "path": "bd00/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd00/neowiser_p1bs_psd.vot",
+   "bytes": 122927451,
+   "sha256": "5ceee421d57cb5d27ee4b5da7ac62cd2de8a59acb47b64882b4a8319eb2231eb",
+   "source_hash": null
+  },
+  {
+   "path": "bd01/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd01/allsky_2band_p1bs_psd.vot",
+   "bytes": 11252073,
+   "sha256": "605315b5de30bf50582fdc6cb206be87820bece35c5251ea19581132d28f96d4",
+   "source_hash": null
+  },
+  {
+   "path": "bd01/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd01/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd01/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd01/allsky_4band_p1bs_psd.vot",
+   "bytes": 8662048,
+   "sha256": "5194457a494dfdeb532bcb1e19ff074ca12e5aebc0511f0b5c2dbe24dda84d7f",
+   "source_hash": null
+  },
+  {
+   "path": "bd01/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd01/fetch.json",
+   "bytes": 2304,
+   "sha256": "906f62215094c9583dc791acd838d53727f16090cfd986edafcc4840a1ced0a7",
+   "source_hash": null
+  },
+  {
+   "path": "bd01/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd01/neowiser_p1bs_psd.vot",
+   "bytes": 289295834,
+   "sha256": "dfbb794be947d6d57d1f01098a222f78a74ca1f2e9169840d78af6dc6623b3ac",
+   "source_hash": null
+  },
+  {
+   "path": "bd02/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd02/allsky_2band_p1bs_psd.vot",
+   "bytes": 9857937,
+   "sha256": "1bd11c13222ce7b6aa6b499787a02879f7bdadd8ee81195a4494293369b7f962",
+   "source_hash": null
+  },
+  {
+   "path": "bd02/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd02/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd02/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd02/allsky_4band_p1bs_psd.vot",
+   "bytes": 5176264,
+   "sha256": "62d218a69f6ca3d40b112d8f1ffcdab4f5db57edf3f64c5b631ce0ddb3be6a3d",
+   "source_hash": null
+  },
+  {
+   "path": "bd02/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd02/fetch.json",
+   "bytes": 2296,
+   "sha256": "bf9b0e491cd91d1575caf012726e8d05fb48a8447a7483ca31a7eaaa5da806fc",
+   "source_hash": null
+  },
+  {
+   "path": "bd02/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd02/neowiser_p1bs_psd.vot",
+   "bytes": 160102638,
+   "sha256": "b383a6553bf4331483756ef24520969ad6801a635ec3e25964ba1ffb310c1e13",
+   "source_hash": null
+  },
+  {
+   "path": "bd03/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd03/allsky_2band_p1bs_psd.vot",
+   "bytes": 7583249,
+   "sha256": "88ac240797d7c249794216055fe02f5778187a39c0ee696786cab7450ed78219",
+   "source_hash": null
+  },
+  {
+   "path": "bd03/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd03/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd03/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd03/allsky_4band_p1bs_psd.vot",
+   "bytes": 6313694,
+   "sha256": "986929e3a6cbfd8bf7013a1bccc5efe0823e575ed1b5c9cbd385146611155a5e",
+   "source_hash": null
+  },
+  {
+   "path": "bd03/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd03/fetch.json",
+   "bytes": 2298,
+   "sha256": "ca6f9d8fb9a9d7676a7a98bdb9162860906b6f0c8de9a950c957e1f444759045",
+   "source_hash": null
+  },
+  {
+   "path": "bd03/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd03/neowiser_p1bs_psd.vot",
+   "bytes": 140899154,
+   "sha256": "88a2b7f795fb32c5e3f3baf4ef9125811b530cddff284b073516db318521968e",
+   "source_hash": null
+  },
+  {
+   "path": "bd04/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd04/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd04/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd04/allsky_3band_p1bs_psd.vot",
+   "bytes": 9537856,
+   "sha256": "5169b3f337c4295eecbd84643feddcf6d94f43c754f5edb768a79692adda6953",
+   "source_hash": null
+  },
+  {
+   "path": "bd04/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd04/allsky_4band_p1bs_psd.vot",
+   "bytes": 5712294,
+   "sha256": "233f9a3d49e68f09ac5d56a6e846da8126a5d967f2a9ef5511daf231905b8cb6",
+   "source_hash": null
+  },
+  {
+   "path": "bd04/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd04/fetch.json",
+   "bytes": 2295,
+   "sha256": "a4bd7323eb35a4963a75079ee8546989a3a7bf5be52a47555ee980654526a20b",
+   "source_hash": null
+  },
+  {
+   "path": "bd04/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd04/neowiser_p1bs_psd.vot",
+   "bytes": 144393123,
+   "sha256": "68a405a2be0e4519946b98f23666bc5f6bc80f60aed8849eff7ec2eaf41f4615",
+   "source_hash": null
+  },
+  {
+   "path": "bd05/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd05/allsky_2band_p1bs_psd.vot",
+   "bytes": 8944833,
+   "sha256": "3a4e4b72fe02870a17b4f839aa24b352119ebadd9d37a798231b68e23e02f9c2",
+   "source_hash": null
+  },
+  {
+   "path": "bd05/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd05/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd05/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd05/allsky_4band_p1bs_psd.vot",
+   "bytes": 7150897,
+   "sha256": "a55d805eeb043ac01a2eba10735027ebe46ce9d230935cf73caa0d28e73818f8",
+   "source_hash": null
+  },
+  {
+   "path": "bd05/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd05/fetch.json",
+   "bytes": 2306,
+   "sha256": "bbaee557f7389d92f18e5369fac753b26d8f7b94b4f4ae3c5af0a4b773884dc9",
+   "source_hash": null
+  },
+  {
+   "path": "bd05/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd05/neowiser_p1bs_psd.vot",
+   "bytes": 198846417,
+   "sha256": "04775a2324f67202f8096907031ac44a31354882e5cd30ede1db304a0df19188",
+   "source_hash": null
+  },
+  {
+   "path": "bd06/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd06/allsky_2band_p1bs_psd.vot",
+   "bytes": 6239922,
+   "sha256": "fbfd2285477170e42df124b1e6061d0dd01bfcee95f7417fe79cd53fa18a93ba",
+   "source_hash": null
+  },
+  {
+   "path": "bd06/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd06/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd06/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd06/allsky_4band_p1bs_psd.vot",
+   "bytes": 3067912,
+   "sha256": "7f53d090766efab1ba95f7909034dff871d302c17ebfd66988cab244f3166a0c",
+   "source_hash": null
+  },
+  {
+   "path": "bd06/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd06/fetch.json",
+   "bytes": 2296,
+   "sha256": "c56fd885abde153c98437be6319129bf5dc8db2738f6df562267a93d12212300",
+   "source_hash": null
+  },
+  {
+   "path": "bd06/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd06/neowiser_p1bs_psd.vot",
+   "bytes": 128453332,
+   "sha256": "c969067ea9289338963f9aa5689303353f8cfb1bc958b4f01de8a9205b0e03b3",
+   "source_hash": null
+  },
+  {
+   "path": "bd07/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd07/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd07/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd07/allsky_3band_p1bs_psd.vot",
+   "bytes": 6949886,
+   "sha256": "4df7565990731edf56dbd6d8e879d74ff6695ad0230fe69d71f6b0e357a84fda",
+   "source_hash": null
+  },
+  {
+   "path": "bd07/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd07/allsky_4band_p1bs_psd.vot",
+   "bytes": 4469255,
+   "sha256": "74f361e38f6306b5d8960e30a206433784716e1dbd65097bc5e77ae57bad03f0",
+   "source_hash": null
+  },
+  {
+   "path": "bd07/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd07/fetch.json",
+   "bytes": 2298,
+   "sha256": "23959e2bee2a19c93449da847d821a1e559148c2500145515aa007c7482944b1",
+   "source_hash": null
+  },
+  {
+   "path": "bd07/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd07/neowiser_p1bs_psd.vot",
+   "bytes": 125720485,
+   "sha256": "ce2c9465d1e9b4c5dc0640538998ab857cda883d97d69de92ec6048404c7da53",
+   "source_hash": null
+  },
+  {
+   "path": "bd08/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd08/allsky_2band_p1bs_psd.vot",
+   "bytes": 4677436,
+   "sha256": "a6e748b4381776312ad01f9c2a65aa8cefeb8c3e3d0ba13d0f254a155581ab95",
+   "source_hash": null
+  },
+  {
+   "path": "bd08/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd08/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd08/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd08/allsky_4band_p1bs_psd.vot",
+   "bytes": 5241040,
+   "sha256": "8523a34bf65c9582660e4e203ce3fb3b7af3ea3479f8fd7e772e1145a5c5e8cf",
+   "source_hash": null
+  },
+  {
+   "path": "bd08/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd08/fetch.json",
+   "bytes": 2295,
+   "sha256": "b7b2602cdf4cf9d6885c53a665266d399c3346d28001677f39c666fbf97484c0",
+   "source_hash": null
+  },
+  {
+   "path": "bd08/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd08/neowiser_p1bs_psd.vot",
+   "bytes": 94607334,
+   "sha256": "41a53f42e72c285366e4c1138534c74b6d2eb7058e35c4c344709adf0a032a00",
+   "source_hash": null
+  },
+  {
+   "path": "bd09/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd09/allsky_2band_p1bs_psd.vot",
+   "bytes": 7715064,
+   "sha256": "b491ffac82d0cbd0a3ef0d1dc9d2dad872e945ff30e038b66fbf0a3a810807aa",
+   "source_hash": null
+  },
+  {
+   "path": "bd09/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd09/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd09/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd09/allsky_4band_p1bs_psd.vot",
+   "bytes": 7716605,
+   "sha256": "6e49e337f2c35dcdfde3558e56357c3d8e82d4c17e016d64a855e5b61d79a0d7",
+   "source_hash": null
+  },
+  {
+   "path": "bd09/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd09/fetch.json",
+   "bytes": 2299,
+   "sha256": "d658855bbfaa94d3d95a05f38d7de9d2c68557b1407bc98c126541183e9af7f5",
+   "source_hash": null
+  },
+  {
+   "path": "bd09/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd09/neowiser_p1bs_psd.vot",
+   "bytes": 136178528,
+   "sha256": "543d58fd68222fb10b9b9f49977f55753d5192ba5f925eacadf4bf931306f3a5",
+   "source_hash": null
+  },
+  {
+   "path": "bd10/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd10/allsky_2band_p1bs_psd.vot",
+   "bytes": 8931846,
+   "sha256": "417ca723c70d297a732b76ee9fac1a99b1812c73bc9b20f973d372ef7f865947",
+   "source_hash": null
+  },
+  {
+   "path": "bd10/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd10/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd10/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd10/allsky_4band_p1bs_psd.vot",
+   "bytes": 12071975,
+   "sha256": "c8441e7e3f6f0fbab07ed0ec0469c1489469580ea36ed4c696944c1670a12460",
+   "source_hash": null
+  },
+  {
+   "path": "bd10/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd10/fetch.json",
+   "bytes": 2306,
+   "sha256": "767d49708b1eace9cdd9c619bdc1565ae9188751c94ffab213f30ba20eb1f796",
+   "source_hash": null
+  },
+  {
+   "path": "bd10/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd10/neowiser_p1bs_psd.vot",
+   "bytes": 190396177,
+   "sha256": "3ae7341afdb23c27f61a4f6480c206cf39cadad99ad3f8760db4e41739717904",
+   "source_hash": null
+  },
+  {
+   "path": "bd11/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd11/allsky_2band_p1bs_psd.vot",
+   "bytes": 25805408,
+   "sha256": "557cd2d641c5cd207ebed1686507025b94ea39ab0f53bd75c3b534c06b719b82",
+   "source_hash": null
+  },
+  {
+   "path": "bd11/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd11/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd11/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd11/allsky_4band_p1bs_psd.vot",
+   "bytes": 38862289,
+   "sha256": "c9a33e6eb657d9249379b74d904938f64dc72d675c4e6a390eb490fe4a655c0a",
+   "source_hash": null
+  },
+  {
+   "path": "bd11/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd11/fetch.json",
+   "bytes": 2303,
+   "sha256": "b6313aed6862e1730120bc2f5df2e9e9b15e42bc0e19e54dd3374f82abbb1b8f",
+   "source_hash": null
+  },
+  {
+   "path": "bd11/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd11/neowiser_p1bs_psd.vot",
+   "bytes": 489185894,
+   "sha256": "b44a006ad55dc8d3df48749ff4649fa8e43e649df86e18f3247b79b96818c7be",
+   "source_hash": null
+  },
+  {
+   "path": "bd12/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd12/allsky_2band_p1bs_psd.vot",
+   "bytes": 5846295,
+   "sha256": "e2479b617bf15eae27ffd678448ca86eb73c83ad6b10ca395440185fa77e8659",
+   "source_hash": null
+  },
+  {
+   "path": "bd12/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd12/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd12/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd12/allsky_4band_p1bs_psd.vot",
+   "bytes": 3480598,
+   "sha256": "6cf41cd6092cf5840ce764577e973d920f993e63ceec952db183242ae522179a",
+   "source_hash": null
+  },
+  {
+   "path": "bd12/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd12/fetch.json",
+   "bytes": 2302,
+   "sha256": "c12df2996e4d6b23a018546c6f485c0e39d808ea12ba6b44c52081efb88ae4c7",
+   "source_hash": null
+  },
+  {
+   "path": "bd12/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd12/neowiser_p1bs_psd.vot",
+   "bytes": 105828937,
+   "sha256": "0d206159d4e0739981860d05135c14a8d0173cf593f2233c5ca41ba6d6df43af",
+   "source_hash": null
+  },
+  {
+   "path": "bd13/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd13/allsky_2band_p1bs_psd.vot",
+   "bytes": 5506539,
+   "sha256": "ec6b85853a4898f8be5d6b5af160a022d9c4e8f41c289e976a2b200472542e97",
+   "source_hash": null
+  },
+  {
+   "path": "bd13/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd13/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd13/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd13/allsky_4band_p1bs_psd.vot",
+   "bytes": 5526339,
+   "sha256": "b3da2c58330222136de7a30bd44c7464b613c88ed5bb85ac5001236e1c37419b",
+   "source_hash": null
+  },
+  {
+   "path": "bd13/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd13/fetch.json",
+   "bytes": 2301,
+   "sha256": "c16abc9819f3e26d072070a75d2eeeffac63df9c23d2ffad06912af1f1893ec8",
+   "source_hash": null
+  },
+  {
+   "path": "bd13/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd13/neowiser_p1bs_psd.vot",
+   "bytes": 110917402,
+   "sha256": "16da30599ff56e82aea4268567b617428a78b9d68069bbff592a85a1f33a0854",
+   "source_hash": null
+  },
+  {
+   "path": "bd14/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd14/allsky_2band_p1bs_psd.vot",
+   "bytes": 7276026,
+   "sha256": "22ef7d4378f7e0ab6bc4da7f3afe0743ee8a4b5713f3f05fe3e6e9f9a99abe3f",
+   "source_hash": null
+  },
+  {
+   "path": "bd14/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd14/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd14/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd14/allsky_4band_p1bs_psd.vot",
+   "bytes": 3994300,
+   "sha256": "62f07e6d000297ec6ded8bdce2e61b1e97b9dd06d69fdd4a478eb3840ac3dcee",
+   "source_hash": null
+  },
+  {
+   "path": "bd14/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd14/fetch.json",
+   "bytes": 2293,
+   "sha256": "d7eb217fcdc2a65352553a553961bc09ef1c763d3b770e2d54b6f49199d3781f",
+   "source_hash": null
+  },
+  {
+   "path": "bd14/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd14/neowiser_p1bs_psd.vot",
+   "bytes": 109724593,
+   "sha256": "d166a2699d7101fd1ae1b5b6253eb2eaec544756aa0a40d0194881e8f58a5b7c",
+   "source_hash": null
+  },
+  {
+   "path": "bd15/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd15/allsky_2band_p1bs_psd.vot",
+   "bytes": 10502281,
+   "sha256": "904fbe637e2cc37567e857060ec313c8fb0f7a686ad954ffc07d5fca08a8d57d",
+   "source_hash": null
+  },
+  {
+   "path": "bd15/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd15/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd15/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd15/allsky_4band_p1bs_psd.vot",
+   "bytes": 6860340,
+   "sha256": "201eaecb4bbc3580aeac3c0d802e42557cd09feacba2978aab8cc43463701b91",
+   "source_hash": null
+  },
+  {
+   "path": "bd15/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd15/fetch.json",
+   "bytes": 2308,
+   "sha256": "fa1abfa6be43c3bed7244f91c0c92559bd2d6802b60cff58ecfa9dea83f5d98a",
+   "source_hash": null
+  },
+  {
+   "path": "bd15/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd15/neowiser_p1bs_psd.vot",
+   "bytes": 173947387,
+   "sha256": "04b71dd709dd989286afc62b7b9aaff66ef816a1bb76dadc90673bf65664af07",
+   "source_hash": null
+  },
+  {
+   "path": "bd16/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd16/allsky_2band_p1bs_psd.vot",
+   "bytes": 7530940,
+   "sha256": "1fcf85051880b73c3036b7881c55eb14a5c1db6899035e263f5cd631d2c1a26e",
+   "source_hash": null
+  },
+  {
+   "path": "bd16/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd16/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd16/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd16/allsky_4band_p1bs_psd.vot",
+   "bytes": 13209214,
+   "sha256": "7b178473fbc27cc06de522430fd7e698c02566d1434db155a02626fde67341da",
+   "source_hash": null
+  },
+  {
+   "path": "bd16/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd16/fetch.json",
+   "bytes": 2289,
+   "sha256": "e27dec52bfbd6c783da36c8d864b6ab123b81c69d1030bc018fe832496b8ee11",
+   "source_hash": null
+  },
+  {
+   "path": "bd16/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd16/neowiser_p1bs_psd.vot",
+   "bytes": 153618724,
+   "sha256": "bb0c81a0262d666f627375c7293b81d31afc134169f4bba05f451c731e3e9e0b",
+   "source_hash": null
+  },
+  {
+   "path": "bd17/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd17/allsky_2band_p1bs_psd.vot",
+   "bytes": 11714770,
+   "sha256": "47275b26dcf4b4c0db1612008c6faf1c7893cdcc94a8b737d195578d718fe994",
+   "source_hash": null
+  },
+  {
+   "path": "bd17/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd17/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd17/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd17/allsky_4band_p1bs_psd.vot",
+   "bytes": 5393083,
+   "sha256": "9dab9440eab52dd7f857195f571e90bdbc5b8ff1f927002b81f3fa6504cd1698",
+   "source_hash": null
+  },
+  {
+   "path": "bd17/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd17/fetch.json",
+   "bytes": 2297,
+   "sha256": "b1f82f4fbd11b59873f5c7248616f90a17b03821bf0b28e49d714047b3eccc2c",
+   "source_hash": null
+  },
+  {
+   "path": "bd17/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd17/neowiser_p1bs_psd.vot",
+   "bytes": 134664679,
+   "sha256": "917608da7911a872ebb733c292876dd96b437a9333976cc865e9348e2d52fb2b",
+   "source_hash": null
+  },
+  {
+   "path": "bd18/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd18/allsky_2band_p1bs_psd.vot",
+   "bytes": 5326695,
+   "sha256": "527cb814eb87e3eae6e07ec1f387c6944a90329f845989a5ebb51e98b7a032c4",
+   "source_hash": null
+  },
+  {
+   "path": "bd18/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd18/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd18/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd18/allsky_4band_p1bs_psd.vot",
+   "bytes": 2961598,
+   "sha256": "166f0aece3a5928f5f2ad04813fea54ca1e657279def44b3bed9da38d4a3707e",
+   "source_hash": null
+  },
+  {
+   "path": "bd18/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd18/fetch.json",
+   "bytes": 2282,
+   "sha256": "5e8c465da7c7554dd8a15f202bb331e57c680e66132c180faaddc12fc1204b97",
+   "source_hash": null
+  },
+  {
+   "path": "bd18/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd18/neowiser_p1bs_psd.vot",
+   "bytes": 104638877,
+   "sha256": "2335edf0997c0353879249463ea87e32b6fd443658dc73594c23d8d6907e9f50",
+   "source_hash": null
+  },
+  {
+   "path": "bd19/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd19/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd19/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd19/allsky_3band_p1bs_psd.vot",
+   "bytes": 10521314,
+   "sha256": "f6a06917c9cbaff4398ae628556a55f11679314526cab5d1dbe3285921ea35ad",
+   "source_hash": null
+  },
+  {
+   "path": "bd19/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd19/allsky_4band_p1bs_psd.vot",
+   "bytes": 8325116,
+   "sha256": "55fd6b54aa3f2ee9f3ba9dedf02832253bd520677edb4ffc36160f4ba98a572b",
+   "source_hash": null
+  },
+  {
+   "path": "bd19/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd19/fetch.json",
+   "bytes": 2287,
+   "sha256": "a94ffa2c42a3d62bf6ed4ca47a3764b1cf4f9062f5e54f2aefddb7bf90350c88",
+   "source_hash": null
+  },
+  {
+   "path": "bd19/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd19/neowiser_p1bs_psd.vot",
+   "bytes": 225810503,
+   "sha256": "64c01c1c74186bc5574421fc2fd25304925c72ec70afae44db25b97015cc9d5c",
+   "source_hash": null
+  },
+  {
+   "path": "bd20/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd20/allsky_2band_p1bs_psd.vot",
+   "bytes": 4858437,
+   "sha256": "c609e1cf0565a904e1da78c867db4341c649ab544beb28d42ff400886ce0fa06",
+   "source_hash": null
+  },
+  {
+   "path": "bd20/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd20/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd20/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd20/allsky_4band_p1bs_psd.vot",
+   "bytes": 5926139,
+   "sha256": "6c18b67b7445c9d64082cb4e27bb7eccb6d9e2b7aaad8eb8ae76e82a0fb22c12",
+   "source_hash": null
+  },
+  {
+   "path": "bd20/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd20/fetch.json",
+   "bytes": 2287,
+   "sha256": "ccaf7ecdd59ae20696eac301525aca21a00eac0903eef5dffa255ff255748c51",
+   "source_hash": null
+  },
+  {
+   "path": "bd20/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd20/neowiser_p1bs_psd.vot",
+   "bytes": 87596321,
+   "sha256": "c102b23b60165b78fa213f5c71b7526b4d45c0be7903bb1df664cd9e82bd85f5",
+   "source_hash": null
+  },
+  {
+   "path": "bd21/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd21/allsky_2band_p1bs_psd.vot",
+   "bytes": 5319144,
+   "sha256": "69f02b3714102a62c91e3a98e0746385f232d162a669d689a9f506874032adf1",
+   "source_hash": null
+  },
+  {
+   "path": "bd21/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd21/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd21/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd21/allsky_4band_p1bs_psd.vot",
+   "bytes": 4971171,
+   "sha256": "ac699388aaa3debdab3ce84b4ad8bb08627d69c1b96f9deecf578f083db18018",
+   "source_hash": null
+  },
+  {
+   "path": "bd21/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd21/fetch.json",
+   "bytes": 2269,
+   "sha256": "2eedde2f402308ab5c2a4787d399e6b7482ff62870c37b441074cbe4cb550d7c",
+   "source_hash": null
+  },
+  {
+   "path": "bd21/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd21/neowiser_p1bs_psd.vot",
+   "bytes": 110056095,
+   "sha256": "e73fc976e40437853fdd57ce01661b61f02cae6c79312f3acd7eac4894a6c8c9",
+   "source_hash": null
+  },
+  {
+   "path": "bd22/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd22/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd22/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd22/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd22/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd22/allsky_4band_p1bs_psd.vot",
+   "bytes": 17354726,
+   "sha256": "0163d6298653f5bd5024a91e91648caa272216b8be0a7addf16829df66bca41f",
+   "source_hash": null
+  },
+  {
+   "path": "bd22/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd22/fetch.json",
+   "bytes": 2287,
+   "sha256": "189d9f0381eb98bf177856e5f6914be18632d0973897ad57dc1c9230bc9c19a1",
+   "source_hash": null
+  },
+  {
+   "path": "bd22/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd22/neowiser_p1bs_psd.vot",
+   "bytes": 204202590,
+   "sha256": "5b8905e523488b063903373881767fdc549bc291f55222d0d5fb0ae54a918327",
+   "source_hash": null
+  },
+  {
+   "path": "bd23/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd23/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "bd23/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd23/allsky_3band_p1bs_psd.vot",
+   "bytes": 13628016,
+   "sha256": "a463136536b992c23a11c946d0d1ef21b2aa8b2f4fd346c74a50383a01b4d436",
+   "source_hash": null
+  },
+  {
+   "path": "bd23/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd23/allsky_4band_p1bs_psd.vot",
+   "bytes": 6225040,
+   "sha256": "a32cf11c84d5c5b3155ad90a9c694310ffe4826af7886244d1ff7ffbf2c94fee",
+   "source_hash": null
+  },
+  {
+   "path": "bd23/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd23/fetch.json",
+   "bytes": 2307,
+   "sha256": "89f9bdfe79ea7fb8e4c87922dffdb6bcc8f3a682576725394c5c60f150ff7bb6",
+   "source_hash": null
+  },
+  {
+   "path": "bd23/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/bd23/neowiser_p1bs_psd.vot",
+   "bytes": 156105411,
+   "sha256": "4d8d3799cc8071a3d63706758d1c9380f125ca76e8a034e8c4182361e2263204",
+   "source_hash": null
+  },
+  {
+   "path": "cal106431/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal106431/allsky_2band_p1bs_psd.vot",
+   "bytes": 6309228,
+   "sha256": "196c2b3cf3fcca3289d75b8023d258badec4f24e10c7e125adec16ccc120ec29",
+   "source_hash": null
+  },
+  {
+   "path": "cal106431/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal106431/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal106431/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal106431/allsky_4band_p1bs_psd.vot",
+   "bytes": 4796437,
+   "sha256": "2df6bc499c64938a4c7c2226807ece8a4d221eed2b102fa5729f92a403bd7919",
+   "source_hash": null
+  },
+  {
+   "path": "cal106431/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal106431/fetch.json",
+   "bytes": 2288,
+   "sha256": "592a8ffd87a00a0cfdfff6d9cea6e06c988d3e1d16ec0795514094285089a999",
+   "source_hash": null
+  },
+  {
+   "path": "cal106431/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal106431/neowiser_p1bs_psd.vot",
+   "bytes": 109587269,
+   "sha256": "b893fd90d53ebcf25e020e5d415911552f96bc8aeec2252f3a18f1c318c8409c",
+   "source_hash": null
+  },
+  {
+   "path": "cal109332/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal109332/allsky_2band_p1bs_psd.vot",
+   "bytes": 7092824,
+   "sha256": "a5e1aa46ea32ecaef7aa5ccb3f1512834d2e16546e5b2a9c45e77db0d5869ade",
+   "source_hash": null
+  },
+  {
+   "path": "cal109332/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal109332/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal109332/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal109332/allsky_4band_p1bs_psd.vot",
+   "bytes": 4796834,
+   "sha256": "f36b4cffdeffb8a4367bbdec2f2a4955e43440ac8b59c8ab03b55a7c4dfc97c8",
+   "source_hash": null
+  },
+  {
+   "path": "cal109332/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal109332/fetch.json",
+   "bytes": 2284,
+   "sha256": "1c1c3921ea52c4e8385620a32ccc149e8bb940628b3c8799357747d4cdc4052e",
+   "source_hash": null
+  },
+  {
+   "path": "cal109332/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal109332/neowiser_p1bs_psd.vot",
+   "bytes": 111053585,
+   "sha256": "4a32abc0103e79e7ade2fe2403e02946e68361d3f175d97e609ce556d5cb2bdd",
+   "source_hash": null
+  },
+  {
+   "path": "cal115389/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal115389/allsky_2band_p1bs_psd.vot",
+   "bytes": 8580511,
+   "sha256": "d877273779657e24052633cfbc20ea04bf8c374025b31720cb831b8a7e46fa0c",
+   "source_hash": null
+  },
+  {
+   "path": "cal115389/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal115389/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal115389/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal115389/allsky_4band_p1bs_psd.vot",
+   "bytes": 6284853,
+   "sha256": "2c1e1078d870e57e19be3264938451e3732c87666aded9dd2a9c2575a542f76b",
+   "source_hash": null
+  },
+  {
+   "path": "cal115389/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal115389/fetch.json",
+   "bytes": 2286,
+   "sha256": "46d74f884440d38dc454508d539074b35a12fef627974d334acd3f38817d8341",
+   "source_hash": null
+  },
+  {
+   "path": "cal115389/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal115389/neowiser_p1bs_psd.vot",
+   "bytes": 199530373,
+   "sha256": "9145796c366621fce42bdbd906175bbb5c39f3408b84238b56c8756456bb344f",
+   "source_hash": null
+  },
+  {
+   "path": "cal116516/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal116516/allsky_2band_p1bs_psd.vot",
+   "bytes": 10263954,
+   "sha256": "db881acea30edabf316fc86c67e4f3632a50aa8a7afad646cc36e281359a2ccf",
+   "source_hash": null
+  },
+  {
+   "path": "cal116516/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal116516/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal116516/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal116516/allsky_4band_p1bs_psd.vot",
+   "bytes": 9947550,
+   "sha256": "1986effa0f385873203a29c788c4d7b19ec9a4ef5e9ce020519aa00c16dd5c9c",
+   "source_hash": null
+  },
+  {
+   "path": "cal116516/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal116516/fetch.json",
+   "bytes": 2293,
+   "sha256": "6eb354e96b27698159f26bf4dd55dff8d2692eec419f15a04580452d9d416ed5",
+   "source_hash": null
+  },
+  {
+   "path": "cal116516/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal116516/neowiser_p1bs_psd.vot",
+   "bytes": 185375779,
+   "sha256": "ee0a14ba8a2cb434bb51d44396cd47851c9f1eb3aa93b53a5efdde228869733f",
+   "source_hash": null
+  },
+  {
+   "path": "cal12669/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal12669/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal12669/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal12669/allsky_3band_p1bs_psd.vot",
+   "bytes": 7071638,
+   "sha256": "07e620fc02088633bd0fa6e4c3c74cd76086b2becb4aced48a216bee96b76a1f",
+   "source_hash": null
+  },
+  {
+   "path": "cal12669/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal12669/allsky_4band_p1bs_psd.vot",
+   "bytes": 3687117,
+   "sha256": "79f0482b950ad5812ecfab6721861ef72a5cbd1d8657df791a03966d062cfd9d",
+   "source_hash": null
+  },
+  {
+   "path": "cal12669/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal12669/fetch.json",
+   "bytes": 2288,
+   "sha256": "5a1c98f1fe6d31aec60fcd4d2d609dbf89e62861933c02cc64deb16fec45ef44",
+   "source_hash": null
+  },
+  {
+   "path": "cal12669/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal12669/neowiser_p1bs_psd.vot",
+   "bytes": 121331326,
+   "sha256": "e80c63e76a15a14d420e3b6ccc64208e1c94f0136dafd99aa41360a8bb495967",
+   "source_hash": null
+  },
+  {
+   "path": "cal21168/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal21168/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal21168/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal21168/allsky_3band_p1bs_psd.vot",
+   "bytes": 8437970,
+   "sha256": "4c8216a08793bf8333607c2d86f951820cec29373be51ae1fe82beb5fcbeef1c",
+   "source_hash": null
+  },
+  {
+   "path": "cal21168/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal21168/allsky_4band_p1bs_psd.vot",
+   "bytes": 5421252,
+   "sha256": "cb008db03239b90cec4b25ebed1d0e87d5873e3498b43b2cc03be21292cdf039",
+   "source_hash": null
+  },
+  {
+   "path": "cal21168/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal21168/fetch.json",
+   "bytes": 2285,
+   "sha256": "34118a2030d052c9d0ba8d665afbdb297e82c1f4910fc6dcb60c8b7e9ab4985b",
+   "source_hash": null
+  },
+  {
+   "path": "cal21168/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal21168/neowiser_p1bs_psd.vot",
+   "bytes": 126737771,
+   "sha256": "42ace93d5deee97d6fdb65b5488636c4dd0dfb661bc6ef5d4d632ca66baac583",
+   "source_hash": null
+  },
+  {
+   "path": "cal25898/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal25898/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal25898/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal25898/allsky_3band_p1bs_psd.vot",
+   "bytes": 7475410,
+   "sha256": "9db4dd916d0a5c5bffc6856a28e6618dbdf3feb13cfed5414194d5ee6e923eaa",
+   "source_hash": null
+  },
+  {
+   "path": "cal25898/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal25898/allsky_4band_p1bs_psd.vot",
+   "bytes": 5288654,
+   "sha256": "d01d88d41026937fa052f454833fcd079f7f576277f82401c58bcf1b2074c578",
+   "source_hash": null
+  },
+  {
+   "path": "cal25898/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal25898/fetch.json",
+   "bytes": 2278,
+   "sha256": "780bf4b3f71f5ab896745073061e4ef590ee62d96b8875344ebb503751c2592e",
+   "source_hash": null
+  },
+  {
+   "path": "cal25898/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal25898/neowiser_p1bs_psd.vot",
+   "bytes": 148844550,
+   "sha256": "3e6a06d4315e969a1508bfdb6c9d855bb89b8c29aa65a5a854da405d660dbcaf",
+   "source_hash": null
+  },
+  {
+   "path": "cal30418/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30418/allsky_2band_p1bs_psd.vot",
+   "bytes": 11848853,
+   "sha256": "01cb9aaadbad7f2e821f0bcdc6ed058e622f81200d587b0039620d48aebe4c66",
+   "source_hash": null
+  },
+  {
+   "path": "cal30418/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30418/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal30418/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30418/allsky_4band_p1bs_psd.vot",
+   "bytes": 10778960,
+   "sha256": "22f7e0eeeee46305fab74c47281b3cf0b4613da84415ddc9b946500424d2b8a8",
+   "source_hash": null
+  },
+  {
+   "path": "cal30418/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30418/fetch.json",
+   "bytes": 2292,
+   "sha256": "b90621f2ee0c40aeb29739f65cb02b7c5cfdc2eef13d15cc5f921f31487b70aa",
+   "source_hash": null
+  },
+  {
+   "path": "cal30418/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30418/neowiser_p1bs_psd.vot",
+   "bytes": 250920108,
+   "sha256": "3c2f351bd4bc6bdfcdc73800888f866de4fd8c4bebe3d1aa06daa44134c385a9",
+   "source_hash": null
+  },
+  {
+   "path": "cal30937/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30937/allsky_2band_p1bs_psd.vot",
+   "bytes": 671496,
+   "sha256": "793b8269295aa42aab26c28c23b226e6806419b16a4842ed1b964bd4a50b500a",
+   "source_hash": null
+  },
+  {
+   "path": "cal30937/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30937/allsky_3band_p1bs_psd.vot",
+   "bytes": 9976459,
+   "sha256": "3a408c88bfd3c7b47fc4a22020b48555ef8ce44eb80523d5214e7b4e520bf880",
+   "source_hash": null
+  },
+  {
+   "path": "cal30937/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30937/allsky_4band_p1bs_psd.vot",
+   "bytes": 6402480,
+   "sha256": "13cb7410c7903a26a78facb652a57902042d29b1c5d502dade2ba8387a9ccca7",
+   "source_hash": null
+  },
+  {
+   "path": "cal30937/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30937/fetch.json",
+   "bytes": 2281,
+   "sha256": "93b4b69e98ae60a10e76940a9d34095c10e458ecacbf1bb1d9b8016b6dd569f4",
+   "source_hash": null
+  },
+  {
+   "path": "cal30937/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal30937/neowiser_p1bs_psd.vot",
+   "bytes": 162645105,
+   "sha256": "c0b09de1ffacbc98e8bbeb41663930bdfd76564bcd3b1991c2b99fd9544613ac",
+   "source_hash": null
+  },
+  {
+   "path": "cal355/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal355/allsky_2band_p1bs_psd.vot",
+   "bytes": 22827989,
+   "sha256": "f034ef0e1199d08efab40ca05a4ee386a0b1ec6bbe5f41414ac51523f2205241",
+   "source_hash": null
+  },
+  {
+   "path": "cal355/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal355/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal355/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal355/allsky_4band_p1bs_psd.vot",
+   "bytes": 10479859,
+   "sha256": "18f6cb5f6ad09b080f2bf3842132454a662543649e65c3c852a12451f126dd7f",
+   "source_hash": null
+  },
+  {
+   "path": "cal355/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal355/fetch.json",
+   "bytes": 2287,
+   "sha256": "1d9485b3df2b68b42c6410439a7a480d6fe8d82330bb28ea9a1a830d8b43be37",
+   "source_hash": null
+  },
+  {
+   "path": "cal355/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal355/neowiser_p1bs_psd.vot",
+   "bytes": 280822345,
+   "sha256": "4eff9639353f70a2a72ea7317ea8723d4d4e80a4ec0fab3d9565cff5e3dc9825",
+   "source_hash": null
+  },
+  {
+   "path": "cal42008/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal42008/allsky_2band_p1bs_psd.vot",
+   "bytes": 7251158,
+   "sha256": "23ea473777715ff57aaff27bb076b934c0ee122e42fb8717dd92c712eb8a37cd",
+   "source_hash": null
+  },
+  {
+   "path": "cal42008/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal42008/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal42008/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal42008/allsky_4band_p1bs_psd.vot",
+   "bytes": 5126325,
+   "sha256": "65a3dab5bc294ceffb693dece9f608a28191ed7b2416d3c055e11d2b73851d4c",
+   "source_hash": null
+  },
+  {
+   "path": "cal42008/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal42008/fetch.json",
+   "bytes": 2285,
+   "sha256": "23bacb632918e543301fd75c458c5fe8242e5a0a6523a95ef499d6a95942b3b0",
+   "source_hash": null
+  },
+  {
+   "path": "cal42008/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal42008/neowiser_p1bs_psd.vot",
+   "bytes": 153221464,
+   "sha256": "5dec0ccdd3ea6f7ea3cf1eba384050f6c31401c6984b772cec5d371bc90cdb14",
+   "source_hash": null
+  },
+  {
+   "path": "cal48494/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal48494/allsky_2band_p1bs_psd.vot",
+   "bytes": 16568690,
+   "sha256": "c692e80e9675f5a87f1d8cd681b45de0233038b3b27a1a82039871eb36bd27ba",
+   "source_hash": null
+  },
+  {
+   "path": "cal48494/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal48494/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal48494/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal48494/allsky_4band_p1bs_psd.vot",
+   "bytes": 8250056,
+   "sha256": "f096be8e4a11390b93fc74f1b83aa6b7bd89e552a1635ca55122dc2ca466b2dc",
+   "source_hash": null
+  },
+  {
+   "path": "cal48494/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal48494/fetch.json",
+   "bytes": 2294,
+   "sha256": "698fdd13e0485afa602cc195d22a2464065a3ea5f6820cf46ef12cbdbbe18248",
+   "source_hash": null
+  },
+  {
+   "path": "cal48494/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal48494/neowiser_p1bs_psd.vot",
+   "bytes": 236117620,
+   "sha256": "ec0f3ee9fe2bd97da5f68949246ed6ca980c55c4c6d9401337a7a3b4dc40c034",
+   "source_hash": null
+  },
+  {
+   "path": "cal54064/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54064/allsky_2band_p1bs_psd.vot",
+   "bytes": 8692551,
+   "sha256": "03353278a0df3c463f5cfe5cac6cbd845d9ff29b18ca0d033b5a5faf57710693",
+   "source_hash": null
+  },
+  {
+   "path": "cal54064/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54064/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal54064/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54064/allsky_4band_p1bs_psd.vot",
+   "bytes": 6281516,
+   "sha256": "d68e7a81224114f324d73a258fa3567c91c2a10aaaf3ffc8904f016757769946",
+   "source_hash": null
+  },
+  {
+   "path": "cal54064/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54064/fetch.json",
+   "bytes": 2295,
+   "sha256": "37043a9a968c7c3a20f637a96e34f9877fa085b27dc1bc2dea423cf49ced4161",
+   "source_hash": null
+  },
+  {
+   "path": "cal54064/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54064/neowiser_p1bs_psd.vot",
+   "bytes": 182017390,
+   "sha256": "d470e2c15dc15e236f792d44c21cf13f2782edb76b96f13efc7085b801efbb7c",
+   "source_hash": null
+  },
+  {
+   "path": "cal54321/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54321/allsky_2band_p1bs_psd.vot",
+   "bytes": 7029056,
+   "sha256": "c91ef77113b48f49d563b2ca58a6f1096b87f0407808d140adec300fe3b91964",
+   "source_hash": null
+  },
+  {
+   "path": "cal54321/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54321/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal54321/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54321/allsky_4band_p1bs_psd.vot",
+   "bytes": 5786322,
+   "sha256": "b058c3a0510674ae5345ab34ef41f1394da4d3751c3d5f83440bb4a90cfd4378",
+   "source_hash": null
+  },
+  {
+   "path": "cal54321/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54321/fetch.json",
+   "bytes": 2299,
+   "sha256": "6431130e1a563c454b6167327674f6aeb1f6aa3c619b8557795045f5ca60b8c4",
+   "source_hash": null
+  },
+  {
+   "path": "cal54321/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal54321/neowiser_p1bs_psd.vot",
+   "bytes": 132529538,
+   "sha256": "eeb2315ed0d1617e30aa1ebf071a7379a7dc61afa45c18a5ec411784116ba74a",
+   "source_hash": null
+  },
+  {
+   "path": "cal74604/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal74604/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal74604/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal74604/allsky_3band_p1bs_psd.vot",
+   "bytes": 10240039,
+   "sha256": "6c6e0022d7bbbfec1efe33b2710223709593eeeca76d71f5d64ccb9d51bdbbdd",
+   "source_hash": null
+  },
+  {
+   "path": "cal74604/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal74604/allsky_4band_p1bs_psd.vot",
+   "bytes": 7724475,
+   "sha256": "8609b46f167663768469552b8e18a0def099a21ba6ad4c4cc95feb96d48cd66f",
+   "source_hash": null
+  },
+  {
+   "path": "cal74604/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal74604/fetch.json",
+   "bytes": 2300,
+   "sha256": "b4ce9bd4bcaeba0cd25b77b047d39cfb781a80b1a31a63274582a154e41374db",
+   "source_hash": null
+  },
+  {
+   "path": "cal74604/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal74604/neowiser_p1bs_psd.vot",
+   "bytes": 189279851,
+   "sha256": "eb082e538d430dac7e45678a19d14bee7920fccc14680e45a66d4ce6f0f919ae",
+   "source_hash": null
+  },
+  {
+   "path": "cal90905/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal90905/allsky_2band_p1bs_psd.vot",
+   "bytes": 36034550,
+   "sha256": "4318276a0f1b3e34463be77446fa642c133ed7232474e805baad768ed25673ac",
+   "source_hash": null
+  },
+  {
+   "path": "cal90905/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal90905/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal90905/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal90905/allsky_4band_p1bs_psd.vot",
+   "bytes": 21353627,
+   "sha256": "367e0ed55b715e9c6a5e59fd12e9b315102cab433bc91c0076a6d9c5ce16861d",
+   "source_hash": null
+  },
+  {
+   "path": "cal90905/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal90905/fetch.json",
+   "bytes": 2288,
+   "sha256": "744b4b5a365e538d6f518361b92541b4c0fb0739a94863a94c0eb09f6f53d885",
+   "source_hash": null
+  },
+  {
+   "path": "cal90905/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal90905/neowiser_p1bs_psd.vot",
+   "bytes": 449560950,
+   "sha256": "4a496af73ac0061ab16acba55d1c66ee53f1c330d8092e6bc30b66e02c1e75a2",
+   "source_hash": null
+  },
+  {
+   "path": "cal9470/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal9470/allsky_2band_p1bs_psd.vot",
+   "bytes": 6335954,
+   "sha256": "8b9be6f904324e7796731948ed02b38cb52ebf267d18508ccc75bbf597911db2",
+   "source_hash": null
+  },
+  {
+   "path": "cal9470/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal9470/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal9470/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal9470/allsky_4band_p1bs_psd.vot",
+   "bytes": 8374642,
+   "sha256": "f3109479c7a6fae61f353bc00ed4d62aa2b5d65708ab4ba9f72c438d3f8f1a4c",
+   "source_hash": null
+  },
+  {
+   "path": "cal9470/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal9470/fetch.json",
+   "bytes": 2277,
+   "sha256": "418ab6b99ef2ba7ee333c3eb617f799b8d315f31f81337d8b7cd0716d52addf4",
+   "source_hash": null
+  },
+  {
+   "path": "cal9470/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal9470/neowiser_p1bs_psd.vot",
+   "bytes": 126765373,
+   "sha256": "b61c6650de66a5b0f15785c471e83cf905d09f674ce3a5143cb605b2bb938adc",
+   "source_hash": null
+  },
+  {
+   "path": "cal97598/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal97598/allsky_2band_p1bs_psd.vot",
+   "bytes": 13811667,
+   "sha256": "306702db2311aeef98c5199bdf5e238edc1730658554ac3931ec02340205c8a7",
+   "source_hash": null
+  },
+  {
+   "path": "cal97598/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal97598/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "cal97598/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal97598/allsky_4band_p1bs_psd.vot",
+   "bytes": 10045449,
+   "sha256": "e635da05ef0802da64553263df2ab88bc783dae96f6c35264f88dd3a2cbd924b",
+   "source_hash": null
+  },
+  {
+   "path": "cal97598/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal97598/fetch.json",
+   "bytes": 2293,
+   "sha256": "53adde8d4668ee60c5c04f19210191285dd540a8c112c37b9f5e3c6d4a7768eb",
+   "source_hash": null
+  },
+  {
+   "path": "cal97598/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/cal97598/neowiser_p1bs_psd.vot",
+   "bytes": 257469109,
+   "sha256": "53747f4ae53ed873ae6b09a380979fd95a25c8f3843690413ea6fa510ebff9c5",
+   "source_hash": null
+  },
+  {
+   "path": "gap00/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap00/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap00/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap00/allsky_3band_p1bs_psd.vot",
+   "bytes": 21812150,
+   "sha256": "c719fed9f0c26b79013b034e5416a61c3f77fe86d4d73c9b851471abee106ddc",
+   "source_hash": null
+  },
+  {
+   "path": "gap00/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap00/allsky_4band_p1bs_psd.vot",
+   "bytes": 10827688,
+   "sha256": "e16c3fc8da1ff224a01f2e99c14cc0f9b368d844d585fe00a48c9b5ca4f23560",
+   "source_hash": null
+  },
+  {
+   "path": "gap00/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap00/fetch.json",
+   "bytes": 2291,
+   "sha256": "331749c1d45994f3f2aa811f490204e2a6a2334b3432ed74f87d09d4d6530c8b",
+   "source_hash": null
+  },
+  {
+   "path": "gap00/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap00/neowiser_p1bs_psd.vot",
+   "bytes": 261635687,
+   "sha256": "192a7a7fb506ad8d2538238684172ac05dd633b65ab7a828200f41501add8d74",
+   "source_hash": null
+  },
+  {
+   "path": "gap01/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap01/allsky_2band_p1bs_psd.vot",
+   "bytes": 8968578,
+   "sha256": "f604534ebb30c931384c0a3432c3849135c7d7ccb0967a77de60bd251a17a31b",
+   "source_hash": null
+  },
+  {
+   "path": "gap01/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap01/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap01/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap01/allsky_4band_p1bs_psd.vot",
+   "bytes": 5027753,
+   "sha256": "0cf9a183157e518d7ff2c6a210c98aa81d0e5c8c21e28663dc078c3c1f60569a",
+   "source_hash": null
+  },
+  {
+   "path": "gap01/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap01/fetch.json",
+   "bytes": 2292,
+   "sha256": "36974e50ebb853c26a9891ea1994fd257c72eef4ba2ef8afe32f27ef1653fbbe",
+   "source_hash": null
+  },
+  {
+   "path": "gap01/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap01/neowiser_p1bs_psd.vot",
+   "bytes": 147682461,
+   "sha256": "c226db5b6061e655469802d9699dd8d3f64b2466a240be334e44cb486c222527",
+   "source_hash": null
+  },
+  {
+   "path": "gap02/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap02/allsky_2band_p1bs_psd.vot",
+   "bytes": 9883634,
+   "sha256": "ce7ed2630cb2931200f5781d2b153d97d105f66a5da22f29792e04e94a766412",
+   "source_hash": null
+  },
+  {
+   "path": "gap02/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap02/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap02/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap02/allsky_4band_p1bs_psd.vot",
+   "bytes": 24123481,
+   "sha256": "fff1cedbdab23e5420ea07caa68a783816657e3ef84624ac24708d76604daec9",
+   "source_hash": null
+  },
+  {
+   "path": "gap02/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap02/fetch.json",
+   "bytes": 2281,
+   "sha256": "60ab7757fbf69b15b126dd4b0129e4e00c7e58a3129d2cf6cedb446a05b80efd",
+   "source_hash": null
+  },
+  {
+   "path": "gap02/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap02/neowiser_p1bs_psd.vot",
+   "bytes": 237872574,
+   "sha256": "4e9a477dc4d2f459eea938fe1fe48b251bb4c61a94586c6947445fb2577d6f47",
+   "source_hash": null
+  },
+  {
+   "path": "gap04/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap04/allsky_2band_p1bs_psd.vot",
+   "bytes": 4614824,
+   "sha256": "ebe6cb934b4c417c61bfb39c5245597aecc21e5f12501d709a9becdf0012a0be",
+   "source_hash": null
+  },
+  {
+   "path": "gap04/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap04/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap04/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap04/allsky_4band_p1bs_psd.vot",
+   "bytes": 2672703,
+   "sha256": "64a1298053c9e956548aa1e039301f81d8f40d3d5aea61f6825e4ed753ac25b4",
+   "source_hash": null
+  },
+  {
+   "path": "gap04/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap04/fetch.json",
+   "bytes": 2290,
+   "sha256": "e72497126d1f4f9830aa699cdb5047835408dc59a0c5bc84cb525329c3af8bda",
+   "source_hash": null
+  },
+  {
+   "path": "gap04/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap04/neowiser_p1bs_psd.vot",
+   "bytes": 98564230,
+   "sha256": "5cc254381f46210d01a6856d3b485d14663369b16bba4bd719d2dcdbd6f96879",
+   "source_hash": null
+  },
+  {
+   "path": "gap05/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap05/allsky_2band_p1bs_psd.vot",
+   "bytes": 7275477,
+   "sha256": "68fe09071adc1fda0f615229539636fe280ccfd8d30501cbec3a0faf2f10ca81",
+   "source_hash": null
+  },
+  {
+   "path": "gap05/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap05/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap05/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap05/allsky_4band_p1bs_psd.vot",
+   "bytes": 16369103,
+   "sha256": "0d0775d631d419512fe4d43ba78260f3459905536bdf20236895ce81fb83c43b",
+   "source_hash": null
+  },
+  {
+   "path": "gap05/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap05/fetch.json",
+   "bytes": 2294,
+   "sha256": "f3f46fb4edc06302ab26ee16957a20ec77dc7595a5efd8bc5c72ed1700bcb8c7",
+   "source_hash": null
+  },
+  {
+   "path": "gap05/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap05/neowiser_p1bs_psd.vot",
+   "bytes": 118346329,
+   "sha256": "85697ac7bc05bfa9bd1300ac394db8863d4d8bcc34a9b0d547316674786ca379",
+   "source_hash": null
+  },
+  {
+   "path": "gap06/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap06/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap06/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap06/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap06/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap06/allsky_4band_p1bs_psd.vot",
+   "bytes": 7176721,
+   "sha256": "f44910abb6df45fd63f163e79d7e024d7ec9785cede9b6331bc121715ba7d819",
+   "source_hash": null
+  },
+  {
+   "path": "gap06/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap06/fetch.json",
+   "bytes": 2276,
+   "sha256": "453b876241151d1e015eb7dd9323dd4207843a95c3decfabae9639b6ff09de33",
+   "source_hash": null
+  },
+  {
+   "path": "gap06/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap06/neowiser_p1bs_psd.vot",
+   "bytes": 125675809,
+   "sha256": "ba7e50b70fe30b12df2dc31f296237692c8488bf0066d6c1014b868cf6729262",
+   "source_hash": null
+  },
+  {
+   "path": "gap08/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap08/allsky_2band_p1bs_psd.vot",
+   "bytes": 5853103,
+   "sha256": "ca54b27d48ce32b7e8f06b59d594c40cbbf74ebb998936f20eb0d597fb002641",
+   "source_hash": null
+  },
+  {
+   "path": "gap08/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap08/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap08/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap08/allsky_4band_p1bs_psd.vot",
+   "bytes": 3675534,
+   "sha256": "bf99bdb9e173f009279d05b18fcedb0f948a970993ac693542a2be5f8b53cdbe",
+   "source_hash": null
+  },
+  {
+   "path": "gap08/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap08/fetch.json",
+   "bytes": 2274,
+   "sha256": "33fbc63a9a3701919969f5d873cfa6dfb1c2107de2a378907ea221547961f887",
+   "source_hash": null
+  },
+  {
+   "path": "gap08/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap08/neowiser_p1bs_psd.vot",
+   "bytes": 101015531,
+   "sha256": "375731b27849b7a5fb8799c695c355e9d8c0c24138d74710f66b1e0186347257",
+   "source_hash": null
+  },
+  {
+   "path": "gap09/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap09/allsky_2band_p1bs_psd.vot",
+   "bytes": 5816922,
+   "sha256": "09cb224866501be599a1383e78f5597d69384f3bf5838eb234150d90995d0581",
+   "source_hash": null
+  },
+  {
+   "path": "gap09/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap09/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap09/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap09/allsky_4band_p1bs_psd.vot",
+   "bytes": 3654511,
+   "sha256": "59f5f9922de4065370eb8ec353139f963c7fc33f4601179cf1a44d8c59e47d96",
+   "source_hash": null
+  },
+  {
+   "path": "gap09/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap09/fetch.json",
+   "bytes": 2277,
+   "sha256": "8323679e21baf78f18541b40606f28afb3987d942bb7a44819e710da79b98666",
+   "source_hash": null
+  },
+  {
+   "path": "gap09/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap09/neowiser_p1bs_psd.vot",
+   "bytes": 100682693,
+   "sha256": "cb8c3734bd153a97977d1909bc2dfa20e551034e5fc096a2289e39f89675a540",
+   "source_hash": null
+  },
+  {
+   "path": "gap11/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap11/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap11/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap11/allsky_3band_p1bs_psd.vot",
+   "bytes": 5989598,
+   "sha256": "c1932cd026e360d6ad6aea39e06732326b1dc721ecae53cc0940ce7e96e250ab",
+   "source_hash": null
+  },
+  {
+   "path": "gap11/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap11/allsky_4band_p1bs_psd.vot",
+   "bytes": 2777351,
+   "sha256": "c8f35dd039b706b24eb43755c19a182af0eb3358f04930b20ecc100011144ed4",
+   "source_hash": null
+  },
+  {
+   "path": "gap11/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap11/fetch.json",
+   "bytes": 2295,
+   "sha256": "3b6384a77cb208fbaddf5bcfbbc3bea03990d805cb952c2bc9b1ec93715cc8e6",
+   "source_hash": null
+  },
+  {
+   "path": "gap11/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap11/neowiser_p1bs_psd.vot",
+   "bytes": 91659450,
+   "sha256": "f98043cd33e295c46fe2ea9eb49e42c84a9577ddd648b049cfa53e9b772900c9",
+   "source_hash": null
+  },
+  {
+   "path": "gap12/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap12/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap12/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap12/allsky_3band_p1bs_psd.vot",
+   "bytes": 27372602,
+   "sha256": "da011c79772fbef22aa67725b7cc1de11ede0b71b8d69c307799a145841bb785",
+   "source_hash": null
+  },
+  {
+   "path": "gap12/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap12/allsky_4band_p1bs_psd.vot",
+   "bytes": 17199272,
+   "sha256": "88f339c3389963810d1d4b0c039a29d31d4b8ded91182f59f73d93bd55bbd694",
+   "source_hash": null
+  },
+  {
+   "path": "gap12/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap12/fetch.json",
+   "bytes": 2306,
+   "sha256": "f8e7dea76d2a1e90e6c258675f56d83e35c4bd33ca645f13048a6b259193111f",
+   "source_hash": null
+  },
+  {
+   "path": "gap12/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap12/neowiser_p1bs_psd.vot",
+   "bytes": 387674153,
+   "sha256": "0a345f2d371e8c682784f1fd1ec58fd9ad039f4dfc09b968a3949f316fc999b9",
+   "source_hash": null
+  },
+  {
+   "path": "gap13/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap13/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap13/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap13/allsky_3band_p1bs_psd.vot",
+   "bytes": 5816760,
+   "sha256": "41c27d1d1bc5b127cd2dc56dc4f0389aaa075610dc72edc2c8efee10c987a3cd",
+   "source_hash": null
+  },
+  {
+   "path": "gap13/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap13/allsky_4band_p1bs_psd.vot",
+   "bytes": 3061461,
+   "sha256": "642581779860138243d877102470b179e6228c52a2f3a995c13b28fc91e1d984",
+   "source_hash": null
+  },
+  {
+   "path": "gap13/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap13/fetch.json",
+   "bytes": 2270,
+   "sha256": "41ac61d5f9408d286228804ffb3ce04403ad8bb3ba566f819819c86264322c31",
+   "source_hash": null
+  },
+  {
+   "path": "gap13/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap13/neowiser_p1bs_psd.vot",
+   "bytes": 100953112,
+   "sha256": "892d2d93a6b26f2ad5acfb18dd6d1ee8cc785ec61dbbf6a1cfa5adefa6b741e6",
+   "source_hash": null
+  },
+  {
+   "path": "gap14/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap14/allsky_2band_p1bs_psd.vot",
+   "bytes": 12321864,
+   "sha256": "231d5e9e98c25e7410b29278ac11330d94383c54eb46978d4dd81f4249c1dca8",
+   "source_hash": null
+  },
+  {
+   "path": "gap14/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap14/allsky_3band_p1bs_psd.vot",
+   "bytes": 13184935,
+   "sha256": "683fb2db44ab98f7c284a021809b4d8989a5fe836e5a08e3580b9b7356d90596",
+   "source_hash": null
+  },
+  {
+   "path": "gap14/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap14/allsky_4band_p1bs_psd.vot",
+   "bytes": 16661325,
+   "sha256": "abe273bb3c84ac87fb8f13769daad150cf425c5ee681f719f879f9888350d507",
+   "source_hash": null
+  },
+  {
+   "path": "gap14/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap14/fetch.json",
+   "bytes": 2306,
+   "sha256": "4bb94129f4b9bc56c47861bf01c42e9cb0cd0358fd78af12f6dfb82189fcfd02",
+   "source_hash": null
+  },
+  {
+   "path": "gap14/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap14/neowiser_p1bs_psd.vot",
+   "bytes": 308398750,
+   "sha256": "7d9381d0aab89be941af7a1e945e8129d2ade55630d44e2a9685902f1f47c668",
+   "source_hash": null
+  },
+  {
+   "path": "gap15/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap15/allsky_2band_p1bs_psd.vot",
+   "bytes": 6407370,
+   "sha256": "8102d6d034be57484770cb04c62818bdf8308c69982ad92168eb60906b8fd076",
+   "source_hash": null
+  },
+  {
+   "path": "gap15/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap15/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap15/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap15/allsky_4band_p1bs_psd.vot",
+   "bytes": 8291367,
+   "sha256": "c8e41d1eee2a59c8063808fc5f8aade506d5951a3ed293765af1b7ef8ccb187c",
+   "source_hash": null
+  },
+  {
+   "path": "gap15/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap15/fetch.json",
+   "bytes": 2276,
+   "sha256": "dd9be2d1cc983b8181111d935cd3cc42dbd6aa8952be973258bf9d053653ee47",
+   "source_hash": null
+  },
+  {
+   "path": "gap15/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap15/neowiser_p1bs_psd.vot",
+   "bytes": 121094017,
+   "sha256": "1ee78de975c84a0afc4ed19d33b4bfc0c15d5b17dd494cd377c9d8972501455e",
+   "source_hash": null
+  },
+  {
+   "path": "gap16/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap16/allsky_2band_p1bs_psd.vot",
+   "bytes": 5345848,
+   "sha256": "f926840626c9c83fd1c61cc0c57d5051826f081384128c22cb7fd265e56508c4",
+   "source_hash": null
+  },
+  {
+   "path": "gap16/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap16/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap16/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap16/allsky_4band_p1bs_psd.vot",
+   "bytes": 3126766,
+   "sha256": "56f36de85748bfd4cf76c3deea556cf100f0478cdeb345250329e9cad0938071",
+   "source_hash": null
+  },
+  {
+   "path": "gap16/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap16/fetch.json",
+   "bytes": 2291,
+   "sha256": "bab823a4c1a12788ef6a1bb15b5f68423148ebd555775ec8480e41256a52e64a",
+   "source_hash": null
+  },
+  {
+   "path": "gap16/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap16/neowiser_p1bs_psd.vot",
+   "bytes": 110527177,
+   "sha256": "aa4a9cadfec1dfbb4bcc8ba072cb31ddef9532dce0a651c62e9af5417174e941",
+   "source_hash": null
+  },
+  {
+   "path": "gap17/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap17/allsky_2band_p1bs_psd.vot",
+   "bytes": 12189769,
+   "sha256": "f15a8672f89d6a1520d103320f608b008c0c38acc3cd8bb134116a2541b5f2d7",
+   "source_hash": null
+  },
+  {
+   "path": "gap17/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap17/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap17/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap17/allsky_4band_p1bs_psd.vot",
+   "bytes": 30519211,
+   "sha256": "dc0b3828bfb4a1fc34ed4a5c97d85ee3aa31946c487ca7d67b8e38517acaa060",
+   "source_hash": null
+  },
+  {
+   "path": "gap17/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap17/fetch.json",
+   "bytes": 2285,
+   "sha256": "aacf08a421de51305f94511b01439e68982578deac140c62b3f72e2289d515b1",
+   "source_hash": null
+  },
+  {
+   "path": "gap17/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap17/neowiser_p1bs_psd.vot",
+   "bytes": 277170113,
+   "sha256": "5d8f6647f3f384bb034053f095a580b706b2a7cffcd95023ad0e8b1588e49a50",
+   "source_hash": null
+  },
+  {
+   "path": "gap18/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap18/allsky_2band_p1bs_psd.vot",
+   "bytes": 7024312,
+   "sha256": "5fe7eb5718b7dfb30876dd13d965c09d4e77de34c989fd9445795c1b8b57853c",
+   "source_hash": null
+  },
+  {
+   "path": "gap18/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap18/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap18/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap18/allsky_4band_p1bs_psd.vot",
+   "bytes": 9249672,
+   "sha256": "5fa1f3c7e5bdf4203a35ef9c36db49531a9e46fcc1078f132d20f8da87f77b04",
+   "source_hash": null
+  },
+  {
+   "path": "gap18/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap18/fetch.json",
+   "bytes": 2299,
+   "sha256": "3113e4a187265dd0959325f136eff53872dd7db0acae52579f46394baa2e9970",
+   "source_hash": null
+  },
+  {
+   "path": "gap18/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap18/neowiser_p1bs_psd.vot",
+   "bytes": 130325559,
+   "sha256": "258e084073b855f0c286bb8d3831b09548a4fc8210b2adc1763f73f11eeffd5a",
+   "source_hash": null
+  },
+  {
+   "path": "gap19/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap19/allsky_2band_p1bs_psd.vot",
+   "bytes": 16880243,
+   "sha256": "8a2d8ad0cdac9b95be112b8f21416a5dd48dd25013464335e9e205a07d8dc9fa",
+   "source_hash": null
+  },
+  {
+   "path": "gap19/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap19/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap19/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap19/allsky_4band_p1bs_psd.vot",
+   "bytes": 15683805,
+   "sha256": "3f27ddcecbebdbc0a3628e4ccb838efc7b7213af3e3584012168281b4abe7992",
+   "source_hash": null
+  },
+  {
+   "path": "gap19/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap19/fetch.json",
+   "bytes": 2294,
+   "sha256": "9c004e348a5e450732e035f1191a01e040255e2c1a1f9ec8834e3acb56c79c99",
+   "source_hash": null
+  },
+  {
+   "path": "gap19/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap19/neowiser_p1bs_psd.vot",
+   "bytes": 335307289,
+   "sha256": "b5f628e647d580cd8179c67fdf343a6c620e81d78bef54d66a55e5d124d8ae63",
+   "source_hash": null
+  },
+  {
+   "path": "gap20/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap20/allsky_2band_p1bs_psd.vot",
+   "bytes": 5427318,
+   "sha256": "662cc7d6cf6d08d73da840ea6497f3bfce46f12fb356210b8a93d26518f687cc",
+   "source_hash": null
+  },
+  {
+   "path": "gap20/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap20/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap20/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap20/allsky_4band_p1bs_psd.vot",
+   "bytes": 7178366,
+   "sha256": "db29e0f37f95330c604d75c80b8724f3e2fae1fbb66133a3df913bc801767ca4",
+   "source_hash": null
+  },
+  {
+   "path": "gap20/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap20/fetch.json",
+   "bytes": 2292,
+   "sha256": "3e5930e87da306c10a1bbd2012861296290e61de6d13199a334e3dbd580dcf79",
+   "source_hash": null
+  },
+  {
+   "path": "gap20/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap20/neowiser_p1bs_psd.vot",
+   "bytes": 104106611,
+   "sha256": "875547d7b51696aa217c6cbae9c2d6b0aa4f067d3d2ac600811ff7de9769c16a",
+   "source_hash": null
+  },
+  {
+   "path": "gap21/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap21/allsky_2band_p1bs_psd.vot",
+   "bytes": 10525556,
+   "sha256": "29c47100841cc09e87f6b2906a6d2d2ffc99bd6aebf40bb1adc43390d47ce851",
+   "source_hash": null
+  },
+  {
+   "path": "gap21/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap21/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap21/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap21/allsky_4band_p1bs_psd.vot",
+   "bytes": 7600895,
+   "sha256": "e2c58a11acf1dd43f6015d46e9c8779f25ca2d23eb0dbdcfa17426af6dd71a8d",
+   "source_hash": null
+  },
+  {
+   "path": "gap21/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap21/fetch.json",
+   "bytes": 2292,
+   "sha256": "951453c897f3b7c844f2aa762bd420c50e813780aeae6d2fe42ad54fda4160bc",
+   "source_hash": null
+  },
+  {
+   "path": "gap21/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap21/neowiser_p1bs_psd.vot",
+   "bytes": 195724664,
+   "sha256": "331b850cf4f8fd0bec572d568df3e3769fc2657140d98112843bb598774f639e",
+   "source_hash": null
+  },
+  {
+   "path": "gap22/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap22/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap22/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap22/allsky_3band_p1bs_psd.vot",
+   "bytes": 8317155,
+   "sha256": "8e66413163f088ab0b788bc4718049102d837fe2a50dfdc6fc06bb7ffafe194d",
+   "source_hash": null
+  },
+  {
+   "path": "gap22/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap22/allsky_4band_p1bs_psd.vot",
+   "bytes": 4790348,
+   "sha256": "24bcb32d9eed35b61d2b622967cfa06adad9d5d1dfe7ae80fa2d98c34d86dcf4",
+   "source_hash": null
+  },
+  {
+   "path": "gap22/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap22/fetch.json",
+   "bytes": 2299,
+   "sha256": "b0dc0b7c14ffd14c3b057d02fa474dcb11d5b4220c33e28d114c864cde66daac",
+   "source_hash": null
+  },
+  {
+   "path": "gap22/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap22/neowiser_p1bs_psd.vot",
+   "bytes": 151564477,
+   "sha256": "128bed5dce576a9d2af0bb5069941304c0758e304c68e34ebc5e1fca5263a12b",
+   "source_hash": null
+  },
+  {
+   "path": "gap24/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap24/allsky_2band_p1bs_psd.vot",
+   "bytes": 8228232,
+   "sha256": "c3e4b0478ead5a7695d2be440dfecb0e3918c37f373074202d52d5554d4c311a",
+   "source_hash": null
+  },
+  {
+   "path": "gap24/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap24/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap24/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap24/allsky_4band_p1bs_psd.vot",
+   "bytes": 7660832,
+   "sha256": "554e07deffb684a2daee066c80844c979732cfe24e4ecf59f5ddc2b0780ca1a4",
+   "source_hash": null
+  },
+  {
+   "path": "gap24/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap24/fetch.json",
+   "bytes": 2300,
+   "sha256": "9073d33b75c2406d672aba8f126a319cf082868a81b23a94e30e09a01b035118",
+   "source_hash": null
+  },
+  {
+   "path": "gap24/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap24/neowiser_p1bs_psd.vot",
+   "bytes": 162941326,
+   "sha256": "5b80f9ea64eb27b23b96da8bb154b54da7091dfc093889832d09d47d34dfd53b",
+   "source_hash": null
+  },
+  {
+   "path": "gap25/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap25/allsky_2band_p1bs_psd.vot",
+   "bytes": 4563020,
+   "sha256": "004d049613a5cc33b47075b8439caa501a398767a44e4e402b28fa3823258d45",
+   "source_hash": null
+  },
+  {
+   "path": "gap25/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap25/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap25/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap25/allsky_4band_p1bs_psd.vot",
+   "bytes": 5241257,
+   "sha256": "a126132c318a194c118290884cb63023688923457dbe3e5f78da9536ed6b1360",
+   "source_hash": null
+  },
+  {
+   "path": "gap25/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap25/fetch.json",
+   "bytes": 2282,
+   "sha256": "6854c2243d747b895b3a93b105b310ca243ca93c8e725c52910656f2b92448c6",
+   "source_hash": null
+  },
+  {
+   "path": "gap25/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap25/neowiser_p1bs_psd.vot",
+   "bytes": 89725404,
+   "sha256": "f2354a18554c9c4ba9969117a966625bbca079fbf08121118d50dc694164e448",
+   "source_hash": null
+  },
+  {
+   "path": "gap26/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap26/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap26/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap26/allsky_3band_p1bs_psd.vot",
+   "bytes": 15567865,
+   "sha256": "c6c17ef863eaf7e8a0e26b670218b24f4ab13ccfb629c80263a2ef18d98a99fd",
+   "source_hash": null
+  },
+  {
+   "path": "gap26/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap26/allsky_4band_p1bs_psd.vot",
+   "bytes": 13407929,
+   "sha256": "bfc2574477a89f8208ce138a60e4610527a73ab4382f4d7edfd00b6f8bb41b0c",
+   "source_hash": null
+  },
+  {
+   "path": "gap26/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap26/fetch.json",
+   "bytes": 2293,
+   "sha256": "20ec3f504b067771481205394d7a0ed8cc4a4e6793f535f82f13013df8f14c72",
+   "source_hash": null
+  },
+  {
+   "path": "gap26/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap26/neowiser_p1bs_psd.vot",
+   "bytes": 349116007,
+   "sha256": "d872e1d243731eff5145dfae2b6323f0ea1a866a4b57a859a43a56fda07451ef",
+   "source_hash": null
+  },
+  {
+   "path": "gap27/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap27/allsky_2band_p1bs_psd.vot",
+   "bytes": 4688511,
+   "sha256": "afd1de6ac83bd7e3341632d62c1236b963440598956f0dd0c52c684b79cf556b",
+   "source_hash": null
+  },
+  {
+   "path": "gap27/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap27/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap27/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap27/allsky_4band_p1bs_psd.vot",
+   "bytes": 3051415,
+   "sha256": "a9f1369dfef22ab4e0a802fe3a6c6dda71d8dba992fc6f64118eaa456c5df332",
+   "source_hash": null
+  },
+  {
+   "path": "gap27/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap27/fetch.json",
+   "bytes": 2283,
+   "sha256": "f0e1b2f1d0f8e661e1bedd8e7fd71b01a1be46ccb0f15d154f99a1afd4c60326",
+   "source_hash": null
+  },
+  {
+   "path": "gap27/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap27/neowiser_p1bs_psd.vot",
+   "bytes": 102519803,
+   "sha256": "ddc3c7a6e36b3f31b943381a793383a02efdedc3b2e5f3785a1910473f84b808",
+   "source_hash": null
+  },
+  {
+   "path": "gap28/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap28/allsky_2band_p1bs_psd.vot",
+   "bytes": 12217289,
+   "sha256": "496fa89d450e469100a288d6c278bcdfcbd130a556c7b0319f6938444f8ae9bf",
+   "source_hash": null
+  },
+  {
+   "path": "gap28/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap28/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap28/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap28/allsky_4band_p1bs_psd.vot",
+   "bytes": 9742252,
+   "sha256": "6bfdcfc342f9251272d65e2d58c32bc389956eaa75ac2b10ee7d6f5f0998125f",
+   "source_hash": null
+  },
+  {
+   "path": "gap28/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap28/fetch.json",
+   "bytes": 2291,
+   "sha256": "78016a867a9b72b594b70c82151e8fd8e592dd615a9ac0fccce1618fae51c142",
+   "source_hash": null
+  },
+  {
+   "path": "gap28/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap28/neowiser_p1bs_psd.vot",
+   "bytes": 312170980,
+   "sha256": "13e35dc4c48478352565b362fef80672fe7c562601a7242965bf1b468b375849",
+   "source_hash": null
+  },
+  {
+   "path": "gap29/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap29/allsky_2band_p1bs_psd.vot",
+   "bytes": 5139247,
+   "sha256": "3748efdbbd489333b7376435aeba9145982b0a264f114012931358a228eaab43",
+   "source_hash": null
+  },
+  {
+   "path": "gap29/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap29/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap29/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap29/allsky_4band_p1bs_psd.vot",
+   "bytes": 5893633,
+   "sha256": "eac34afe8fe987c1a083167259f6a93962a9aa288b8f18b53a73cada9abe7171",
+   "source_hash": null
+  },
+  {
+   "path": "gap29/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap29/fetch.json",
+   "bytes": 2270,
+   "sha256": "953cbe11e4e7d7303153765bf0ac13a72a6f6e15c49fd7a5d63040bbedc21aad",
+   "source_hash": null
+  },
+  {
+   "path": "gap29/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap29/neowiser_p1bs_psd.vot",
+   "bytes": 96308504,
+   "sha256": "021c58a105add4c400170331ab321394e607edcf0ce5898cfdd9356c6e4a1250",
+   "source_hash": null
+  },
+  {
+   "path": "gap30/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap30/allsky_2band_p1bs_psd.vot",
+   "bytes": 5944731,
+   "sha256": "9da24b5b925e3d2b516edf35d4930c19ad52e320f8c972811f7b84024a71ba1d",
+   "source_hash": null
+  },
+  {
+   "path": "gap30/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap30/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap30/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap30/allsky_4band_p1bs_psd.vot",
+   "bytes": 5210043,
+   "sha256": "42144db10ce74926a45aa6685e8216a95528822d31a3fe3316fab9eab307c5c3",
+   "source_hash": null
+  },
+  {
+   "path": "gap30/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap30/fetch.json",
+   "bytes": 2271,
+   "sha256": "340d737871fec492cd999ca7a3f8ba6ffbc176334a5ac575154b667c859c8600",
+   "source_hash": null
+  },
+  {
+   "path": "gap30/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap30/neowiser_p1bs_psd.vot",
+   "bytes": 119866094,
+   "sha256": "a12dabe5578139994f8f435389a4bcea9201b21bbdf64ddc96fe3aeb3c1f8bf1",
+   "source_hash": null
+  },
+  {
+   "path": "gap31/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap31/allsky_2band_p1bs_psd.vot",
+   "bytes": 5287847,
+   "sha256": "febe2a46e23fa13ffa773f0839c53236e5815b111f9c615c36a7f286f11ea5d4",
+   "source_hash": null
+  },
+  {
+   "path": "gap31/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap31/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap31/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap31/allsky_4band_p1bs_psd.vot",
+   "bytes": 2754890,
+   "sha256": "3b0d5da41be6f23f09b1706734689d08f4bf5482e984b44ed61b32a0e3bd8ce3",
+   "source_hash": null
+  },
+  {
+   "path": "gap31/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap31/fetch.json",
+   "bytes": 2302,
+   "sha256": "ab3b67ac9f559c1427c413e697ee2c913f179743e400ff6e707d40c437091224",
+   "source_hash": null
+  },
+  {
+   "path": "gap31/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap31/neowiser_p1bs_psd.vot",
+   "bytes": 109522647,
+   "sha256": "2ca61c67bac2496a1c7370da51c2a5030a8e5eff6ef166ed00560ef4d6a18c1f",
+   "source_hash": null
+  },
+  {
+   "path": "gap32/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap32/allsky_2band_p1bs_psd.vot",
+   "bytes": 719686,
+   "sha256": "c18072944094a9b4e89e47ff7e42fda4eb9fca766988244f633df5a0b1c6927f",
+   "source_hash": null
+  },
+  {
+   "path": "gap32/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap32/allsky_3band_p1bs_psd.vot",
+   "bytes": 7034767,
+   "sha256": "20e55ef0a39ba56edde615b1bd89de558053880d63169314a8e06f6eadaece5e",
+   "source_hash": null
+  },
+  {
+   "path": "gap32/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap32/allsky_4band_p1bs_psd.vot",
+   "bytes": 6469725,
+   "sha256": "db3e3e423743d65b6df1814d898ce303b5e6e703b14a7c30a0816ab0f3c1e96b",
+   "source_hash": null
+  },
+  {
+   "path": "gap32/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap32/fetch.json",
+   "bytes": 2295,
+   "sha256": "1108c612ff986fa19bbe2a37641b1e3cbc80760806b7702c9fce94794419529b",
+   "source_hash": null
+  },
+  {
+   "path": "gap32/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap32/neowiser_p1bs_psd.vot",
+   "bytes": 161392728,
+   "sha256": "bc0489a9e8482f2c66c73470109b2b7cce54ef544840bb19974cdf3ab6dc7807",
+   "source_hash": null
+  },
+  {
+   "path": "gap33/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap33/allsky_2band_p1bs_psd.vot",
+   "bytes": 7058419,
+   "sha256": "51b01bd6bd1f8b515a01c6b3173529ee7d240395244e12795e49b15900e70626",
+   "source_hash": null
+  },
+  {
+   "path": "gap33/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap33/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap33/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap33/allsky_4band_p1bs_psd.vot",
+   "bytes": 4467531,
+   "sha256": "623aa690f7ee3493c7ddb649a2caa03cb49e04415bf4b23c60778a55ea8164aa",
+   "source_hash": null
+  },
+  {
+   "path": "gap33/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap33/fetch.json",
+   "bytes": 2293,
+   "sha256": "e907e192f8e729df90c2ee515100400b32949381d133f13ba1b52eec1035da47",
+   "source_hash": null
+  },
+  {
+   "path": "gap33/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap33/neowiser_p1bs_psd.vot",
+   "bytes": 132117243,
+   "sha256": "00cb4b9aa4a1f0c65158234b08acb549fcbfde3ac02798bf9dcdaa397eaebebf",
+   "source_hash": null
+  },
+  {
+   "path": "gap34/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap34/allsky_2band_p1bs_psd.vot",
+   "bytes": 7016489,
+   "sha256": "82969606e3c3a198875169af7341687aa7b3282b920c33f2e26a689b112946d5",
+   "source_hash": null
+  },
+  {
+   "path": "gap34/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap34/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap34/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap34/allsky_4band_p1bs_psd.vot",
+   "bytes": 4498063,
+   "sha256": "2ed6c18021f3b5c5da2c38d96485581d540c92d292a2dfbe17132aafc0880cc6",
+   "source_hash": null
+  },
+  {
+   "path": "gap34/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap34/fetch.json",
+   "bytes": 2281,
+   "sha256": "946c9ed0dcc55180c773ed7ec484cbb074e066b517dcb6dcb2436320e8f2f491",
+   "source_hash": null
+  },
+  {
+   "path": "gap34/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap34/neowiser_p1bs_psd.vot",
+   "bytes": 115972399,
+   "sha256": "4b1b678d3f8869877988ec2053cd180e6398de45b5915da348a0d5108b741bc5",
+   "source_hash": null
+  },
+  {
+   "path": "gap35/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap35/allsky_2band_p1bs_psd.vot",
+   "bytes": 4202442,
+   "sha256": "7b692c34c42a6ea4b351f801ca95bc2862d47af56e397f3946f221ffbbbf9500",
+   "source_hash": null
+  },
+  {
+   "path": "gap35/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap35/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap35/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap35/allsky_4band_p1bs_psd.vot",
+   "bytes": 2553273,
+   "sha256": "8453a922ee29e0b183d5252f4c7f2065b872f04901b2d3eec9526af9a8bb4303",
+   "source_hash": null
+  },
+  {
+   "path": "gap35/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap35/fetch.json",
+   "bytes": 2284,
+   "sha256": "f004ad150159be93e85a5291c8362ff58ec69b53ea2f75b18ce9464c3385a944",
+   "source_hash": null
+  },
+  {
+   "path": "gap35/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap35/neowiser_p1bs_psd.vot",
+   "bytes": 93933118,
+   "sha256": "a12176ebc56718bc47fa135f42f7ec6bfd40e9e7f388f1e417719dcc55ddd430",
+   "source_hash": null
+  },
+  {
+   "path": "gap36/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap36/allsky_2band_p1bs_psd.vot",
+   "bytes": 12482166,
+   "sha256": "945da84b6fa78041f1fe9d216b8d80329abfad432540d7f7d0e87ff1b5dbfaf3",
+   "source_hash": null
+  },
+  {
+   "path": "gap36/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap36/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap36/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap36/allsky_4band_p1bs_psd.vot",
+   "bytes": 11941089,
+   "sha256": "198b9cef60494463c9dee84c2fde4b5a151af77f3d875112156923230848c5fc",
+   "source_hash": null
+  },
+  {
+   "path": "gap36/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap36/fetch.json",
+   "bytes": 2310,
+   "sha256": "b6e47a6467804265e244404738f8624948cedfba9e26324b1cd2e2455ce2bde1",
+   "source_hash": null
+  },
+  {
+   "path": "gap36/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap36/neowiser_p1bs_psd.vot",
+   "bytes": 236093973,
+   "sha256": "6712b3135c7d35adff3c599838cdc3ba5340bc3dff22ec59db26f0c8ff3797fe",
+   "source_hash": null
+  },
+  {
+   "path": "gap37/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap37/allsky_2band_p1bs_psd.vot",
+   "bytes": 5336747,
+   "sha256": "a4c0a54b01f0f5b08790a1a5413237f834ad49f8e13008f545620bab2bb9e922",
+   "source_hash": null
+  },
+  {
+   "path": "gap37/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap37/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gap37/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap37/allsky_4band_p1bs_psd.vot",
+   "bytes": 5529823,
+   "sha256": "25420599036c4e3302c239e26cdf07eae3c13b0476dd8b0e45dac7b517831f83",
+   "source_hash": null
+  },
+  {
+   "path": "gap37/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap37/fetch.json",
+   "bytes": 2289,
+   "sha256": "aaf8108eca2973f618d7a288658f66e2aaf8bbe616a4b85561291f1a4c97235e",
+   "source_hash": null
+  },
+  {
+   "path": "gap37/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gap37/neowiser_p1bs_psd.vot",
+   "bytes": 111370071,
+   "sha256": "b81dfb39b7988daab461a1fecbffdb3b38d068ff562ea44060b6a0b99bd9a590",
+   "source_hash": null
+  },
+  {
+   "path": "gl117955/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl117955/allsky_2band_p1bs_psd.vot",
+   "bytes": 6519316,
+   "sha256": "abded02321280925a55387da46f32d919f2c20dd53c41c9491d625673af3a973",
+   "source_hash": null
+  },
+  {
+   "path": "gl117955/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl117955/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl117955/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl117955/allsky_4band_p1bs_psd.vot",
+   "bytes": 4766906,
+   "sha256": "32a6b74e01c9e75fdfcc0a0c73ecff549a02bc3e6ffa1202e4152d095325ebf0",
+   "source_hash": null
+  },
+  {
+   "path": "gl117955/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl117955/fetch.json",
+   "bytes": 2293,
+   "sha256": "f827b755ec499f3d70ac4071b03550ce648700b2aa5184e31f070c306a5f5824",
+   "source_hash": null
+  },
+  {
+   "path": "gl117955/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl117955/neowiser_p1bs_psd.vot",
+   "bytes": 134663633,
+   "sha256": "2610d746851674e4af850115b0dccdc926ec71c8b2ee32ffb484351e4f2947a7",
+   "source_hash": null
+  },
+  {
+   "path": "gl118037/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118037/allsky_2band_p1bs_psd.vot",
+   "bytes": 12308772,
+   "sha256": "88e588489e3e405bcfa224ee0bae04454fa192bbc794706528ae6a7213ead304",
+   "source_hash": null
+  },
+  {
+   "path": "gl118037/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118037/allsky_3band_p1bs_psd.vot",
+   "bytes": 17793918,
+   "sha256": "e6a31ad5118800c90f249fa38b84e6d3209a19d82d96a8c101e9c78e67a38af6",
+   "source_hash": null
+  },
+  {
+   "path": "gl118037/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118037/allsky_4band_p1bs_psd.vot",
+   "bytes": 10902151,
+   "sha256": "4f829a3c1cce7c119f89d6eb54e56d96ccb872db2d27d392af1059e6b20e50ec",
+   "source_hash": null
+  },
+  {
+   "path": "gl118037/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118037/fetch.json",
+   "bytes": 2291,
+   "sha256": "a2759529df7611ce5e6085b4639013f6bd6f60c7840ef56802ab8bd96cde6337",
+   "source_hash": null
+  },
+  {
+   "path": "gl118037/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118037/neowiser_p1bs_psd.vot",
+   "bytes": 309091708,
+   "sha256": "7cc80c256051bf951ce7b7745245e6dce3fa0303d5b69b84a9e71654b1247741",
+   "source_hash": null
+  },
+  {
+   "path": "gl118058/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118058/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118058/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118058/allsky_3band_p1bs_psd.vot",
+   "bytes": 16552342,
+   "sha256": "99ea27bf1e491f1ee7f67be1369512180aabbc30144c0ba1a9b111710c56679a",
+   "source_hash": null
+  },
+  {
+   "path": "gl118058/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118058/allsky_4band_p1bs_psd.vot",
+   "bytes": 9735260,
+   "sha256": "c093aab667d952758b1bb82843283d4a43470cca08918d59f2713dcd4332ecc6",
+   "source_hash": null
+  },
+  {
+   "path": "gl118058/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118058/fetch.json",
+   "bytes": 2283,
+   "sha256": "355387b813f1ea5ba418dfe59e703af75eac8148618acc0259bddcb2a80c547a",
+   "source_hash": null
+  },
+  {
+   "path": "gl118058/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118058/neowiser_p1bs_psd.vot",
+   "bytes": 291845344,
+   "sha256": "686cbfaa66f319c7b34b07d3f176969cf45d5fa5b78964ab73da341b61f56fc3",
+   "source_hash": null
+  },
+  {
+   "path": "gl118067/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118067/allsky_2band_p1bs_psd.vot",
+   "bytes": 4912113,
+   "sha256": "3c9831d80c16b675d04d3de9b1547aa1146b901f377a128b0bbdf7c05bd4d6d8",
+   "source_hash": null
+  },
+  {
+   "path": "gl118067/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118067/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118067/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118067/allsky_4band_p1bs_psd.vot",
+   "bytes": 4691500,
+   "sha256": "8a26092f46ea286c472e92877e029ad2bc28f50b5ed4831dfd534dde896b6cba",
+   "source_hash": null
+  },
+  {
+   "path": "gl118067/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118067/fetch.json",
+   "bytes": 2276,
+   "sha256": "7766187aa984b5402e685ab2894ea4457224bdb3dc9c2e0eb0bc73bd7990a8fb",
+   "source_hash": null
+  },
+  {
+   "path": "gl118067/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118067/neowiser_p1bs_psd.vot",
+   "bytes": 97963116,
+   "sha256": "9ff201f72a67f1681b35f742651892df3c7be5b66cf9f49284ccb1388c76fe6f",
+   "source_hash": null
+  },
+  {
+   "path": "gl118086/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118086/allsky_2band_p1bs_psd.vot",
+   "bytes": 14854880,
+   "sha256": "3aa4f4cb7facac6162a3078b9742fc95dca4ab4ed0851ade98148d15a4a5dde8",
+   "source_hash": null
+  },
+  {
+   "path": "gl118086/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118086/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118086/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118086/allsky_4band_p1bs_psd.vot",
+   "bytes": 6719035,
+   "sha256": "c5ff0e5198172dbf91e92d13d16b85a0670c98db9d5525b4d4181ad703b21840",
+   "source_hash": null
+  },
+  {
+   "path": "gl118086/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118086/fetch.json",
+   "bytes": 2299,
+   "sha256": "67c391d16a2d92a562f1a5c2c4e4ea2d5b7d0a04866b45b6ef9331a669d305c8",
+   "source_hash": null
+  },
+  {
+   "path": "gl118086/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118086/neowiser_p1bs_psd.vot",
+   "bytes": 226530636,
+   "sha256": "f5b965de9771ba91a0504ddc9782de59bf9402738d74cdd51a0836e654aa171d",
+   "source_hash": null
+  },
+  {
+   "path": "gl118312/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118312/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118312/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118312/allsky_3band_p1bs_psd.vot",
+   "bytes": 10242892,
+   "sha256": "f3cce7558c2d64116cc32dad0f03fbfb3cfd72e6681949d8e651d6c327940331",
+   "source_hash": null
+  },
+  {
+   "path": "gl118312/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118312/allsky_4band_p1bs_psd.vot",
+   "bytes": 10476297,
+   "sha256": "9b007c8b03e844903ae9fba37b21436928e6df124e9e54d64f055565bc3287f2",
+   "source_hash": null
+  },
+  {
+   "path": "gl118312/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118312/fetch.json",
+   "bytes": 2283,
+   "sha256": "6a340edf79415e675bd7b06cfb651ca2435a20db4939426646a5849a2d8af300",
+   "source_hash": null
+  },
+  {
+   "path": "gl118312/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118312/neowiser_p1bs_psd.vot",
+   "bytes": 208303486,
+   "sha256": "945396bb2d43f8f2492d87435a53ccee6e455acd973cb50090d61fd26f521855",
+   "source_hash": null
+  },
+  {
+   "path": "gl118399/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118399/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118399/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118399/allsky_3band_p1bs_psd.vot",
+   "bytes": 8189678,
+   "sha256": "ea1abc55a493ddbe2ccc8b5928d83a6385db1d9e102deb173d52c907a100192d",
+   "source_hash": null
+  },
+  {
+   "path": "gl118399/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118399/allsky_4band_p1bs_psd.vot",
+   "bytes": 6395208,
+   "sha256": "3f4143f5f3062b9e4e4553ecba4771a2b5e04a65510e35740ee4e38e73b20dae",
+   "source_hash": null
+  },
+  {
+   "path": "gl118399/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118399/fetch.json",
+   "bytes": 2283,
+   "sha256": "6bfb9883c4443983a6d27053281ded85ba439b24ef8f24842ced05d8b17492b0",
+   "source_hash": null
+  },
+  {
+   "path": "gl118399/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118399/neowiser_p1bs_psd.vot",
+   "bytes": 177392170,
+   "sha256": "8e5752ea05beed0684ded0c25742bd1334e497b6668d46cd988cdc3ec6597593",
+   "source_hash": null
+  },
+  {
+   "path": "gl118451/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118451/allsky_2band_p1bs_psd.vot",
+   "bytes": 13771980,
+   "sha256": "a8ad20e7540acdcc602e6d84e334d573cdeeb8cded6cbb1336122bc889aa9bd7",
+   "source_hash": null
+  },
+  {
+   "path": "gl118451/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118451/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118451/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118451/allsky_4band_p1bs_psd.vot",
+   "bytes": 9024180,
+   "sha256": "f0fb158ec97ee288f9f5a7353c8a31dbcbe0420fa2c4e020965b6b7b96f7dfc4",
+   "source_hash": null
+  },
+  {
+   "path": "gl118451/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118451/fetch.json",
+   "bytes": 2289,
+   "sha256": "6b33c3e64841cb67c5003448d3d6eef6c6a2c5619c9119cb23352a71ff8588ed",
+   "source_hash": null
+  },
+  {
+   "path": "gl118451/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118451/neowiser_p1bs_psd.vot",
+   "bytes": 144932575,
+   "sha256": "0f73362857d856de022ea997401ff939df46394edd86fd167a341774f7f5e726",
+   "source_hash": null
+  },
+  {
+   "path": "gl118476/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118476/allsky_2band_p1bs_psd.vot",
+   "bytes": 13437225,
+   "sha256": "85abcc0e45199eaf3bda02f6ef70e542eff9527143afb57bc0606521d3f0797f",
+   "source_hash": null
+  },
+  {
+   "path": "gl118476/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118476/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118476/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118476/allsky_4band_p1bs_psd.vot",
+   "bytes": 13885780,
+   "sha256": "3f2e830cdeed701f80c365bf2266b8d7e3c804c9ca38043ff15087d035631c6f",
+   "source_hash": null
+  },
+  {
+   "path": "gl118476/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118476/fetch.json",
+   "bytes": 2295,
+   "sha256": "8227c7c4dddad34877467bd52198868c8ab4997d44fded2c2188377920c523df",
+   "source_hash": null
+  },
+  {
+   "path": "gl118476/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118476/neowiser_p1bs_psd.vot",
+   "bytes": 265155194,
+   "sha256": "4c2abf7e102b2e8a5474675bd073be051a7396079fe35d46a358bea07ebc0ef1",
+   "source_hash": null
+  },
+  {
+   "path": "gl118499/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118499/allsky_2band_p1bs_psd.vot",
+   "bytes": 6620437,
+   "sha256": "5ba1e858990553088f5dea1428d68a24a2b7c2c12ca1a9fee6a9b61635770d3a",
+   "source_hash": null
+  },
+  {
+   "path": "gl118499/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118499/allsky_3band_p1bs_psd.vot",
+   "bytes": 12088023,
+   "sha256": "c10d8f73d277c9c3770b95463077e8710508b151b28fd12fdcf98f4bc9de978a",
+   "source_hash": null
+  },
+  {
+   "path": "gl118499/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118499/allsky_4band_p1bs_psd.vot",
+   "bytes": 8104015,
+   "sha256": "9dccf5d412ded0ee57a2aa1f2283593fca82c99f25cdf69d3c5d81dc50c38462",
+   "source_hash": null
+  },
+  {
+   "path": "gl118499/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118499/fetch.json",
+   "bytes": 2295,
+   "sha256": "2d084f535e10f80953bbe0779fec6cbe88b5fa7339e741c9f12fb4d2f2d5178c",
+   "source_hash": null
+  },
+  {
+   "path": "gl118499/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118499/neowiser_p1bs_psd.vot",
+   "bytes": 210658880,
+   "sha256": "c1ea9e9c99a248c94826757ad77aa221ed07ea4d49ad8c3560247abf85befb7a",
+   "source_hash": null
+  },
+  {
+   "path": "gl118710/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118710/allsky_2band_p1bs_psd.vot",
+   "bytes": 6681474,
+   "sha256": "77e8a576ae415061a2b1d894519db23434ba3d1592a90e83b5f640acd8cda341",
+   "source_hash": null
+  },
+  {
+   "path": "gl118710/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118710/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118710/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118710/allsky_4band_p1bs_psd.vot",
+   "bytes": 3964782,
+   "sha256": "0e22fb6b14a37359f7a7f40fdb9fd0b53c4b3f409da0601200ba53ac915cc961",
+   "source_hash": null
+  },
+  {
+   "path": "gl118710/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118710/fetch.json",
+   "bytes": 2287,
+   "sha256": "18093e6790043b066e37fc3830bd4ce17b2d64b935a83e7e5e04565ad9d93f7f",
+   "source_hash": null
+  },
+  {
+   "path": "gl118710/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118710/neowiser_p1bs_psd.vot",
+   "bytes": 119595749,
+   "sha256": "932b58daa371bd2abf575bdbe7cfe05e85c49e86e182f64eb2f19035bf0b5fd0",
+   "source_hash": null
+  },
+  {
+   "path": "gl118720/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118720/allsky_2band_p1bs_psd.vot",
+   "bytes": 5429220,
+   "sha256": "0c87c64c2add60a83b2019bd19f324989e95c959237aa11d6bd1cd54f599460a",
+   "source_hash": null
+  },
+  {
+   "path": "gl118720/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118720/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118720/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118720/allsky_4band_p1bs_psd.vot",
+   "bytes": 3256239,
+   "sha256": "c649a64c707b74bf9e3373ccc6a8d92e1e31f251cd57586076c7e21cfb507718",
+   "source_hash": null
+  },
+  {
+   "path": "gl118720/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118720/fetch.json",
+   "bytes": 2277,
+   "sha256": "5547a089e5acad700b1996ee80022e1eef482487c59b84583063ba72fea75f2f",
+   "source_hash": null
+  },
+  {
+   "path": "gl118720/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118720/neowiser_p1bs_psd.vot",
+   "bytes": 113436291,
+   "sha256": "828b18f06856d3c745c0c4442e397078b3e8747520db4ded83397bb21be94b1b",
+   "source_hash": null
+  },
+  {
+   "path": "gl118721/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118721/allsky_2band_p1bs_psd.vot",
+   "bytes": 5297705,
+   "sha256": "945329a9f9f08ae6102fe60ca61cf2f6e96f545fa57ee10cd403da2da83e8565",
+   "source_hash": null
+  },
+  {
+   "path": "gl118721/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118721/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118721/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118721/allsky_4band_p1bs_psd.vot",
+   "bytes": 2549050,
+   "sha256": "4fd89d123eefe033deecd55e0136a0fa0a8806940f29ba51794e2e110b015686",
+   "source_hash": null
+  },
+  {
+   "path": "gl118721/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118721/fetch.json",
+   "bytes": 2286,
+   "sha256": "53a2ba700a8e6d80fe0c1a9fd15655d048a5299542ca008e7e052588d715618b",
+   "source_hash": null
+  },
+  {
+   "path": "gl118721/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118721/neowiser_p1bs_psd.vot",
+   "bytes": 104074300,
+   "sha256": "752cb2a0ff6f638ffc5730851277e43ffd48b5849d6f692abd4bf56d7bb45d4b",
+   "source_hash": null
+  },
+  {
+   "path": "gl118902/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118902/allsky_2band_p1bs_psd.vot",
+   "bytes": 5816634,
+   "sha256": "87442e4abbc181463794a6189da53dcac8ba6b99c146889162effa1949ca3509",
+   "source_hash": null
+  },
+  {
+   "path": "gl118902/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118902/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl118902/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118902/allsky_4band_p1bs_psd.vot",
+   "bytes": 5927393,
+   "sha256": "5bb5d540d516b41f9f863db46f34cf60fe77bcde2918b4897a92f789313532cb",
+   "source_hash": null
+  },
+  {
+   "path": "gl118902/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118902/fetch.json",
+   "bytes": 2285,
+   "sha256": "f5e62f2b477c99ffda0f04063a1144a82a0d087c006ba7810f119c854d35f289",
+   "source_hash": null
+  },
+  {
+   "path": "gl118902/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl118902/neowiser_p1bs_psd.vot",
+   "bytes": 119944642,
+   "sha256": "5d00b36547b24e59a6334509e9b80226713d7256d2acdd3edcf14d57fbf8da59",
+   "source_hash": null
+  },
+  {
+   "path": "gl119137/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119137/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl119137/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119137/allsky_3band_p1bs_psd.vot",
+   "bytes": 9208013,
+   "sha256": "d46689cba8e328fe95ae2cb7e92a122f422ebd72a247ac1cd63480d8eeaac94d",
+   "source_hash": null
+  },
+  {
+   "path": "gl119137/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119137/allsky_4band_p1bs_psd.vot",
+   "bytes": 10582591,
+   "sha256": "f549bf612a5859361b901f72ab179190ad5d141fb4c58040061ca3d78e46426c",
+   "source_hash": null
+  },
+  {
+   "path": "gl119137/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119137/fetch.json",
+   "bytes": 2284,
+   "sha256": "1e6c9028f44009e06ca64bb5d527a4ae4fc3216ca2ff6e54828ae55c7ae56719",
+   "source_hash": null
+  },
+  {
+   "path": "gl119137/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119137/neowiser_p1bs_psd.vot",
+   "bytes": 177756347,
+   "sha256": "44b7cbcffb51cfb6f4e08f6339c155d2d93c0540b7335544d2c3eb5a966e35e5",
+   "source_hash": null
+  },
+  {
+   "path": "gl119280/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119280/allsky_2band_p1bs_psd.vot",
+   "bytes": 25539796,
+   "sha256": "bc86c1df80b5398ecf430515103f23c2cc72031d81589a064c907dfd3cb771b0",
+   "source_hash": null
+  },
+  {
+   "path": "gl119280/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119280/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl119280/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119280/allsky_4band_p1bs_psd.vot",
+   "bytes": 14482470,
+   "sha256": "4722cf2d5a1711aa908007728341e79bd1bf98223cf7d0c7fc3aa04e45e2c17e",
+   "source_hash": null
+  },
+  {
+   "path": "gl119280/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119280/fetch.json",
+   "bytes": 2296,
+   "sha256": "7ecb79421fabe83c48f3a21db168de48b42deca1285bf8a26d832b2a86fa23d0",
+   "source_hash": null
+  },
+  {
+   "path": "gl119280/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119280/neowiser_p1bs_psd.vot",
+   "bytes": 297260424,
+   "sha256": "16087006cc371175585f0438cc8106191a77787e5e8f28baca8a8161520789d4",
+   "source_hash": null
+  },
+  {
+   "path": "gl119312/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119312/allsky_2band_p1bs_psd.vot",
+   "bytes": 17167499,
+   "sha256": "f45fbf2fadd64e680a1a8ab326cf14f013b62f708e26063de5d13c0c7f0be21a",
+   "source_hash": null
+  },
+  {
+   "path": "gl119312/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119312/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl119312/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119312/allsky_4band_p1bs_psd.vot",
+   "bytes": 19639336,
+   "sha256": "4c7f6882d2e08f731c6c9ea0d3a2c6195f6864a2ba6bda4edb3d75488b1a9222",
+   "source_hash": null
+  },
+  {
+   "path": "gl119312/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119312/fetch.json",
+   "bytes": 2299,
+   "sha256": "892a43962cf6dfbbe350708656d905ea372558e3811c05239ba353b22ff6e19f",
+   "source_hash": null
+  },
+  {
+   "path": "gl119312/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119312/neowiser_p1bs_psd.vot",
+   "bytes": 412219365,
+   "sha256": "044046ad587e7b7db4c1fa23f34ece82894ba3a2c1c32cdb13d6b985a3e1fccd",
+   "source_hash": null
+  },
+  {
+   "path": "gl119346/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119346/allsky_2band_p1bs_psd.vot",
+   "bytes": 8662272,
+   "sha256": "f54ede34b7e9d57d1affab7a6a75490e82e953f84f3fa2b87450b4349bb512d4",
+   "source_hash": null
+  },
+  {
+   "path": "gl119346/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119346/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl119346/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119346/allsky_4band_p1bs_psd.vot",
+   "bytes": 8750839,
+   "sha256": "01dee6ae42989f7b0745a86fdebc72fa95fd50bc68c87121b73ee36c5974d6ea",
+   "source_hash": null
+  },
+  {
+   "path": "gl119346/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119346/fetch.json",
+   "bytes": 2277,
+   "sha256": "64fe7f5e9a0a830d551823739534ffbde55d077b32bd277637643140d3af710d",
+   "source_hash": null
+  },
+  {
+   "path": "gl119346/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119346/neowiser_p1bs_psd.vot",
+   "bytes": 194306583,
+   "sha256": "5c7ab65493b86c178251898ee8acc00b4f8f9d0dc7a35a891667cbf971e3db70",
+   "source_hash": null
+  },
+  {
+   "path": "gl119425/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119425/allsky_2band_p1bs_psd.vot",
+   "bytes": 6709403,
+   "sha256": "bde9aa148564e5a79c8daede9dc38e907f0b7d011fb79cf2588adb9dec6e2619",
+   "source_hash": null
+  },
+  {
+   "path": "gl119425/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119425/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl119425/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119425/allsky_4band_p1bs_psd.vot",
+   "bytes": 5712970,
+   "sha256": "884f6248ac1e5f309a920e8305ae5b143fcf893bc8a8507e5599133f7c523d83",
+   "source_hash": null
+  },
+  {
+   "path": "gl119425/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119425/fetch.json",
+   "bytes": 2292,
+   "sha256": "9ef169a22b0f90b44ae248e4f7cbfa5fd77fb01088603d250cae816530e06624",
+   "source_hash": null
+  },
+  {
+   "path": "gl119425/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119425/neowiser_p1bs_psd.vot",
+   "bytes": 123610685,
+   "sha256": "7c1b981c679c0c5cac2ee54e83a2dd30bde1d4ac83b54c88fa4d56a4de3124a2",
+   "source_hash": null
+  },
+  {
+   "path": "gl119540/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119540/allsky_2band_p1bs_psd.vot",
+   "bytes": 8511323,
+   "sha256": "d1de075edebf8fa7944c846ec5e6ce14f54e8ebf2ba9c8826bb78e7698044f9b",
+   "source_hash": null
+  },
+  {
+   "path": "gl119540/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119540/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "gl119540/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119540/allsky_4band_p1bs_psd.vot",
+   "bytes": 8543397,
+   "sha256": "3011f758fb5469968b41cd891dea02b8c06a0943707516069f42e4eb15cc2484",
+   "source_hash": null
+  },
+  {
+   "path": "gl119540/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119540/fetch.json",
+   "bytes": 2293,
+   "sha256": "9e8b627f7908e77d44691a2080d62901dcb758dd50a00abbe25ff9b3e35722de",
+   "source_hash": null
+  },
+  {
+   "path": "gl119540/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/gl119540/neowiser_p1bs_psd.vot",
+   "bytes": 152728324,
+   "sha256": "c88078cc56e2a38434e0bee2cf42d115fdbe99e665b22dc19d6607220c6e40ea",
+   "source_hash": null
+  },
+  {
+   "path": "hip103655/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip103655/allsky_2band_p1bs_psd.vot",
+   "bytes": 12730245,
+   "sha256": "3cb77618843921a3dbe14dcb3591c66063ed5df9f4dfbbad15362ab87264ba1a",
+   "source_hash": null
+  },
+  {
+   "path": "hip103655/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip103655/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip103655/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip103655/allsky_4band_p1bs_psd.vot",
+   "bytes": 17883987,
+   "sha256": "76b743d2ab45ca57fedcfc588f458c43f5a6338bf82d10d6b6a56aaa3f7caff6",
+   "source_hash": null
+  },
+  {
+   "path": "hip103655/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip103655/fetch.json",
+   "bytes": 2287,
+   "sha256": "ea6610e0209e06c157fec4cd5d4a7fce916a139359b4039f39863689d88204d5",
+   "source_hash": null
+  },
+  {
+   "path": "hip103655/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip103655/neowiser_p1bs_psd.vot",
+   "bytes": 349821925,
+   "sha256": "36494b006c10450d4464ee9e233ea78168972986cb012aa400bbfab9610be630",
+   "source_hash": null
+  },
+  {
+   "path": "hip104059/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip104059/allsky_2band_p1bs_psd.vot",
+   "bytes": 6445840,
+   "sha256": "f574c2ca5a6ac31e5e99e140eb8785a12c070dbd841eb1d49ebf1f8ca011498e",
+   "source_hash": null
+  },
+  {
+   "path": "hip104059/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip104059/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip104059/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip104059/allsky_4band_p1bs_psd.vot",
+   "bytes": 5630512,
+   "sha256": "89b45675e491a29e1ce8995e7f38165a5cb94eb6602b39030b333f60bf0e73da",
+   "source_hash": null
+  },
+  {
+   "path": "hip104059/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip104059/fetch.json",
+   "bytes": 2292,
+   "sha256": "e0c56633473f065dbc66c72a8f71805566a219e3959961bc72946dc116d27a69",
+   "source_hash": null
+  },
+  {
+   "path": "hip104059/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip104059/neowiser_p1bs_psd.vot",
+   "bytes": 126396627,
+   "sha256": "c968232efec37facd8be3c36d6c8d87ac00a6c007f8490db131c4d6614a6c1b4",
+   "source_hash": null
+  },
+  {
+   "path": "hip107522/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip107522/allsky_2band_p1bs_psd.vot",
+   "bytes": 8528642,
+   "sha256": "86a5c064f0cfb27c64a383ef886bc700e33c0d280d78feb6183b234fed6bf9e8",
+   "source_hash": null
+  },
+  {
+   "path": "hip107522/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip107522/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip107522/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip107522/allsky_4band_p1bs_psd.vot",
+   "bytes": 5017266,
+   "sha256": "b66bc91a0ab51f0641dab4271fd374023e3fa57d9a78e94d0d564a4acbef584c",
+   "source_hash": null
+  },
+  {
+   "path": "hip107522/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip107522/fetch.json",
+   "bytes": 2290,
+   "sha256": "7a7990a9e6c51da48eeada05f8a955843fc59e883bb729fd4f73450ff9478807",
+   "source_hash": null
+  },
+  {
+   "path": "hip107522/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip107522/neowiser_p1bs_psd.vot",
+   "bytes": 154450847,
+   "sha256": "d160854ba866b6de072a90cd7450623867fb8ec15176a2eb614886cfa5d4cd80",
+   "source_hash": null
+  },
+  {
+   "path": "hip13389/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip13389/allsky_2band_p1bs_psd.vot",
+   "bytes": 17515781,
+   "sha256": "e1373686a73898903a4ef1e179f160b5bb234aa136227103d378c8988add1194",
+   "source_hash": null
+  },
+  {
+   "path": "hip13389/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip13389/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip13389/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip13389/allsky_4band_p1bs_psd.vot",
+   "bytes": 9747706,
+   "sha256": "460a34c50d0eb7d13b488f043061290bfe3dce1c896355950c530ec5c586dc24",
+   "source_hash": null
+  },
+  {
+   "path": "hip13389/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip13389/fetch.json",
+   "bytes": 2286,
+   "sha256": "f59465d3a9a24890aa4749a67e75c711527702d6739cb5cace3e71b7572f7213",
+   "source_hash": null
+  },
+  {
+   "path": "hip13389/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip13389/neowiser_p1bs_psd.vot",
+   "bytes": 307561576,
+   "sha256": "444fd3e93b79ed6804a1af8fa5a5af5e2a8c0823a57e9127c3d38cf98cfd02fe",
+   "source_hash": null
+  },
+  {
+   "path": "hip26857/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip26857/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip26857/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip26857/allsky_3band_p1bs_psd.vot",
+   "bytes": 7850369,
+   "sha256": "55d5a7117dae95aa5b058c3dc0136dc560f6b2498a0d6220f632a6172b9b9235",
+   "source_hash": null
+  },
+  {
+   "path": "hip26857/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip26857/allsky_4band_p1bs_psd.vot",
+   "bytes": 7043887,
+   "sha256": "6ad2b7fcd908d889627a79756a382e5f4603568d94c95209eb09764cd386bfab",
+   "source_hash": null
+  },
+  {
+   "path": "hip26857/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip26857/fetch.json",
+   "bytes": 2281,
+   "sha256": "80d3456333752f28e3f4c9bf701df91fa75dcfb82333a04dc87f6b462090f081",
+   "source_hash": null
+  },
+  {
+   "path": "hip26857/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip26857/neowiser_p1bs_psd.vot",
+   "bytes": 169097944,
+   "sha256": "d3eb821644fd1826dc1816c9079d5da4ed3e5dadf31059e160929aeab9a79b8f",
+   "source_hash": null
+  },
+  {
+   "path": "hip38082/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip38082/allsky_2band_p1bs_psd.vot",
+   "bytes": 6656606,
+   "sha256": "ecb43f89ce6c515f95ea219cef8fb381344e6e7e0b5d754fb96e73e42744eb6e",
+   "source_hash": null
+  },
+  {
+   "path": "hip38082/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip38082/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip38082/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip38082/allsky_4band_p1bs_psd.vot",
+   "bytes": 4240662,
+   "sha256": "a61c025e1c382b2774737261d9eeb26242329ab5087a56d159eb14867a46f762",
+   "source_hash": null
+  },
+  {
+   "path": "hip38082/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip38082/fetch.json",
+   "bytes": 2285,
+   "sha256": "b6cbba4a85a15d174faab7c9e2c585741d7cd77d3238d1e7f663a4d8f14e43a6",
+   "source_hash": null
+  },
+  {
+   "path": "hip38082/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip38082/neowiser_p1bs_psd.vot",
+   "bytes": 117117964,
+   "sha256": "8f5e59f357c17c817b69957e2b2be8cf9601bcef3566762fe23a231afc03767a",
+   "source_hash": null
+  },
+  {
+   "path": "hip42220/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42220/allsky_2band_p1bs_psd.vot",
+   "bytes": 9118718,
+   "sha256": "a3de9944bf45b1c18f2036fa9bf85d6c47936c81721dc924b149836dd939d870",
+   "source_hash": null
+  },
+  {
+   "path": "hip42220/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42220/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip42220/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42220/allsky_4band_p1bs_psd.vot",
+   "bytes": 4808007,
+   "sha256": "fb527fe1b8d5444745e489472423e8886d46043bcf4d930963798bc9f207dd17",
+   "source_hash": null
+  },
+  {
+   "path": "hip42220/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42220/fetch.json",
+   "bytes": 2283,
+   "sha256": "e612135c99a7e7e7a5f3a413f80e1709b898c7e0856e286255e569a917050850",
+   "source_hash": null
+  },
+  {
+   "path": "hip42220/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42220/neowiser_p1bs_psd.vot",
+   "bytes": 155095724,
+   "sha256": "f32796cd72e82f8b6bf27a2d71eb8f26c780f5f92c57a9437dfce145605d908c",
+   "source_hash": null
+  },
+  {
+   "path": "hip42499/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42499/allsky_2band_p1bs_psd.vot",
+   "bytes": 5806219,
+   "sha256": "3df8b3da70e6e1d85ac824f6989ceda671fc49c75e2e0521ab2f95d6452df661",
+   "source_hash": null
+  },
+  {
+   "path": "hip42499/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42499/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip42499/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42499/allsky_4band_p1bs_psd.vot",
+   "bytes": 4021803,
+   "sha256": "0c3959e83c68312d47dfd8574ac828c0009049499a73f626ff7a62341c78573b",
+   "source_hash": null
+  },
+  {
+   "path": "hip42499/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42499/fetch.json",
+   "bytes": 2285,
+   "sha256": "b571edb503931769e1e0b5ba32c165316902dc38ce33ff3551a1ae27afefc3fc",
+   "source_hash": null
+  },
+  {
+   "path": "hip42499/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip42499/neowiser_p1bs_psd.vot",
+   "bytes": 117974252,
+   "sha256": "f26e05bef294bb4b8196be345860d5b2e4a1f6d63046b6411b82203ac389de71",
+   "source_hash": null
+  },
+  {
+   "path": "hip47619/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip47619/allsky_2band_p1bs_psd.vot",
+   "bytes": 12176787,
+   "sha256": "aaac70146c41a7cb61ba029c0812be8dc16af949727d6afb875c77e4b5e6aab2",
+   "source_hash": null
+  },
+  {
+   "path": "hip47619/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip47619/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip47619/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip47619/allsky_4band_p1bs_psd.vot",
+   "bytes": 11900653,
+   "sha256": "42b1fc04ed80039231f8db82c90eede65a039cec5450532d3dd245d31cb80020",
+   "source_hash": null
+  },
+  {
+   "path": "hip47619/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip47619/fetch.json",
+   "bytes": 2294,
+   "sha256": "efa7c7a5514cc50676a3440a0ef54077a3cc8fa515e34fc86fc09d4f0fa004c0",
+   "source_hash": null
+  },
+  {
+   "path": "hip47619/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip47619/neowiser_p1bs_psd.vot",
+   "bytes": 153633321,
+   "sha256": "9296592745450124571bd47bc33bd293e040a512fe33e06d2601660fb08935d7",
+   "source_hash": null
+  },
+  {
+   "path": "hip49973/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip49973/allsky_2band_p1bs_psd.vot",
+   "bytes": 6859598,
+   "sha256": "42968465c03a5c7185b00132f8e08fa805c3eb592fa1c66257bcb7d5a8c6b08c",
+   "source_hash": null
+  },
+  {
+   "path": "hip49973/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip49973/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip49973/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip49973/allsky_4band_p1bs_psd.vot",
+   "bytes": 5857893,
+   "sha256": "692345bcf1bb400500d35a9aa7bcaede93a6e23ce7c8467e846cd8957095cb08",
+   "source_hash": null
+  },
+  {
+   "path": "hip49973/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip49973/fetch.json",
+   "bytes": 2287,
+   "sha256": "66f28a555d2073614f706a866b908d1f451a6fea50cc13ba4c05c28b40e7ba7d",
+   "source_hash": null
+  },
+  {
+   "path": "hip49973/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip49973/neowiser_p1bs_psd.vot",
+   "bytes": 150377204,
+   "sha256": "eb501b8d28c2ed89018dbff4d0a2816f1ba9600fa45fab656523768cfa27c4b1",
+   "source_hash": null
+  },
+  {
+   "path": "hip53767/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip53767/allsky_2band_p1bs_psd.vot",
+   "bytes": 8364053,
+   "sha256": "06737256578d9e8db59a398d1d63dc7ad2acf9056a1b6e2dec2478e2357414b7",
+   "source_hash": null
+  },
+  {
+   "path": "hip53767/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip53767/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip53767/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip53767/allsky_4band_p1bs_psd.vot",
+   "bytes": 2989564,
+   "sha256": "eeb61a127a8d1c634edf84b722ecdabad7e92345cbc032e877419eff721df59b",
+   "source_hash": null
+  },
+  {
+   "path": "hip53767/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip53767/fetch.json",
+   "bytes": 2286,
+   "sha256": "e29e32cce7e7e351f423146d866e0a5008c566bc4a8c05aaf53955e1d34b9861",
+   "source_hash": null
+  },
+  {
+   "path": "hip53767/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip53767/neowiser_p1bs_psd.vot",
+   "bytes": 105846144,
+   "sha256": "2c393f1ebdf6587f4278481ff431e4cb4b16e78c6fff5d49040df9475a1f45bf",
+   "source_hash": null
+  },
+  {
+   "path": "hip55360/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip55360/allsky_2band_p1bs_psd.vot",
+   "bytes": 8965658,
+   "sha256": "d8be61fe1f20a46d8364a8558038a8ea2262f727ad906eb82b3b33702e7374c1",
+   "source_hash": null
+  },
+  {
+   "path": "hip55360/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip55360/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip55360/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip55360/allsky_4band_p1bs_psd.vot",
+   "bytes": 5926887,
+   "sha256": "869e494fc4e2aa180ca47b5b822b65adc40b73d48eaa8ca744c8f6112d81cfeb",
+   "source_hash": null
+  },
+  {
+   "path": "hip55360/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip55360/fetch.json",
+   "bytes": 2285,
+   "sha256": "6bfe20d7fef4547c87ad5d7353ae5fda20732ca4bbcf08e79c7607a7d13b3410",
+   "source_hash": null
+  },
+  {
+   "path": "hip55360/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip55360/neowiser_p1bs_psd.vot",
+   "bytes": 196193886,
+   "sha256": "81d08b8788892861d7e2350e42923e7f2185972be23f5f1b8384b6301a80f8c7",
+   "source_hash": null
+  },
+  {
+   "path": "hip56998/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip56998/allsky_2band_p1bs_psd.vot",
+   "bytes": 10571429,
+   "sha256": "cc9a5eaf33c265ca0a80e7b377e89725650db23daf65417780d755752ad3d2f5",
+   "source_hash": null
+  },
+  {
+   "path": "hip56998/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip56998/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip56998/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip56998/allsky_4band_p1bs_psd.vot",
+   "bytes": 10433870,
+   "sha256": "8038cecd4ff088203c0a600919c5c6cb94e8e4af2f36fb0860fe3e27f2d810b8",
+   "source_hash": null
+  },
+  {
+   "path": "hip56998/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip56998/fetch.json",
+   "bytes": 2293,
+   "sha256": "cd40fa66a72dfa011871e1a8d5d50312a8a335041f9b1748eed286ec4d1b684a",
+   "source_hash": null
+  },
+  {
+   "path": "hip56998/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip56998/neowiser_p1bs_psd.vot",
+   "bytes": 224600023,
+   "sha256": "d97be7dd2916ec0e6d2bbcfbc02e972d3ac0ecf10267f26225c28616be02034a",
+   "source_hash": null
+  },
+  {
+   "path": "hip61629/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip61629/allsky_2band_p1bs_psd.vot",
+   "bytes": 13219738,
+   "sha256": "a4ab1f45029747bbaaf364bf43290369a93292a37def86ef2f30ca6205926e19",
+   "source_hash": null
+  },
+  {
+   "path": "hip61629/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip61629/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip61629/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip61629/allsky_4band_p1bs_psd.vot",
+   "bytes": 22142260,
+   "sha256": "8f8de35e36dc4734edccdfb48f12102c488d43f470d8bed0849188c52b2ff264",
+   "source_hash": null
+  },
+  {
+   "path": "hip61629/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip61629/fetch.json",
+   "bytes": 2293,
+   "sha256": "cb2c98d5be751562c5e66ccb3045206e318f0dda8f53f631399b7cf95fbb7295",
+   "source_hash": null
+  },
+  {
+   "path": "hip61629/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip61629/neowiser_p1bs_psd.vot",
+   "bytes": 252088099,
+   "sha256": "7da5fc3b2c9a1cd73af2275be753cf3d66e964c51fb027247d46867e11d53256",
+   "source_hash": null
+  },
+  {
+   "path": "hip65011/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip65011/allsky_2band_p1bs_psd.vot",
+   "bytes": 6633546,
+   "sha256": "8227ac803986aa1852c5f5bfc59d8d0337a860a8f1ee2db56c6a916f657902be",
+   "source_hash": null
+  },
+  {
+   "path": "hip65011/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip65011/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip65011/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip65011/allsky_4band_p1bs_psd.vot",
+   "bytes": 5412170,
+   "sha256": "e45420edf622ea1f164d0f4f1fabcb2d3b8c04c8fb90c3b991fe9e9870222949",
+   "source_hash": null
+  },
+  {
+   "path": "hip65011/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip65011/fetch.json",
+   "bytes": 2283,
+   "sha256": "daf0dc63e0f65aafc64a109c4af6812134c6f665cb36ebd4456b5a4e0c19b07a",
+   "source_hash": null
+  },
+  {
+   "path": "hip65011/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip65011/neowiser_p1bs_psd.vot",
+   "bytes": 132520111,
+   "sha256": "3f99c2d3bd2c2f944bd681f8bc1cb7244517aa852a0943ce1fe44ec67cdf7041",
+   "source_hash": null
+  },
+  {
+   "path": "hip67164/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip67164/allsky_2band_p1bs_psd.vot",
+   "bytes": 6152037,
+   "sha256": "26bce53bae507f47da1ed2a700589dc06530737788b0db1607f4ae4371d2aa33",
+   "source_hash": null
+  },
+  {
+   "path": "hip67164/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip67164/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip67164/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip67164/allsky_4band_p1bs_psd.vot",
+   "bytes": 13240158,
+   "sha256": "07a057c4e4d9d74f8d134044a6370a1337a20de1b0c25dd6f699abbdda46091c",
+   "source_hash": null
+  },
+  {
+   "path": "hip67164/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip67164/fetch.json",
+   "bytes": 2291,
+   "sha256": "b2b812327edf6a5c7b1f5a05b2f545776461896e22d9636c6a5c22b7b2e3a2b3",
+   "source_hash": null
+  },
+  {
+   "path": "hip67164/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip67164/neowiser_p1bs_psd.vot",
+   "bytes": 132838915,
+   "sha256": "c14e3b104fccc531a9b7e98e8814b0497b1a620211ce308bc58edb6062da9088",
+   "source_hash": null
+  },
+  {
+   "path": "hip70475/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70475/allsky_2band_p1bs_psd.vot",
+   "bytes": 6527173,
+   "sha256": "ce686cf6fe526173b0eafcef1f2f656a3b870d7d9d5bcb17c2e088e59f08f2bf",
+   "source_hash": null
+  },
+  {
+   "path": "hip70475/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70475/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip70475/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70475/allsky_4band_p1bs_psd.vot",
+   "bytes": 9243106,
+   "sha256": "c0e5b49559d6710d95499e811d48b9731f412086ea0ad59881f4fa74669d6e92",
+   "source_hash": null
+  },
+  {
+   "path": "hip70475/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70475/fetch.json",
+   "bytes": 2278,
+   "sha256": "a422bd3cb88196d32321b95e855cd81de54400848d50f920839f030c15af27b3",
+   "source_hash": null
+  },
+  {
+   "path": "hip70475/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70475/neowiser_p1bs_psd.vot",
+   "bytes": 125408362,
+   "sha256": "314d0840e1fc44aba0433868f77d3dfbebc544140ed2cc76c7cad95c2a368964",
+   "source_hash": null
+  },
+  {
+   "path": "hip70529/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70529/allsky_2band_p1bs_psd.vot",
+   "bytes": 7369934,
+   "sha256": "a852762d1f14dffaa0cbda7bc8a10c70dc6c3c765996f6732e2c60505f1f7798",
+   "source_hash": null
+  },
+  {
+   "path": "hip70529/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70529/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip70529/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70529/allsky_4band_p1bs_psd.vot",
+   "bytes": 8169805,
+   "sha256": "290535e43b021e560adec199fa15765399e853cd94b76f013404abd2bf38d1ac",
+   "source_hash": null
+  },
+  {
+   "path": "hip70529/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70529/fetch.json",
+   "bytes": 2286,
+   "sha256": "946eb2faa6bb9bc9b023ed2b4666e47ff6b6158e25cd5744f47296e9eb8e9f8b",
+   "source_hash": null
+  },
+  {
+   "path": "hip70529/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70529/neowiser_p1bs_psd.vot",
+   "bytes": 142411243,
+   "sha256": "7302e8a76290ed2d8fd99da8ba5b8a1c129a43de57d902b41c35efa6fed7a3d9",
+   "source_hash": null
+  },
+  {
+   "path": "hip70975/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70975/allsky_2band_p1bs_psd.vot",
+   "bytes": 5939203,
+   "sha256": "f74495a7ae152ccde22aeec331405b8bc4ff89444319d2246ec7898f9e1c4fd2",
+   "source_hash": null
+  },
+  {
+   "path": "hip70975/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70975/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip70975/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70975/allsky_4band_p1bs_psd.vot",
+   "bytes": 7371023,
+   "sha256": "7a5f17571857a5829bcc75fde8fb20e8e8806a25ad90e3bc87e92fc0d4feb53d",
+   "source_hash": null
+  },
+  {
+   "path": "hip70975/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70975/fetch.json",
+   "bytes": 2290,
+   "sha256": "3e4222b53c4ee208f108302ae779a18f9d517b59e84f106332573802a0d16bbb",
+   "source_hash": null
+  },
+  {
+   "path": "hip70975/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip70975/neowiser_p1bs_psd.vot",
+   "bytes": 128555566,
+   "sha256": "11e868b02503e5124479914666af4cc7fc53d5b04ca3572f4652280d53b5888e",
+   "source_hash": null
+  },
+  {
+   "path": "hip81018/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip81018/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip81018/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip81018/allsky_3band_p1bs_psd.vot",
+   "bytes": 8431974,
+   "sha256": "9326947d63de052e7953676c66c7ee1f585e439f0cf598f1d0c4dda342a78c9c",
+   "source_hash": null
+  },
+  {
+   "path": "hip81018/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip81018/allsky_4band_p1bs_psd.vot",
+   "bytes": 4992470,
+   "sha256": "bc91b1576df48e1ed88799fc21e13ba19775261e5e1a16d14db5b35805b9f1dd",
+   "source_hash": null
+  },
+  {
+   "path": "hip81018/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip81018/fetch.json",
+   "bytes": 2286,
+   "sha256": "3477d4d84b5d21bd2f669ea02b16961148f711006016690d6b89100666faa04a",
+   "source_hash": null
+  },
+  {
+   "path": "hip81018/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip81018/neowiser_p1bs_psd.vot",
+   "bytes": 149917791,
+   "sha256": "27bfadbe17befc743f0b3c34f4800fe53b99ba56cd37dcb8d0a38dd23a250f24",
+   "source_hash": null
+  },
+  {
+   "path": "hip82099/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip82099/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip82099/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip82099/allsky_3band_p1bs_psd.vot",
+   "bytes": 8883859,
+   "sha256": "385976ffb88654ee9013b7c994b88638be21cc7790a25cfcfd9e6900c74969ca",
+   "source_hash": null
+  },
+  {
+   "path": "hip82099/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip82099/allsky_4band_p1bs_psd.vot",
+   "bytes": 5127254,
+   "sha256": "6a4ccfff4814736cc302d4924b481072e5f05fd4935e116c998174c55fd64b75",
+   "source_hash": null
+  },
+  {
+   "path": "hip82099/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip82099/fetch.json",
+   "bytes": 2286,
+   "sha256": "22dc566740fbf26a002e57ecc16b5249a072ad34abfe0abd17199c84157d3d3b",
+   "source_hash": null
+  },
+  {
+   "path": "hip82099/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip82099/neowiser_p1bs_psd.vot",
+   "bytes": 165176178,
+   "sha256": "a409ad9c4f69778e5f7647eeb66e0cbb4fa0fe4e598037452004d8d4d0311ebb",
+   "source_hash": null
+  },
+  {
+   "path": "hip86162/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86162/allsky_2band_p1bs_psd.vot",
+   "bytes": 113618463,
+   "sha256": "10388f54300d026357679a841170f69a127a4fd4972ee014d82a711f83852e31",
+   "source_hash": null
+  },
+  {
+   "path": "hip86162/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86162/allsky_3band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip86162/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86162/allsky_4band_p1bs_psd.vot",
+   "bytes": 105362721,
+   "sha256": "a390f93fb3684522a3e730b6759f9ad063f64b69fc6ab0622f9fbc57764a73ca",
+   "source_hash": null
+  },
+  {
+   "path": "hip86162/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86162/fetch.json",
+   "bytes": 2295,
+   "sha256": "fb19811cf21f17c14f43defde9a48b61d86df00f65b75188011f15d8eed59e37",
+   "source_hash": null
+  },
+  {
+   "path": "hip86162/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86162/neowiser_p1bs_psd.vot",
+   "bytes": 1686913480,
+   "sha256": "3c1baea51b4208abebc5cc64b48b56de74e604359ba57e15b070a61959ec6666",
+   "source_hash": null
+  },
+  {
+   "path": "hip86287/allsky_2band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86287/allsky_2band_p1bs_psd.vot",
+   "bytes": 5400,
+   "sha256": "ef7295224adab1cd36cc667816c2310090588dd332b81b467e16e8c341bc0e49",
+   "source_hash": null
+  },
+  {
+   "path": "hip86287/allsky_3band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86287/allsky_3band_p1bs_psd.vot",
+   "bytes": 11533542,
+   "sha256": "6af56675245575821993f127a0195f9c67553dc5c4032178f3bfdd447fe1dcd1",
+   "source_hash": null
+  },
+  {
+   "path": "hip86287/allsky_4band_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86287/allsky_4band_p1bs_psd.vot",
+   "bytes": 7219710,
+   "sha256": "26bb31d9774e6f1801195178a37edded3c94eb77570eb16cae79f15b2151b44b",
+   "source_hash": null
+  },
+  {
+   "path": "hip86287/fetch.json",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86287/fetch.json",
+   "bytes": 2284,
+   "sha256": "d06d3da2fd0538e586e72c770573023e2f67fdb2a9db36a94338eda4637fdfe1",
+   "source_hash": null
+  },
+  {
+   "path": "hip86287/neowiser_p1bs_psd.vot",
+   "url": "https://mirror.cpuchip.net/neowise-p1bs-parallax-fields/2026-11-26/hip86287/neowiser_p1bs_psd.vot",
+   "bytes": 204450151,
+   "sha256": "5858999acc8d96f4ed3a666b17435cd6f8a20683f2cd17314ea118fa6cb723f2",
+   "source_hash": null
+  }
+ ]
+}

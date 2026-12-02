@@ -22,14 +22,27 @@ mirror against its sources.
 | jpl-de440 | 1 | 120 MB | NASA (JPL), CC0 by NASA's science data policy | NAIF's aa_checksums.txt |
 | atlas-wolf359 | 7,498 | 859 MB | None stated; NASA-funded, archived at the PDS; read as public domain | nothing published (cutouts made on request) |
 | arxiv-astro-ph-metadata | 2 | 205 MB | CC0 1.0 (arXiv's descriptive metadata) | nothing published |
+| neowise-p1bs-parallax-fields | 605 | 25.2 GB | CC0 (IRSA: NASA-funded missions; NEOWISE is NASA's) | nothing published (query results made on request) |
 
-The last two have no public address that serves the same bytes. The ATLAS cutouts were made on request by the PDS
-Small Bodies Node's CATCH service, and the arXiv metadata was harvested through arXiv's OAI-PMH interface. Their
+The last three have no public address that serves the same bytes. The ATLAS cutouts were made on request by the PDS
+Small Bodies Node's CATCH service, the arXiv metadata was harvested through arXiv's OAI-PMH interface, and the
+NEOWISE files are the results of queries to IRSA's single-exposure source tables (each folder's fetch.json records
+its query). Their
 manifests record where each file came from.
 
 The license, credit and notes of every set are in its manifest and in sets.json. A share-alike set (HYG) is mirrored
 unchanged under its own license. Snapshots of the providers' terms pages are kept with the mirror as evidence but are
 not served, since the pages' own text keeps its authors' rights.
+
+## What is served
+
+The mirror serves each set at `https://mirror.cpuchip.net/<set>/<version>/`, beside its MANIFEST.json and SHA256SUMS,
+and re-reads every file in a daily scrub.
+
+- **Served now:** jpl-de440, atomic-line-list-v3, new-horizons-lorri-wolf359, catalina-blink-plates,
+  arxiv-astro-ph-metadata and neowise-p1bs-parallax-fields.
+- **Held, not yet served** (stored, waiting on a license decision): kurucz-gfall and atlas-wolf359, which state no
+  license, and hyg-v4.4, which is share-alike.
 
 ## Using it
 
