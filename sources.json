@@ -30,14 +30,14 @@
     "astrometry"
    ],
    "url": "https://irsa.ipac.caltech.edu/Missions/ztf.html",
-   "license": "CC0 by IRSA's statement for NASA-funded data; ZTF is not wholly NASA-funded",
-   "commercial": "unclear",
+   "license": "None stated by ZTF; IRSA's CC0 statement is for NASA-funded data",
+   "commercial": "yes",
    "share_alike": false,
    "credit": "Cite ZTF's papers and acknowledge IRSA",
    "terms_url": "https://irsa.ipac.caltech.edu/data_use_terms.html",
    "status": "read",
    "read": "2026-11-30",
-   "notes": "Northern sky every three nights, 2018 to 2025. ZTF is not a NASA mission, so IRSA's CC0 statement may not reach it; confirm with IRSA before commercial use."
+   "notes": "Public domain by this list's reading: ZTF's public releases are its NSF-supported observing time (ZTF's release page), so US-government data with no stated restriction. NASA's own policy gives CC0 only to NASA-led missions (science.data.nasa.gov/about/license), so this rests on the US-government reading, not on IRSA's CC0. Northern sky every three nights, 2018 to 2025."
   },
   {
    "id": "ptf",
@@ -48,14 +48,14 @@
     "time-domain"
    ],
    "url": "https://irsa.ipac.caltech.edu/Missions/ptf.html",
-   "license": "CC0 by IRSA's statement for NASA-funded data; PTF is not a NASA mission",
+   "license": "None stated by PTF; IRSA's CC0 statement is for NASA-funded data",
    "commercial": "unclear",
    "share_alike": false,
    "credit": "Acknowledge IRSA and PTF",
    "terms_url": "https://irsa.ipac.caltech.edu/data_use_terms.html",
    "status": "read",
    "read": "2026-11-30",
-   "notes": "2009 to 2017, the telescope ZTF later used. Not a NASA mission; confirm before commercial use."
+   "notes": "A Caltech-led consortium survey, not US-government data. NASA's policy gives CC0 only to NASA-led missions and says to validate other data's usage rights (science.data.nasa.gov/about/license). Facts drawn from it (positions, brightnesses) are free to use; ask before redistributing images. 2009 to 2017."
   },
   {
    "id": "spitzer",
@@ -86,13 +86,13 @@
    ],
    "url": "https://irsa.ipac.caltech.edu/Missions/iras.html",
    "license": "CC0 by IRSA's statement for NASA-funded data",
-   "commercial": "unclear",
+   "commercial": "yes",
    "share_alike": false,
    "credit": "Acknowledge IRSA",
    "terms_url": "https://irsa.ipac.caltech.edu/data_use_terms.html",
    "status": "read",
-   "read": "2026-11-30",
-   "notes": "1983 survey maps with no per-image dates, so no epochs for parallax."
+   "read": "2026-12-02",
+   "notes": "A joint US, UK and Netherlands mission (IRSA's IRAS page). IRSA serves its public data under CC0 and lists only Euclid and the Digital Sky Survey as exceptions. 1983 survey maps with no per-image dates, so no epochs for parallax."
   },
   {
    "id": "akari",
@@ -215,14 +215,14 @@
     "astrometry"
    ],
    "url": "https://archive.stsci.edu/panstarrs/",
-   "license": "CC0, by MAST's general statement",
+   "license": "CC0, by MAST's general statement (\"Most data hosted at MAST are in the public domain\"); Pan-STARRS states none",
    "commercial": "unclear",
    "share_alike": false,
    "credit": "As MAST's mission acknowledgements page gives",
    "terms_url": "https://archive.stsci.edu/publishing/data-use",
    "status": "read",
    "read": "2026-11-30",
-   "notes": "2009 to 2014, about a dozen detections per filter. Not a NASA mission; confirm before commercial use."
+   "notes": "Run by the University of Hawaii for a 14-institution, six-country consortium. MAST lists it under no restriction, but NASA's policy gives CC0 only to NASA-led missions (science.data.nasa.gov/about/license), so this rests on MAST's word. Facts drawn from it are free to use; ask before redistributing images. 2009 to 2014, about a dozen detections per filter."
   },
   {
    "id": "mast-dss",
@@ -832,14 +832,14 @@
     "catalog"
    ],
    "url": "https://exoplanetarchive.ipac.caltech.edu/",
-   "license": "Not recorded",
-   "commercial": "unclear",
+   "license": "No license page; its acknowledgment page asks for a citation of the archive and of each paper used",
+   "commercial": "yes",
    "share_alike": false,
-   "credit": "The archive's acknowledgment",
-   "terms_url": "https://exoplanetarchive.ipac.caltech.edu/",
-   "status": "reported",
-   "read": null,
-   "notes": "TOI and planet tables by TAP."
+   "credit": "Cite the archive as its acknowledgment page gives, and each source paper",
+   "terms_url": "https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html",
+   "status": "read",
+   "read": "2026-12-02",
+   "notes": "Planet values are published facts. Some data sets on it (WASP, KELT, MOA, UKIRT) ask for their own acknowledgment. TOI and planet tables by TAP."
   },
   {
    "id": "exofop",
@@ -850,14 +850,14 @@
     "follow-up"
    ],
    "url": "https://exofop.ipac.caltech.edu/tess/",
-   "license": "Not recorded",
-   "commercial": "unclear",
+   "license": "Data Use and Professional Conduct Policy: uploads are their providers' property, and the uploader should be contacted before unpublished data are used",
+   "commercial": "no",
    "share_alike": false,
    "credit": "ExoFOP's acknowledgment",
-   "terms_url": "https://exofop.ipac.caltech.edu/tess/",
-   "status": "reported",
-   "read": null,
-   "notes": "Follow-up observations and notes for TESS candidates; files carry their uploaders' terms."
+   "terms_url": "https://exofop.ipac.caltech.edu/tess/pcp.php",
+   "status": "read",
+   "read": "2026-12-02",
+   "notes": "Applies to observers' uploaded files, which may also have a 12-month proprietary period. The public target tables (TOI numbers, periods) are facts and free to use, with ExoFOP's acknowledgment."
   },
   {
    "id": "nso-fts",
@@ -901,14 +901,14 @@
     "laboratory"
    ],
    "url": "https://physics.nist.gov/PhysRefData/ASD/lines_form.html",
-   "license": "Not recorded",
-   "commercial": "unclear",
+   "license": "Copyright by the U.S. Department of Commerce under the Standard Reference Data Act (15 U.S.C. 290e): \"All rights reserved\"; NIST's SRD page: none of its SRD \"may be reproduced ... without prior permission\"",
+   "commercial": "no",
    "share_alike": false,
-   "credit": "Cite the ASD version",
-   "terms_url": "https://physics.nist.gov/PhysRefData/ASD/lines_form.html",
-   "status": "reported",
-   "read": null,
-   "notes": ""
+   "credit": "Cite the ASD version (doi:10.18434/T4W30F)",
+   "terms_url": "https://www.nist.gov/srd/public-law",
+   "status": "read",
+   "read": "2026-12-02",
+   "notes": "The values themselves are facts, which copyright does not reach (Feist v. Rural, 1991): a few wavelengths, cited, are free to use. What NIST claims is the compilation, so a large extract or the line list itself needs its permission. For open line data see the Atomic Line List and the Kurucz line lists below."
   },
   {
    "id": "wmap",
@@ -962,6 +962,57 @@
    "status": "read",
    "read": "2026-10-31",
    "notes": "For observers' places."
+  },
+  {
+   "id": "atomic-line-list",
+   "name": "Atomic Line List v3",
+   "provider": "Peter van Hoof (Royal Observatory of Belgium), hosted by the University of Kentucky",
+   "kind": [
+    "laboratory"
+   ],
+   "url": "https://linelist.pa.uky.edu/newpage/",
+   "license": "CC BY 4.0 (its copyright page: \"all data that are distributed through these webpages\")",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "van Hoof, P.A.M., 2018, Galaxies, 6, 63",
+   "terms_url": "https://linelist.pa.uky.edu/newpage/copyright.html",
+   "status": "read",
+   "read": "2026-12-02",
+   "notes": "About 1.76 million allowed, intercombination and forbidden atomic transitions, 0.6 A to 1000 microns. An older page for version 2 limits republishing 5000 or more lines; version 3 is CC BY 4.0. Its software is GPL 3."
+  },
+  {
+   "id": "kurucz",
+   "name": "Kurucz atomic and molecular line lists",
+   "provider": "R. L. Kurucz, Harvard-Smithsonian Center for Astrophysics",
+   "kind": [
+    "laboratory"
+   ],
+   "url": "http://kurucz.harvard.edu/linelists.html",
+   "license": "None stated; the site \"provides up-to-date public access to my data and programs\"; the re3data record lists Public Domain",
+   "commercial": "yes",
+   "share_alike": false,
+   "credit": "Cite Kurucz and the line list files used",
+   "terms_url": "http://kurucz.harvard.edu/",
+   "status": "read",
+   "read": "2026-12-02",
+   "notes": "Public domain by this list's reading: no stated restriction, and re3data's record says Public Domain. Computed and laboratory gf values; tens of millions of atomic and molecular lines."
+  },
+  {
+   "id": "chianti",
+   "name": "CHIANTI atomic database",
+   "provider": "The CHIANTI team",
+   "kind": [
+    "laboratory"
+   ],
+   "url": "https://www.chiantidatabase.org/",
+   "license": "None found; its home page says \"The CHIANTI package is freely available.\"",
+   "commercial": "unclear",
+   "share_alike": false,
+   "credit": "Cite the CHIANTI papers",
+   "terms_url": "https://www.chiantidatabase.org/",
+   "status": "read",
+   "read": "2026-12-02",
+   "notes": "Atomic data for emission lines of hot astrophysical plasmas. Its distribution files were not read for a license."
   }
  ]
 }
